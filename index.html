@@ -1397,6 +1397,13 @@ button.frow.tap::after{content:'›';position:absolute;right:6px;top:50%;transfo
    themes — it reads as a printed worksheet, which is the point. */
 .graph-wrap{background:#fffdf4;border:1px solid #e0d9c3;border-radius:12px;margin:12px auto 2px;padding:7px 7px 3px;max-width:330px;width:100%;box-shadow:0 1px 4px rgba(0,0,0,.12)}
 .graph-wrap svg{display:block;width:100%;height:auto}
+.graph-wrap.tbl{padding:9px 9px 8px}
+.gtable{width:100%;border-collapse:collapse;font:600 14px/1.3 Inter,system-ui,sans-serif;color:#3f4d63}
+.gtable th,.gtable td{border:1.5px solid #c9d3df;padding:8px 6px;text-align:center}
+.gtable th{background:#eef2f7;color:#24324a;font-weight:700}
+.gtable td.hl{background:#fde3ec;color:#8a0f3c;font-weight:800}
+.gtitle{font:700 12.5px/1.3 Inter,system-ui,sans-serif;color:#3f4d63;text-align:center;margin:1px 0 7px}
+.gnote{font:500 12.5px/1.35 Inter,system-ui,sans-serif;color:#4f5b6e;text-align:center;margin-top:7px}
 .face .graph-wrap{max-width:225px;margin:10px auto 22px;padding:5px 5px 2px}
 .rev .graph-wrap{margin:8px 0 6px}
 .back-chip{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;margin-bottom:10px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600;color:var(--muted)}
@@ -4915,15 +4922,54 @@ function seriesSamples(ser,x0,x1){
     const po=[]; for(let i=0;i<=160;i++){ const x=lo+(hi-lo)*i/160; po.push([x,pf(x)]); }
     return po;
   }
+  if(ser.type==='circle'){
+    /* The unit circle (and any circle): sampled by angle, not by x, so the
+       whole loop draws. Only round on screen in a g.square window. */
+    const r=ser.r??1, cx=ser.cx??0, cy=ser.cy??0, ci=[];
+    for(let i=0;i<=120;i++){ const t=2*Math.PI*i/120; ci.push([cx+r*Math.cos(t),cy+r*Math.sin(t)]); }
+    return ci;
+  }
+  if(ser.type==='trig'){
+    /* y = a·f(b(x − h)) + k, f one of sin/cos/tan. Sampled at 240 so a few
+       periods stay smooth; tan's asymptotes break the line because the
+       samples beside them leave the window and clipping flushes the segment. */
+    const fn=ser.f==='cos'?Math.cos:ser.f==='tan'?Math.tan:Math.sin, bb=ser.b??1, tr=[];
+    for(let i=0;i<=240;i++){ const x=lo+(hi-lo)*i/240; tr.push([x,a*fn(bb*(x-h))+k]); }
+    return tr;
+  }
   const f=x=>a*(x-h)*(x-h)+k, out=[];
   for(let i=0;i<=60;i++){ const x=lo+(hi-lo)*i/60; out.push([x,f(x)]); }
   return out;
 }
+/* x-axis labels in multiples of π (g.xpi), for trig graphs drawn in radians:
+   1.5708 reads as "π/2". Falls back to the plain number for anything that is
+   not a multiple of π/12. */
+function piLabel(v){
+  const n=v/Math.PI;
+  for(const d of [1,2,3,4,6,12]){
+    const t=Math.round(n*d);
+    if(Math.abs(n*d-t)<1e-6){
+      if(t===0) return '0';
+      const g=(x,y)=>y?g(y,x%y):x, c=Math.abs(g(t,d)), num=t/c, den=d/c;
+      const top=(num<0?'−':'')+(Math.abs(num)===1?'':Math.abs(num))+'π';
+      return den===1?top:top+'/'+den;
+    }
+  }
+  return String(Math.round(v*100)/100);
+}
 function renderGraph(g){
   try{
-    const [x0,x1,y0,y1]=g.w;
+    let [x0,x1,y0,y1]=g.w;
     if(!(x1>x0&&y1>y0)) return null;
     const W=300,H=210,P=26;
+    /* g.square: one unit on x is one unit on y on screen, so a circle is round
+       and an angle looks like its measure. Widens whichever axis is short,
+       about its middle; the window never shrinks. */
+    if(g.square){
+      const kx=(W-2*P)/(x1-x0), ky=(H-2*P)/(y1-y0);
+      if(kx>ky){ const want=(W-2*P)/ky, mid=(x0+x1)/2; x0=mid-want/2; x1=mid+want/2; }
+      else if(ky>kx){ const want=(H-2*P)/kx, mid=(y0+y1)/2; y0=mid-want/2; y1=mid+want/2; }
+    }
     const sx=x=>P+(x-x0)/(x1-x0)*(W-2*P), sy=y=>H-P-(y-y0)/(y1-y0)*(H-2*P);
     const NS='http://www.w3.org/2000/svg';
     const svg=document.createElementNS(NS,'svg');
@@ -4969,7 +5015,7 @@ function renderGraph(g){
     for(let x=xStart,xi=0; x<=x1+1e-9; x+=gx,xi++){
       if(Math.abs(x)<gx/2&&x0<=0) continue;
       if(xi%lxSteps!==0) continue;
-      txt(sx(x),ax+11,fmtAxis(x,g.xabs,g.xsuf));
+      txt(sx(x),ax+11,g.xpi?piLabel(x):fmtAxis(x,g.xabs,g.xsuf));
     }
     for(let y=yStart,yi=0; y<=y1+1e-9; y+=gy,yi++){
       if(Math.abs(y)<gy/2&&y0<=0) continue;
@@ -4993,7 +5039,9 @@ function renderGraph(g){
     /* marked points */
     (g.pts||[]).forEach(p=>{
       add('circle',{cx:sx(p.x),cy:sy(p.y),r:3.4,fill:GRAPH_CURVES[0],stroke:'#fffdf4','stroke-width':1.4});
-      if(p.label) txt(sx(p.x)+6,sy(p.y)-6,p.label,'start',8.5,700);
+      /* p.pos moves a label off a crowded corner: ne (default), nw, se, sw. */
+      if(p.label){ const ps=p.pos||'ne', e=ps[1]==='e', n=ps[0]==='n';
+        txt(sx(p.x)+(e?6:-6),sy(p.y)+(n?-6:12),p.label,e?'start':'end',8.5,700); }
     });
     /* axis titles */
     if(g.xl) txt(W/2,H-3,g.xl,'middle',9.5,600);
@@ -5019,8 +5067,35 @@ function analogyStem(text){
   box.appendChild(el('span','blank','?'));
   return box;
 }
+/* A labelled table (g.table) rides the same field as a graph, so every place
+   a card or question already shows one — flashcards, the quiz, the Growth
+   Zone, the review queue — shows a table too: Punnett squares, a Roman
+   numeral chart, a data table. {title?, head?:[...], rows:[[...]],
+   rowHead?:bool (first cell of a row is a header), hl?:[[row,col]], note?}.
+   Text only, set with textContent. Fixed light page like the graph paper. */
+function tableNode(t){
+  try{
+    const w=el('div','graph-wrap tbl');
+    if(t.title) w.appendChild(el('div','gtitle',t.title));
+    const tb=el('table','gtable');
+    if(t.head){ const tr=el('tr'); t.head.forEach(h=>tr.appendChild(el('th',null,h))); tb.appendChild(tr); }
+    (t.rows||[]).forEach((row,ri)=>{
+      const tr=el('tr');
+      row.forEach((c,ci)=>{
+        const cell=el(t.rowHead&&ci===0?'th':'td',null,c);
+        if((t.hl||[]).some(([r,cc])=>r===ri&&cc===ci)) cell.classList.add('hl');
+        tr.appendChild(cell);
+      });
+      tb.appendChild(tr);
+    });
+    w.appendChild(tb);
+    if(t.note) w.appendChild(el('div','gnote',t.note));
+    return w;
+  }catch(e){ return null; }
+}
 function graphNode(g){
   if(!g) return null;
+  if(g.table) return tableNode(g.table);
   const svg=renderGraph(g);
   if(!svg) return null;
   /* g.atlas (v165/Wayfinder v147): a real-world map, not a math/physics
@@ -13013,15 +13088,17 @@ const BLOCK = extra => ({type:'object', properties:{text:{type:'string'}, from:P
 const GRAPH = {type:'object', properties:{
   w:{type:'array',items:{type:'number'}},
   gx:{type:'number'}, gy:{type:'number'}, xl:{type:'string'}, yl:{type:'string'},
+  xpi:{type:'boolean'}, square:{type:'boolean'},
   series:{type:'array',items:{type:'object',properties:{
-    type:{type:'string',enum:['line','parabola','abs','pts','poly']},
+    type:{type:'string',enum:['line','parabola','abs','pts','poly','circle','trig']},
+    f:{type:'string',enum:['sin','cos','tan']}, r:{type:'number'}, cx:{type:'number'}, cy:{type:'number'},
     m:{type:'number'}, b:{type:'number'}, a:{type:'number'}, h:{type:'number'}, k:{type:'number'},
     c:{type:'array',items:{type:'number'}},
     dom:{type:'array',items:{type:'number'}},
     pts:{type:'array',items:{type:'array',items:{type:'number'}}}
   },required:['type'],additionalProperties:false}},
   pts:{type:'array',items:{type:'object',properties:{
-    x:{type:'number'}, y:{type:'number'}, label:{type:'string'}
+    x:{type:'number'}, y:{type:'number'}, label:{type:'string'}, pos:{type:'string',enum:['ne','nw','se','sw']}
   },required:['x','y'],additionalProperties:false}}
 },required:['w','series'],additionalProperties:false};
 
