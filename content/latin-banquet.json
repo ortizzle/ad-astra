@@ -1,0 +1,848 @@
+{
+ "v": 4,
+ "records": {
+  "unit-latin-banquet": {
+   "id": "unit-latin-banquet",
+   "type": "unit",
+   "updatedAt": 1796223273948,
+   "classId": "latin",
+   "quarter": 2,
+   "title": "Latin I · The Roman Banquet",
+   "srcName": "Roman Banquets (Latin I class slides, Drive)",
+   "source": "Roman Banquets class slides (Latin I folder, Drive)",
+   "summary": {
+    "text": "The class slides on Roman banquets: the triclinium and its three couches, who reclined where, the three meals of the day, the courses of a wealthy cēna and what was served in each, mulsum and garum, and recipes from the Apicius collection.",
+    "from": "source"
+   },
+   "why": {
+    "text": "A Roman dinner shows a whole society at once: where you lay said who you were, and what was served said how rich the host was. The Latin words here (mensa, cēna, lectus) come back in readings about daily life.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Describe the triclinium, the lectus and who reclined on each couch",
+     "from": "source"
+    },
+    {
+     "text": "Name the three meals of the day and what each one was",
+     "from": "source"
+    },
+    {
+     "text": "Put the courses of a cēna in order and place foods in the right course",
+     "from": "source"
+    },
+    {
+     "text": "Explain what mulsum and garum were",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the class slide deck \"Roman Banquets\" in the Latin I folder; its two video links were not watched, so nothing here comes from them, and its pictures are photographs and paintings that add nothing beyond the text. Two things were added and are marked as study suggestions: the U-shaped layout of the couches with the open side where slaves served (the deck draws the couches but does not say which side is open), and the derivative hooks. The slides' spellings (caput canae, fecula, appitizers) were normalized to caput cēnae, fercula and appetizers. The deck dates Apicius's recipes to \"~4 C.E.\"; the collection is usually dated to around the late fourth century C.E., so no question asks for the date.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Say each Latin word out loud, then try a round.",
+    "minutes": 12,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "triclinium",
+     "def": "**the Roman dining room.**\n• Its name means \"three couches\".\n• Romans ate lying on those couches, not sitting at chairs.",
+     "hint": "TRI- is three, as in tricycle.",
+     "from": "source",
+     "sp": "tree-KLEE-nee-oom"
+    },
+    {
+     "id": "c1",
+     "term": "lectus",
+     "def": "**a Roman dining couch.**\n• There were three in a triclinium.\n• Up to three people lay on each one; more guests meant sharing.",
+     "hint": "Three couches, three people each.",
+     "from": "source",
+     "sp": "LEK-toos"
+    },
+    {
+     "id": "c2",
+     "term": "mensa",
+     "def": "**table.**\n• The table sat in the middle, with the three couches around it.",
+     "hint": "The couches face the mensa.",
+     "from": "source",
+     "sp": "MEN-sah"
+    },
+    {
+     "id": "c3",
+     "term": "Who lies on which couch",
+     "def": "**lectus imus: the host and family · lectus medius: the guests of honor · lectus summus: the regular guests.**\n• Where you lay said how important you were.",
+     "hint": "medius, middle: the guest of honor gets the middle couch.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "The three couches",
+       "rows": [
+        [
+         "lectus summus",
+         "the regular guests"
+        ],
+        [
+         "lectus medius",
+         "the guests of honor"
+        ],
+        [
+         "lectus imus",
+         "the host and the host's family"
+        ]
+       ],
+       "rowHead": true,
+       "head": [
+        "Couch",
+        "Who reclines there"
+       ]
+      }
+     }
+    },
+    {
+     "id": "c4",
+     "term": "lectus imus, medius, summus",
+     "def": "**the three couches: lowest, middle and highest.**\n• imus means lowest, medius middle, summus highest.\n• Their guests: host and family, guests of honor, regular guests.",
+     "hint": "imus and summus are the two ends; medius is in between.",
+     "from": "source",
+     "sp": "LEK-toos EE-moos. MEH-dee-oos. SOOM-moos."
+    },
+    {
+     "id": "c5",
+     "term": "The triclinium from above",
+     "def": "**Three couches form a U around the table; the fourth side stays open.**\n• Slaves served the food from the open side.\n• This is the usual layout historians describe.",
+     "hint": "A U-shape: one couch across the back, one down each side.",
+     "from": "added",
+     "graph": {
+      "table": {
+       "title": "Seen from above",
+       "rows": [
+        [
+         "",
+         "lectus medius",
+         ""
+        ],
+        [
+         "lectus summus",
+         "MENSA",
+         "lectus imus"
+        ],
+        [
+         "",
+         "open side (served from here)",
+         ""
+        ]
+       ],
+       "rowHead": false,
+       "hl": [
+        [
+         1,
+         1
+        ]
+       ],
+       "note": "Up to three diners on each couch, nine in all."
+      }
+     }
+    },
+    {
+     "id": "c6",
+     "term": "ientāculum",
+     "def": "**breakfast.**\n• A light meal: sometimes just bread and salt.\n• Sometimes fruit and cheese as well.",
+     "hint": "The lightest meal comes first.",
+     "from": "source",
+     "sp": "yen-TAH-koo-loom"
+    },
+    {
+     "id": "c7",
+     "term": "prandium",
+     "def": "**lunch.**\n• Usually light: fish or eggs with vegetables.",
+     "hint": "PRANDium at midday.",
+     "from": "source",
+     "sp": "PRAHN-dee-oom"
+    },
+    {
+     "id": "c8",
+     "term": "cēna",
+     "def": "**dinner, the main meal of the day.**\n• For most poor Romans it was a porridge called puls.\n• For the wealthy it was an event, often with three courses.",
+     "hint": "The cena is the banquet meal.",
+     "from": "source",
+     "sp": "KAY-nah"
+    },
+    {
+     "id": "c9",
+     "term": "The three meals of the day",
+     "def": "**ientāculum (breakfast), prandium (lunch), cēna (dinner).**\n• The first two were light; the cēna was the real meal.",
+     "hint": "Morning, midday, evening.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Roman meals",
+       "rows": [
+        [
+         "Breakfast",
+         "ientāculum",
+         "bread and salt, sometimes fruit and cheese"
+        ],
+        [
+         "Lunch",
+         "prandium",
+         "fish or eggs with vegetables"
+        ],
+        [
+         "Dinner",
+         "cēna",
+         "puls for the poor; courses for the rich"
+        ]
+       ],
+       "rowHead": true,
+       "head": [
+        "Meal",
+        "Latin",
+        "What it was"
+       ]
+      }
+     }
+    },
+    {
+     "id": "c10",
+     "term": "puls",
+     "def": "**a porridge of ground wheat and water.**\n• Dinner for most poor Romans.\n• Vegetables or meat went in when there were any.",
+     "hint": "Plain porridge, not a feast.",
+     "from": "source",
+     "sp": "pools"
+    },
+    {
+     "id": "c11",
+     "term": "The courses of the cēna",
+     "def": "**gustātiō (appetizers), then the fercula (main courses), then mensae secundae (dessert).**\n• The fercula held the star dish, the caput cēnae.",
+     "hint": "Start small, build to the star dish, finish sweet.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "A wealthy cēna",
+       "rows": [
+        [
+         "Appetizers",
+         "gustātiō",
+         "eggs, shellfish, dormice, olives, mulsum"
+        ],
+        [
+         "Main courses",
+         "fercula (mensae prīmae)",
+         "up to seven; fish, birds, pork"
+        ],
+        [
+         "Dessert",
+         "mensae secundae",
+         "fruit, flavored ice, sweet cakes, honeyed dates"
+        ]
+       ],
+       "rowHead": true,
+       "head": [
+        "Course",
+        "Latin",
+        "On the table"
+       ]
+      }
+     }
+    },
+    {
+     "id": "c12",
+     "term": "gustātiō",
+     "def": "**the appetizers, the first course.**\n• Egg dishes, shellfish, dormice and olives.\n• Washed down with mulsum.",
+     "hint": "GUSTatory means to do with taste: a first taste.",
+     "from": "source",
+     "sp": "goos-TAH-tee-oh"
+    },
+    {
+     "id": "c13",
+     "term": "fercula",
+     "def": "**the series of main dinner courses, also called mensae prīmae.**\n• Sometimes up to seven of them.\n• Usually one food type each: seafood in one, birds in another, pork in a third.",
+     "hint": "mensae prīmae: the \"first tables\", before dessert.",
+     "from": "source",
+     "sp": "FER-koo-lah. MEN-sigh PREE-migh."
+    },
+    {
+     "id": "c14",
+     "term": "caput cēnae",
+     "def": "**the star dish, the main course of the dinner.**\n• Meat or fish; sometimes a whole roast pig.\n• Rich hosts tried to impress with ostriches and peacocks.",
+     "hint": "caput is head: the head of the dinner.",
+     "from": "source",
+     "sp": "KAH-poot KAY-nigh",
+     "graph": {
+      "table": {
+       "title": "What might be the star dish",
+       "rows": [
+        [
+         "pork",
+         "chicken",
+         "peacock"
+        ],
+        [
+         "fish",
+         "snails, lobster",
+         "ostrich"
+        ],
+        [
+         "",
+         "duck, geese, pigeons",
+         ""
+        ]
+       ],
+       "rowHead": false,
+       "head": [
+        "Common",
+        "Less common",
+        "Showing off"
+       ]
+      }
+     }
+    },
+    {
+     "id": "c15",
+     "term": "mensae secundae",
+     "def": "**dessert, the last stage of the cēna.**\n• Fruit, flavored ice, sweet cakes, honeyed dates.\n• And more wine.",
+     "hint": "secundae, second: the second tables.",
+     "from": "source",
+     "sp": "MEN-sigh seh-KOON-digh"
+    },
+    {
+     "id": "c16",
+     "term": "mulsum",
+     "def": "**wine sweetened with honey.**\n• Diluted with water, as Roman wine usually was.\n• Served with the gustātiō.",
+     "hint": "mulsum is sweetened with mel, the Latin for honey.",
+     "from": "source",
+     "sp": "MOOL-soom"
+    },
+    {
+     "id": "c17",
+     "term": "garum",
+     "def": "**a sauce made from fish.**\n• It tasted like modern soy sauce or fish sauce.\n• It was as popular then as ketchup is today.",
+     "hint": "Rome's ketchup, but fishy.",
+     "from": "source",
+     "sp": "GAH-room"
+    },
+    {
+     "id": "c18",
+     "term": "Apicius",
+     "def": "**the Roman name attached to a real collection of recipes.**\n• Stuffed dormice: minced pork and dormouse meat, pepper, pine nuts, garlic and garum, sewn up and baked.\n• \"Salt fish without fish\": cooked liver ground with pepper, garum and oil, then shaped like a fish.",
+     "hint": "A cookbook, not a cook you would meet at dinner.",
+     "from": "source",
+     "sp": "ah-PEE-kee-oos"
+    },
+    {
+     "id": "c19",
+     "term": "Roman sweets",
+     "def": "**Stuffed dates fried in honey, or bread soaked in milk, fried and covered in honey.**\n• Dates were stoned and filled with nuts, pine nuts or ground pepper.\n• Both recipes are from the Apicius collection.",
+     "hint": "Honey was the Roman sugar.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In a Roman house, what was the triclinium?",
+     "opts": [
+      "The dining room",
+      "The kitchen",
+      "The bedroom",
+      "The entrance hall"
+     ],
+     "ans": 0,
+     "hint": "Its name counts the couches in it.",
+     "steps": [
+      "tri- means three.",
+      "The room is named for three couches.",
+      "Romans ate lying on couches, so it is the dining room."
+     ],
+     "ex": {
+      "main": "**The dining room.** Its name means \"three couches\", the couches Romans ate on.",
+      "tip": "triclinium: three couches."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "How many couches stood in a triclinium?",
+     "opts": [
+      "Two",
+      "Three",
+      "Four",
+      "Seven"
+     ],
+     "ans": 1,
+     "hint": "Count the \"tri\".",
+     "steps": [
+      "triclinium is \"three couches\".",
+      "One couch on each of three sides of the table.",
+      "So there were three."
+     ],
+     "ex": {
+      "main": "**Three.** Seven is the number of courses a grand dinner could reach, not couches.",
+      "tip": "Three couches, three people each."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A host and his family are dining. Which couch is theirs?",
+     "opts": [
+      "lectus summus",
+      "lectus medius",
+      "lectus imus",
+      "the mensa"
+     ],
+     "ans": 2,
+     "hint": "Check the seating chart for the host's row.",
+     "steps": [
+      "lectus medius is for the guests of honor.",
+      "lectus summus is for the regular guests.",
+      "lectus imus is for the host and family."
+     ],
+     "ex": {
+      "main": "**lectus imus.** The middle couch goes to the guests of honor and the highest to the regular guests; the mensa is the table, not a couch.",
+      "tip": "The host gives the best place, the middle, away."
+     },
+     "graph": {
+      "table": {
+       "title": "The three couches",
+       "rows": [
+        [
+         "lectus summus",
+         "the regular guests"
+        ],
+        [
+         "lectus medius",
+         "the guests of honor"
+        ],
+        [
+         "?",
+         "the host and the host's family"
+        ]
+       ],
+       "rowHead": true,
+       "head": [
+        "Couch",
+        "Who reclines there"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which meal was the *ientāculum*?",
+     "opts": [
+      "Dessert",
+      "Lunch",
+      "Dinner",
+      "Breakfast"
+     ],
+     "ans": 3,
+     "hint": "It was the lightest, sometimes only bread and salt.",
+     "steps": [
+      "prandium was lunch.",
+      "cēna was dinner, and mensae secundae dessert.",
+      "The bread-and-salt meal is breakfast."
+     ],
+     "ex": {
+      "main": "**Breakfast.** prandium is lunch, cēna dinner, mensae secundae dessert.",
+      "tip": "Three meals: ientāculum, prandium, cēna."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What was *mulsum*?",
+     "opts": [
+      "Wine sweetened with honey",
+      "A sauce made from fish",
+      "A porridge of wheat and water",
+      "Dates fried in honey"
+     ],
+     "ans": 0,
+     "hint": "It was served with the appetizers.",
+     "steps": [
+      "garum was the fish sauce.",
+      "puls was the porridge.",
+      "mulsum was the drink: wine with honey."
+     ],
+     "ex": {
+      "main": "**Wine sweetened with honey.** Fish sauce is garum, the porridge is puls, and honeyed dates were dessert.",
+      "tip": "mulsum: the sweet drink with the gustātiō."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which modern sauces did *garum* taste like?",
+     "opts": [
+      "Ketchup or mustard",
+      "Soy sauce or fish sauce",
+      "Honey or maple syrup",
+      "Olive oil or vinegar"
+     ],
+     "ans": 1,
+     "hint": "Think about what it was made from.",
+     "steps": [
+      "garum was made from fish.",
+      "Your slides compare its taste to soy sauce or fish sauce.",
+      "Ketchup is how popular it was, not how it tasted."
+     ],
+     "ex": {
+      "main": "**Soy sauce or fish sauce.** It was as POPULAR as ketchup, but it tasted salty and fishy.",
+      "tip": "Popular like ketchup; tasted like fish sauce."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 1,
+     "from": "source",
+     "kind": "spell",
+     "q": "Type the Latin word for dinner.",
+     "opts": [
+      "cena"
+     ],
+     "ans": 0,
+     "hint": "Four letters, the main meal.",
+     "steps": [
+      "Breakfast is ientāculum, lunch prandium.",
+      "Dinner is the third meal.",
+      "It is cena."
+     ],
+     "ex": {
+      "main": "**cena.** The main meal of the day.",
+      "tip": "Type it without the long mark."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 1,
+     "from": "source",
+     "kind": "spell",
+     "q": "Type the Latin word for table.",
+     "opts": [
+      "mensa"
+     ],
+     "ans": 0,
+     "hint": "The couches are set around it.",
+     "steps": [
+      "The couches are lecti.",
+      "The table in the middle has its own word.",
+      "It is mensa."
+     ],
+     "ex": {
+      "main": "**mensa.** It also names the courses: mensae secundae, the dessert tables.",
+      "tip": "Same word as in mensae secundae."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A wealthy host starts the dinner with eggs, olives and shellfish. Which course is this?",
+     "opts": [
+      "caput cēnae",
+      "fercula",
+      "gustātiō",
+      "mensae secundae"
+     ],
+     "ans": 2,
+     "hint": "Which course comes first?",
+     "steps": [
+      "Eggs, olives and shellfish are starters.",
+      "The first course of the cēna is the appetizers.",
+      "That course is the gustātiō."
+     ],
+     "ex": {
+      "main": "**gustātiō.** The fercula and caput cēnae are the main courses; mensae secundae is dessert.",
+      "tip": "gustātiō: the first taste."
+     },
+     "graph": {
+      "table": {
+       "title": "A wealthy cēna",
+       "rows": [
+        [
+         "Appetizers",
+         "?"
+        ],
+        [
+         "Main courses",
+         "fercula"
+        ],
+        [
+         "Dessert",
+         "mensae secundae"
+        ]
+       ],
+       "rowHead": true,
+       "head": [
+        "Course",
+        "Latin"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "order",
+     "q": "Put the day's meals in order, from morning to evening.",
+     "opts": [
+      "ientāculum",
+      "prandium",
+      "cēna",
+      "mensae secundae"
+     ],
+     "ans": 0,
+     "hint": "Breakfast, lunch, dinner, and the end of dinner.",
+     "steps": [
+      "ientāculum is breakfast.",
+      "prandium is lunch.",
+      "cēna is dinner.",
+      "mensae secundae is dessert, the end of the cēna."
+     ],
+     "ex": {
+      "main": "**ientāculum, prandium, cēna, mensae secundae.** Dessert closes the dinner.",
+      "tip": "Light, light, then the main event."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which dish belongs to the *mensae secundae*?",
+     "opts": [
+      "Shellfish",
+      "Olives",
+      "Roast pork",
+      "Honeyed dates"
+     ],
+     "ans": 3,
+     "hint": "mensae secundae is the last stage.",
+     "steps": [
+      "Olives and shellfish are appetizers.",
+      "Roast pork is a main course.",
+      "The sweet one is dessert: honeyed dates."
+     ],
+     "ex": {
+      "main": "**Honeyed dates.** Olives and shellfish open the meal; roast pork is a main course.",
+      "tip": "Dessert was sweet: fruit, cakes, honeyed dates."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "At most, how many people could recline in a triclinium without bringing in more couches?",
+     "opts": [
+      "9",
+      "3",
+      "6",
+      "12"
+     ],
+     "ans": 0,
+     "hint": "Couches × people per couch.",
+     "steps": [
+      "There were 3 couches.",
+      "Up to 3 people could lie on each.",
+      "3 × 3 = 9."
+     ],
+     "ex": {
+      "main": "**9.** Three couches with up to three diners each.",
+      "tip": "Three couches, three people each."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What did most poor Romans eat for dinner?",
+     "opts": [
+      "a whole roast pig",
+      "puls, a wheat porridge",
+      "stuffed dormice",
+      "peacock"
+     ],
+     "ans": 1,
+     "hint": "The courses were for the wealthy.",
+     "steps": [
+      "A roast pig, dormice and peacock were banquet food.",
+      "Most Romans could not afford courses.",
+      "Their dinner was puls, porridge of ground wheat and water."
+     ],
+     "ex": {
+      "main": "**puls, a wheat porridge.** Vegetables or meat went in when there were any.",
+      "tip": "cēna meant porridge for most people."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which meat was very common at a Roman dinner?",
+     "opts": [
+      "Ostrich",
+      "Chicken",
+      "Pork",
+      "Peacock"
+     ],
+     "ans": 2,
+     "hint": "One was \"kind of rare\", and two were for showing off.",
+     "steps": [
+      "Chicken was fairly rare.",
+      "Ostrich and peacock were exotic dishes to impress guests.",
+      "Pork was very common."
+     ],
+     "ex": {
+      "main": "**Pork.** Sometimes a whole roast pig was the star dish.",
+      "tip": "Common: pork. Rare: chicken. Showing off: ostrich, peacock."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What was a typical Roman *prandium*?",
+     "opts": [
+      "Honeyed dates and fruit",
+      "Bread and salt",
+      "Several courses ending in dessert",
+      "Fish or eggs with vegetables"
+     ],
+     "ans": 3,
+     "hint": "prandium was the midday meal.",
+     "steps": [
+      "Bread and salt was breakfast.",
+      "Courses and dessert were a rich cēna.",
+      "Lunch was light: fish or eggs with vegetables."
+     ],
+     "ex": {
+      "main": "**Fish or eggs with vegetables.** Light, like breakfast, but more than bread.",
+      "tip": "prandium: midday."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A host invites a senator he wants to honor and two neighbors. Where should the senator recline?",
+     "opts": [
+      "lectus medius",
+      "lectus imus",
+      "lectus summus",
+      "beside the open side, near the slaves"
+     ],
+     "ans": 0,
+     "hint": "The guest of honor has a couch of their own.",
+     "steps": [
+      "lectus imus is for the host and family.",
+      "lectus summus is for the regular guests, like the neighbors.",
+      "The guest of honor goes on lectus medius."
+     ],
+     "ex": {
+      "main": "**lectus medius.** The neighbors are regular guests on lectus summus, and the host keeps lectus imus.",
+      "tip": "Where you lay showed how important you were."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A host plans the fercula with seafood, birds and pork. How would they usually be arranged?",
+     "opts": [
+      "Everything served together at once",
+      "One course for each food type",
+      "All of it during the gustātiō",
+      "Only at the mensae secundae"
+     ],
+     "ans": 1,
+     "hint": "The fercula were a series.",
+     "steps": [
+      "The fercula were several courses, up to seven.",
+      "They were usually separated by food type.",
+      "So seafood, birds and pork each get their own course."
+     ],
+     "ex": {
+      "main": "**One course for each food type.** The gustātiō is appetizers and mensae secundae dessert.",
+      "tip": "A series of courses, each its own kind."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "In the Apicius recipe \"salt fish without fish\", what is shaped like a fish?",
+     "opts": [
+      "Bread soaked in milk",
+      "Minced dormouse meat",
+      "Ground cooked liver",
+      "Stoned dates"
+     ],
+     "ans": 2,
+     "hint": "The recipe uses rabbit, goat, lamb or chicken.",
+     "steps": [
+      "The recipe cooks liver.",
+      "The liver is ground with pepper, garum and oil.",
+      "Then it is shaped into a fish."
+     ],
+     "ex": {
+      "main": "**Ground cooked liver.** Dormouse meat went into stuffed dormice, and bread and dates into the sweets.",
+      "tip": "A dish pretending to be another dish: a dinner-party trick."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Why did a rich host serve ostriches or peacocks?",
+     "opts": [
+      "Because guests of honor ate only birds",
+      "Because they were the cheapest meats",
+      "Because pork was not allowed",
+      "To impress the guests"
+     ],
+     "ans": 3,
+     "hint": "Exotic means unusual and hard to get.",
+     "steps": [
+      "Pork was very common, so it was allowed.",
+      "Exotic birds were hard to get, so not cheap.",
+      "Serving them showed off the host's wealth."
+     ],
+     "ex": {
+      "main": "**To impress the guests.** A rare dish showed how rich the host was.",
+      "tip": "A banquet was a show as well as a meal."
+     }
+    }
+   ],
+   "round": 10,
+   "libv": 1
+  }
+ }
+}
