@@ -1,0 +1,579 @@
+{
+ "v": 4,
+ "records": {
+  "unit-eng-gram-clauses": {
+   "id": "unit-eng-gram-clauses",
+   "type": "unit",
+   "updatedAt": 1796205481077,
+   "classId": "english",
+   "quarter": 2,
+   "title": "Grammar Test · 2 Clauses and Appositives",
+   "srcName": "Grammar Test practice deck (Drive, English 8)",
+   "source": "Grammar Test practice deck (Drive, English 8)",
+   "summary": {
+    "text": "Adjective clauses and appositives from the grammar test practice deck: what they modify or rename, and whether they are essential (no commas) or nonessential (commas). Also adverb and noun clauses, so a clause can be told apart from the adjective kind.",
+    "from": "source"
+   },
+   "why": {
+    "text": "The deck asks you to label clauses as essential or nonessential and to write sentences with a particular appositive and clause. The commas are what change, and they change the meaning.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Find an adjective clause and the word it modifies",
+     "from": "source"
+    },
+    {
+     "text": "Tell essential from nonessential clauses and appositives, and punctuate each",
+     "from": "source"
+    },
+    {
+     "text": "Choose who, whom, whose, which or that",
+     "from": "added"
+    },
+    {
+     "text": "Tell an adjective clause from an adverb or noun clause",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the class’s grammar test practice deck (answers in its speaker notes); the rule cards are ours. Two of the deck’s answers disagree with how these are usually labelled, so they are taught on cards and graded nowhere: the model sentence “I wanted to go fishing where the … monster was rumored to be” is given as an infinitive plus an ADJECTIVE clause, but a “where” clause after a verb, with no noun to modify, is usually called an adverb clause; and in the Animal Farm item, “that Animal Farm would need a broker and that the commissions would be worth having” is keyed as essential clauses modifying “anyone,” though they read as noun clauses, the objects of “realized.” Worth asking her teacher. The deck itself prints no test date, so check the date with her teacher. Every graded question uses a fresh sentence; the deck’s own quotations appear only on cards, as worked examples.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Cover each clause in your head and ask: do I still know which one? Then a round of 10.",
+    "minutes": 15,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Clause or phrase",
+     "def": "**A clause has its own subject and verb; a phrase does not.**\n• An independent clause can stand alone as a sentence.\n• A dependent clause cannot.",
+     "hint": "Subject + verb = clause.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "Adjective clause",
+     "def": "**A dependent clause that modifies a noun or pronoun.**\n• It usually begins with who, whom, whose, which or that.\n• It usually comes right after the noun it modifies.",
+     "hint": "Which one? What kind? Answered by a whole clause.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "Who, whom, whose",
+     "def": "**Who is a subject, whom is an object, whose shows ownership.**\n• the student who won (who won)\n• the student whom we chose (we chose whom)\n• the dog whose collar jingles",
+     "hint": "Who = he, whom = him.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Essential clause",
+     "def": "**An adjective clause you need in order to know which one is meant. No commas.**\n• Also called restrictive (the deck writes ER).\n• Deck example: “a fellow Pikachu that is in a weakened state” — which Pikachu? the weakened one.",
+     "hint": "Needed to identify = no commas.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Nonessential clause",
+     "def": "**An adjective clause that adds extra information. Set off with commas.**\n• Also called nonrestrictive (the deck writes NR).\n• Deck example: “Atticus, whose collar seemed to worry him” modifies Atticus.",
+     "hint": "Extra = commas.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "The remove-it test",
+     "def": "**Cover the clause. If you still know exactly who or what is meant, it is nonessential.**\n• “My brother, who lives in Denver, is a pilot” — one brother; the clause is extra.\n• “My brother who lives in Denver is a pilot” — more than one brother; the clause picks him out.",
+     "hint": "Commas change the meaning.",
+     "from": "added",
+     "graph": {
+      "table": {
+       "title": "Essential or nonessential",
+       "head": [
+        "",
+        "Essential",
+        "Nonessential"
+       ],
+       "rows": [
+        [
+         "Commas?",
+         "No",
+         "Yes, on both sides"
+        ],
+        [
+         "Can you remove it?",
+         "No, the meaning changes",
+         "Yes, it is extra"
+        ],
+        [
+         "Usual words",
+         "that, who",
+         "which, who"
+        ],
+        [
+         "Clause example",
+         "the bike that I borrowed",
+         "Ana, who plays chess,"
+        ],
+        [
+         "Appositive example",
+         "my cousin Ana",
+         "Ana, my cousin,"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c6",
+     "term": "Appositive",
+     "def": "**A noun or noun phrase placed beside another noun to rename it.**\n• Deck example: “a sly-looking little man with side whiskers, a solicitor in a very small way of business”\n• “a solicitor …” renames man: a nonessential appositive (the deck writes N.A).",
+     "hint": "A second name for the same thing.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Essential appositive",
+     "def": "**An appositive needed to identify which one. No commas.**\n• Deck example: “My friend Max, who is running for mayor, is only 4 feet tall.”\n• “Max” is essential (which friend?), and the who-clause is nonessential.",
+     "hint": "Which friend? Max. No commas.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "“Which” pointing at a whole idea",
+     "def": "**Sometimes “which” refers back to a whole action, not one noun.**\n• Deck example: “Your son was quoting Cornelius Nepos …, which shows that he's quite advanced for his age.”\n• What shows he is advanced? The quoting.",
+     "hint": "Ask what the “which” clause is about.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Adverb clause",
+     "def": "**A dependent clause that modifies a verb, adjective or adverb.**\n• It begins with a subordinating conjunction: because, when, if, although, after, where.\n• It tells why, when, where, how or under what condition.",
+     "hint": "Because, when, if, after, where…",
+     "from": "added"
+    },
+    {
+     "id": "c10",
+     "term": "“Where” clauses: adjective or adverb",
+     "def": "**After a noun, a “where” clause is an adjective clause; after a verb, it is usually an adverb clause.**\n• “the lake where the monster lives” — modifies lake (adjective).\n• “I went fishing where the monster lives” — tells where I went (adverb).\n• The deck’s model answer counts the second kind as an adjective clause; ask which your teacher wants.",
+     "hint": "Is there a noun right before “where”?",
+     "from": "added"
+    },
+    {
+     "id": "c11",
+     "term": "Noun clause",
+     "def": "**A dependent clause that does a noun's job, such as the direct object.**\n• “She realized that the bridge was out” — realized what? that the bridge was out.\n• A “that” clause right after a verb like realized, knew or said is usually a noun clause, not an adjective clause.",
+     "hint": "Answers “what?” after the verb.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “The bike that I borrowed has a flat tire,” which word begins the adjective clause?",
+     "opts": [
+      "that",
+      "bike",
+      "borrowed",
+      "has"
+     ],
+     "ans": 0,
+     "hint": "Look for a relative pronoun.",
+     "steps": [
+      "Find the clause with its own subject and verb: I borrowed.",
+      "It is introduced by the relative pronoun right before it.",
+      "That word is “that.”",
+      "The clause “that I borrowed” modifies bike."
+     ],
+     "ex": {
+      "main": "**that.** Relative pronouns (who, whom, whose, which, that) open adjective clauses, and “that I borrowed” tells which bike.",
+      "tip": "The clause comes right after the noun it describes."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “The coach handed the trophy to Jordan, whose free throw won the game,” which word does the adjective clause modify?",
+     "opts": [
+      "trophy",
+      "Jordan",
+      "coach",
+      "game"
+     ],
+     "ans": 1,
+     "hint": "Whose free throw?",
+     "steps": [
+      "The clause is “whose free throw won the game.”",
+      "It sits right after Jordan.",
+      "Ask whose free throw: Jordan’s.",
+      "So it modifies Jordan."
+     ],
+     "ex": {
+      "main": "**Jordan.** It was Jordan’s free throw, and an adjective clause usually modifies the noun right before it.",
+      "tip": "“Whose” shows ownership; ask who owns the thing."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence punctuates its nonessential clause correctly?",
+     "opts": [
+      "Mount Everest, which sits on the Nepal border is the tallest mountain.",
+      "Mount Everest which sits on the Nepal border, is the tallest mountain.",
+      "Mount Everest, which sits on the Nepal border, is the tallest mountain.",
+      "Mount Everest which sits on the Nepal border is the tallest mountain."
+     ],
+     "ans": 2,
+     "hint": "There is only one Mount Everest.",
+     "steps": [
+      "There is only one Mount Everest, so the clause does not tell which one.",
+      "That makes the clause nonessential.",
+      "A nonessential clause in the middle needs a comma on BOTH sides.",
+      "Only the first version has both commas."
+     ],
+     "ex": {
+      "main": "**Mount Everest, which sits on the Nepal border, is the tallest mountain.** A nonessential clause is set off on both sides.",
+      "tip": "One comma is the most common mistake: commas come in pairs here."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Is the clause in “Students who finish early may read quietly” essential or nonessential?",
+     "opts": [
+      "Nonessential, so it takes no commas",
+      "Nonessential, so it needs commas",
+      "Essential, but it still needs commas",
+      "Essential, so it takes no commas"
+     ],
+     "ans": 3,
+     "hint": "Cover the clause. Do you still know which students?",
+     "steps": [
+      "Cover the clause: “Students may read quietly.”",
+      "That changes the meaning: now all students may read.",
+      "The clause is needed to say WHICH students.",
+      "So it is essential and takes no commas."
+     ],
+     "ex": {
+      "main": "**Essential, so it takes no commas.** Only the students who finish early may read, so removing the clause changes the meaning.",
+      "tip": "Needed to identify means no commas."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence tells you the speaker has more than one brother?",
+     "opts": [
+      "My brother who lives in Denver is a pilot.",
+      "My brother, who lives in Denver, is a pilot.",
+      "My brother, a pilot, lives out in Denver.",
+      "My only brother lives in Denver as a pilot."
+     ],
+     "ans": 0,
+     "hint": "Which version uses the clause to pick one brother out?",
+     "steps": [
+      "Commas around a clause mean it is extra information.",
+      "No commas mean the clause is needed to say which one.",
+      "You only need to say which brother if there is more than one.",
+      "So “My brother who lives in Denver is a pilot” means more than one brother."
+     ],
+     "ex": {
+      "main": "**My brother who lives in Denver is a pilot.** With no commas the clause is essential: it picks out one brother from several.",
+      "tip": "Commas are not decoration; they change the meaning."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Our neighbor, a retired firefighter, fixed the fence,” what is “a retired firefighter”?",
+     "opts": [
+      "An essential appositive renaming “neighbor”",
+      "A nonessential appositive renaming “neighbor”",
+      "An adjective clause modifying “neighbor”",
+      "A participial phrase modifying “fence”"
+     ],
+     "ans": 1,
+     "hint": "Does it have its own verb?",
+     "steps": [
+      "The words have no subject and verb, so it is not a clause.",
+      "It is a noun phrase sitting beside “neighbor,” renaming it.",
+      "It is set off with commas and adds extra information.",
+      "So it is a nonessential appositive."
+     ],
+     "ex": {
+      "main": "**A nonessential appositive renaming “neighbor.”** It is a noun phrase giving a second name, set off by commas because it is extra.",
+      "tip": "Appositive = noun beside noun. Clause = subject and verb."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence uses an ESSENTIAL appositive?",
+     "opts": [
+      "Langston Hughes, who was a poet, loved jazz.",
+      "Langston Hughes, a poet, wrote about Harlem.",
+      "The poet Langston Hughes wrote about Harlem.",
+      "Harlem, a part of New York, inspired him."
+     ],
+     "ans": 2,
+     "hint": "Which appositive has no commas because it is needed?",
+     "steps": [
+      "An essential appositive identifies which one and takes no commas.",
+      "“The poet” could be any poet; “Langston Hughes” tells which.",
+      "The other appositives are set off with commas, and one option is a clause.",
+      "So “The poet Langston Hughes wrote about Harlem” is the essential one."
+     ],
+     "ex": {
+      "main": "**The poet Langston Hughes wrote about Harlem.** Without the name you would not know which poet, so no commas.",
+      "tip": "The same pattern as “my friend Max.”"
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “We pitched our tent in a clearing where the ground was flat,” what is “where the ground was flat”?",
+     "opts": [
+      "An adjective clause modifying the noun “tent”",
+      "An appositive renaming “clearing”",
+      "A noun clause, the object of “in”",
+      "An adjective clause modifying “clearing”"
+     ],
+     "ans": 3,
+     "hint": "Which clearing?",
+     "steps": [
+      "The clause has its own subject and verb: ground was.",
+      "It comes right after the noun “clearing.”",
+      "It tells which clearing: the one where the ground was flat.",
+      "So it is an adjective clause modifying “clearing.”"
+     ],
+     "ex": {
+      "main": "**An adjective clause modifying “clearing.”** A “where” clause right after a place noun tells which place.",
+      "tip": "Noun right before “where”: adjective clause."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which word correctly completes the sentence? “The student ___ won the spelling bee will read the announcements.”",
+     "opts": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+     ],
+     "ans": 0,
+     "hint": "The blank is the subject of “won.”",
+     "steps": [
+      "The clause is “___ won the spelling bee.”",
+      "The blank is the subject of “won,” and it refers to a person.",
+      "“Whom” is for objects, “which” is for things, “whose” shows ownership.",
+      "So the answer is “who.”"
+     ],
+     "ex": {
+      "main": "**who.** It is the subject of “won” and it refers to a person.",
+      "tip": "Swap in he or him: he won, so who."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which word correctly completes the sentence? “The dog ___ collar jingles lives next door.”",
+     "opts": [
+      "who",
+      "whose",
+      "which",
+      "that"
+     ],
+     "ans": 1,
+     "hint": "The collar belongs to the dog.",
+     "steps": [
+      "The clause tells something about the dog’s collar.",
+      "The collar belongs to the dog, so the clause shows ownership.",
+      "Ownership is shown with “whose.”",
+      "So the answer is “whose.”"
+     ],
+     "ex": {
+      "main": "**whose.** It shows the collar belongs to the dog; who, which and that cannot show ownership.",
+      "tip": "“Whose” works for animals and things as well as people."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence has a comma error with its appositive, if the speaker has only one best friend?",
+     "opts": [
+      "I listen when Ellie plays the cello.",
+      "Ellie, my best friend, plays the cello.",
+      "My best friend, Ellie plays the cello.",
+      "Ellie plays the cello, my favorite one."
+     ],
+     "ans": 2,
+     "hint": "A nonessential appositive in the middle needs two commas.",
+     "steps": [
+      "With one best friend, “Ellie” just renames her, so it is nonessential.",
+      "A nonessential appositive in the middle of a sentence needs a comma on both sides.",
+      "“My best friend, Ellie plays the cello” has only one.",
+      "That is the comma error."
+     ],
+     "ex": {
+      "main": "**My best friend, Ellie plays the cello.** The closing comma after Ellie is missing, so “Ellie plays” reads as the subject and verb.",
+      "tip": "Opening comma, closing comma: they travel as a pair."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence contains BOTH an essential appositive and a nonessential adjective clause?",
+     "opts": [
+      "Theo, my cousin, who builds model rockets, launched one today.",
+      "Theo, my cousin, launched a model rocket that he built by himself.",
+      "My cousin Theo launched the model rocket that he built by himself.",
+      "My cousin Theo, who builds model rockets, launched one at the park."
+     ],
+     "ans": 3,
+     "hint": "Essential appositive: no commas. Nonessential clause: commas.",
+     "steps": [
+      "“My cousin Theo” has no commas, so Theo is an essential appositive.",
+      "“who builds model rockets” is set off by commas, so it is a nonessential clause.",
+      "The other sentences pair a nonessential appositive or an essential clause.",
+      "So the first sentence has both."
+     ],
+     "ex": {
+      "main": "**My cousin Theo, who builds model rockets, launched one at the park.** Theo picks out which cousin, and the who-clause adds extra detail.",
+      "tip": "This is the same shape as a write-a-sentence task: check each part on its own."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence contains BOTH an infinitive phrase and an adjective clause?",
+     "opts": [
+      "We hoped to find a campsite that had a view of the lake.",
+      "Camping near the lake that night, we watched the sunset.",
+      "We camped beside the lake that our uncle recommended.",
+      "We wanted a campsite with a view of the whole lake."
+     ],
+     "ans": 0,
+     "hint": "Look for to + verb, and for a clause after a noun.",
+     "steps": [
+      "“to find a campsite” is to + verb: an infinitive phrase.",
+      "“that had a view of the lake” has its own verb and modifies campsite: an adjective clause.",
+      "The other sentences have a participle, only a clause, or neither.",
+      "So the first sentence has both."
+     ],
+     "ex": {
+      "main": "**We hoped to find a campsite that had a view of the lake.** It has the infinitive phrase and the adjective clause modifying campsite.",
+      "tip": "Find each requirement separately before you choose."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What sets off a nonessential clause or appositive from the rest of the sentence?",
+     "opts": [
+      "Semicolons",
+      "Commas",
+      "Quotation marks",
+      "Nothing at all"
+     ],
+     "ans": 1,
+     "hint": "Extra information gets a pair of these.",
+     "steps": [
+      "Nonessential means the words are extra information.",
+      "Extra information is set off so the reader can skip it.",
+      "The punctuation used is a pair of commas.",
+      "So the answer is commas."
+     ],
+     "ex": {
+      "main": "**Commas.** A nonessential clause or appositive is set off with commas; an essential one takes none.",
+      "tip": "In the middle of a sentence the commas come in pairs."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Leo finished his homework before dinner, which surprised his parents,” what does the “which” clause refer to?",
+     "opts": [
+      "Just “homework,” the object",
+      "Just “dinner,” the nearest noun",
+      "Leo finishing his homework early",
+      "Just “parents,” the ones surprised"
+     ],
+     "ans": 2,
+     "hint": "What surprised his parents?",
+     "steps": [
+      "Ask what surprised his parents.",
+      "Dinner did not surprise them, and neither did the homework itself.",
+      "What surprised them was that Leo finished it before dinner.",
+      "So the clause refers to the whole action."
+     ],
+     "ex": {
+      "main": "**Leo finishing his homework early.** Here “which” points back at the whole idea, not at the nearest noun.",
+      "tip": "The deck’s Monte Cristo item works the same way: the quoting is what shows he is advanced."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “The museum, which opened last spring, has a dinosaur skeleton,” why is the clause set off with commas?",
+     "opts": [
+      "It begins with a verb",
+      "It tells which museum is meant",
+      "It is a noun clause",
+      "It adds extra information"
+     ],
+     "ans": 3,
+     "hint": "Cover the clause.",
+     "steps": [
+      "Cover the clause: “The museum has a dinosaur skeleton.”",
+      "You still know which museum is meant.",
+      "So the clause only adds extra information.",
+      "Extra information is nonessential and takes commas."
+     ],
+     "ex": {
+      "main": "**It adds extra information.** The clause is nonessential: the sentence still identifies the museum without it.",
+      "tip": "“Which” with commas is the usual nonessential pattern."
+     }
+    }
+   ],
+   "round": 10,
+   "prep": true,
+   "libv": 1
+  }
+ }
+}

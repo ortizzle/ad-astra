@@ -1,0 +1,594 @@
+{
+ "v": 4,
+ "records": {
+  "unit-eng-gram-agree": {
+   "id": "unit-eng-gram-agree",
+   "type": "unit",
+   "updatedAt": 1796205481084,
+   "classId": "english",
+   "quarter": 2,
+   "title": "Grammar Test · 4 Agreement and Sentence Errors",
+   "srcName": "Grammar Test practice deck (Drive, English 8)",
+   "source": "Grammar Test practice deck (Drive, English 8)",
+   "summary": {
+    "text": "The sentence repairs the grammar test practice deck asks for: fixing fragments, rewriting for parallel structure, choosing verbs and pronouns that agree with their subjects and antecedents (including each, some and “there is”), and fixing unclear pronoun reference.",
+    "from": "source"
+   },
+   "why": {
+    "text": "These are the “select the correct form” and “fix the sentence” items on the deck. Each one comes down to finding the real subject or the real antecedent first.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Fix a fragment that is missing a subject or a main verb",
+     "from": "source"
+    },
+    {
+     "text": "Rewrite a list with parallel structure",
+     "from": "source"
+    },
+    {
+     "text": "Choose the verb and pronoun that agree with indefinite pronouns, “some of” and “there is”",
+     "from": "source"
+    },
+    {
+     "text": "Fix unclear pronoun reference",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the class’s grammar test practice deck (answers in its speaker notes); the rule cards are ours. Every answer in this part of the deck checks out. One deck sentence reads “Any of persons will compete…”, probably missing “the”; its answer (it, means, they) is right either way, and the same shape is practiced here with a fresh sentence. The deck itself prints no test date, so check the date with her teacher. Every graded question uses a fresh sentence; the deck’s own quotations appear only on cards, as worked examples.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "For every blank, find the real subject first. Then a round of 10.",
+    "minutes": 15,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Sentence fragment",
+     "def": "**A group of words punctuated as a sentence that is missing a subject, a main verb, or a complete thought.**\n• A dependent clause alone is a fragment: “Because the bus was late.”",
+     "hint": "Who did what? If one is missing, it is a fragment.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "Fixing a missing subject",
+     "def": "**Add a subject that does the action.**\n• Deck example: “Runs from the park northward to the bench and then south.”\n• Fixed: “The path runs from the park northward to the bench and then south.”",
+     "hint": "Who or what runs?",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Fixing a missing main verb",
+     "def": "**A long subject with clauses attached still needs a main verb.**\n• Deck example: “Scout, who is often stopped by the expectation that something will be in the tree …”\n• Fixed by adding “… is the main character of the story.”",
+     "hint": "Scout … what? Give her a verb.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Parallel structure",
+     "def": "**Items in a list or pair use the same grammatical form.**\n• Deck example: “Mary likes hiking, swimming, and to ride a bicycle” → “hiking, swimming, and riding a bike.”\n• All -ing, or all “to” verbs, or all adjectives: never a mix.",
+     "hint": "Match the first item.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Subject–verb agreement",
+     "def": "**A singular subject takes a singular verb; a plural subject takes a plural verb.**\n• Singular present verbs usually end in -s: the dog runs, the dogs run.\n• Ignore prepositional phrases between them: “The box of photos sits.”",
+     "hint": "Cross out “of …” phrases first.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Always-singular pronouns",
+     "def": "**Each, either, neither, one, and every -one, -body and -thing word are singular.**\n• Deck example: “Each of the tigers looks at ease in its cage.”\n• “of the tigers” does not change it: each is still one.",
+     "hint": "Each = each one.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Some, any, none, all, most",
+     "def": "**These can be singular or plural: look at the noun after “of.”**\n• Deck example: “Some of the cereal always falls” — cereal is one mass, so singular.\n• “Some of the cookies fall” — cookies are many, so plural.",
+     "hint": "SANAM: check the noun after “of.”",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Indefinite pronouns",
+       "head": [
+        "Always singular",
+        "Always plural",
+        "Depends on the noun after “of”"
+       ],
+       "rows": [
+        [
+         "each, either, neither, one",
+         "both, few",
+         "some"
+        ],
+        [
+         "everyone, everybody, everything",
+         "many, several",
+         "any, none"
+        ],
+        [
+         "someone, anybody, nobody",
+         "others",
+         "all, most"
+        ]
+       ],
+       "note": "Cross out any phrase between the subject and the verb before choosing."
+      }
+     }
+    },
+    {
+     "id": "c7",
+     "term": "“There is” and “there are”",
+     "def": "**After “there,” the subject comes AFTER the verb, so find it first.**\n• Deck example: “there is always my pet raccoon waiting” — one raccoon, so is.\n• “There are two raccoons” — plural.",
+     "hint": "There is one, there are many.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Pronoun–antecedent agreement",
+     "def": "**A pronoun must match the noun it stands for in number.**\n• Singular antecedent → its, his, her: “Each of the tigers looks at ease in its cage.”\n• Plural antecedent → they, their.",
+     "hint": "Find the antecedent, then match it.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Unclear pronoun reference",
+     "def": "**If a pronoun could point to two different nouns, rewrite so only one meaning is possible.**\n• Deck example: “After the planes unloaded the passengers, they left the terminal.” Who left?\n• Fixed: “After they were unloaded from the plane, the passengers left the terminal.”",
+     "hint": "Two possible antecedents = rewrite.",
+     "from": "source"
+    },
+    {
+     "id": "c10",
+     "term": "A pronoun with two possible people",
+     "def": "**Replace the pronoun with the person's name, or reorder the sentence.**\n• Deck example: Washington and Adams had a difficult relationship, “which he wrote about.” Which he?\n• Fixed by naming Adams as the writer.",
+     "hint": "Name the person.",
+     "from": "source"
+    },
+    {
+     "id": "c11",
+     "term": "“It” for a situation",
+     "def": "**“It” can stand for a whole situation, not a person.**\n• “Any of the players will compete if it means they can win” — it = competing; they = the players.\n• So it takes means, and they matches the plural players.",
+     "hint": "It means what? The situation.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which of these is a sentence fragment?",
+     "opts": [
+      "Sprinted across the field and over the fence.",
+      "The fox sprinted across the field.",
+      "Sprint across the field!",
+      "The fox sprinted, and the hound followed it."
+     ],
+     "ans": 0,
+     "hint": "Who sprinted?",
+     "steps": [
+      "Check each for a subject and a verb.",
+      "“Sprint across the field!” is a command; the subject “you” is understood.",
+      "“Sprinted across the field and over the fence” never says who sprinted.",
+      "So it is the fragment."
+     ],
+     "ex": {
+      "main": "**Sprinted across the field and over the fence.** It has a verb but no subject, and it is not a command.",
+      "tip": "Commands are complete: the subject is an understood “you.”"
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "“The scientist, who had studied volcanoes for thirty years and written two books about them.” What is the best fix?",
+     "opts": [
+      "Delete the comma that follows the word “scientist”",
+      "Give “scientist” a main verb, like “led the trip”",
+      "Change “who” to “which” to fix the clause",
+      "Put a period after “thirty years” and stop there"
+     ],
+     "ans": 1,
+     "hint": "The scientist … did what?",
+     "steps": [
+      "The subject is “The scientist.”",
+      "Everything after it belongs to the “who” clause.",
+      "The scientist never gets a main verb of her own.",
+      "Adding one, like “led the trip,” makes it a sentence."
+     ],
+     "ex": {
+      "main": "**Give “scientist” a main verb, like “led the trip.”** A long clause after the subject does not count as the main verb.",
+      "tip": "Same problem as a subject followed by only a clause: finish the thought."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why is “Because the bus broke down on the highway.” a fragment?",
+     "opts": [
+      "It has no verb, so nothing happens in it",
+      "It has no subject, so nobody does anything",
+      "It is a dependent clause standing alone",
+      "It is too short to be a sentence"
+     ],
+     "ans": 2,
+     "hint": "What does “Because” do to the clause?",
+     "steps": [
+      "The words have a subject (bus) and a verb (broke down).",
+      "But “Because” makes the clause depend on another one.",
+      "A dependent clause cannot stand alone.",
+      "So it is a fragment; it needs a main clause."
+     ],
+     "ex": {
+      "main": "**It is a dependent clause standing alone.** “Because” leaves the reader waiting for what happened as a result.",
+      "tip": "Length has nothing to do with it: “Birds sing.” is a sentence."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence has parallel structure?",
+     "opts": [
+      "Our coach told us to stretch, hydrate, and resting.",
+      "Our coach told us to stretch, hydrating, and to rest.",
+      "Our coach told us stretching, to hydrate, and rest.",
+      "Our coach told us to stretch, to hydrate, and to rest."
+     ],
+     "ans": 3,
+     "hint": "Every item in the list should match.",
+     "steps": [
+      "Look at the three items in each list.",
+      "Only the first uses the same form every time: to stretch, to hydrate, to rest.",
+      "The others mix infinitives with -ing words.",
+      "So the first sentence is parallel."
+     ],
+     "ex": {
+      "main": "**Our coach told us to stretch, to hydrate, and to rest.** All three items are infinitives.",
+      "tip": "Same job, same form."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "“The new library is quiet, spacious, and has comfortable chairs.” Which revision is parallel?",
+     "opts": [
+      "The new library is quiet, spacious, and comfortable.",
+      "The new library is quiet, has space, and comfortable.",
+      "The new library is quiet, spacious, and it has chairs.",
+      "The new library is quieting, spacious, and comfy."
+     ],
+     "ans": 0,
+     "hint": "The first two items are adjectives.",
+     "steps": [
+      "“quiet” and “spacious” are adjectives.",
+      "“has comfortable chairs” is a verb phrase, so the list is not parallel.",
+      "Turn the third item into an adjective too: comfortable.",
+      "So “quiet, spacious, and comfortable” is parallel."
+     ],
+     "ex": {
+      "main": "**The new library is quiet, spacious, and comfortable.** All three items are now adjectives.",
+      "tip": "Match the form of the items that are already there."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which verb is correct? “Each of the puppies ___ a blue collar.”",
+     "opts": [
+      "wear",
+      "wears",
+      "are wearing",
+      "have worn"
+     ],
+     "ans": 1,
+     "hint": "Cross out “of the puppies.”",
+     "steps": [
+      "Cross out the phrase “of the puppies.”",
+      "The subject is “Each.”",
+      "“Each” is always singular.",
+      "So the singular verb “wears” is correct."
+     ],
+     "ex": {
+      "main": "**wears.** The subject is “Each,” which is singular; “puppies” is inside a prepositional phrase.",
+      "tip": "The noun nearest the verb is not always the subject."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which verb is correct? “Some of the milk ___ spilled on the floor.”",
+     "opts": [
+      "were",
+      "have",
+      "has",
+      "are"
+     ],
+     "ans": 2,
+     "hint": "Is milk one mass or many things?",
+     "steps": [
+      "“Some” can be singular or plural.",
+      "Look at the noun after “of”: milk.",
+      "Milk cannot be counted one by one, so it is singular.",
+      "So the singular verb “has” is correct."
+     ],
+     "ex": {
+      "main": "**has.** With some, any, none, all and most, the noun after “of” decides, and milk is singular.",
+      "tip": "Like the deck’s “Some of the cereal always falls.”"
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which verb is correct? “Most of the marbles ___ under the couch whenever the floor tilts.”",
+     "opts": [
+      "has rolled",
+      "rolls",
+      "is rolling",
+      "roll"
+     ],
+     "ans": 3,
+     "hint": "Marbles: one or many?",
+     "steps": [
+      "“Most” can be singular or plural.",
+      "Look at the noun after “of”: marbles.",
+      "Marbles are many separate things, so it is plural.",
+      "So the plural verb “roll” is correct."
+     ],
+     "ex": {
+      "main": "**roll.** “Most of the marbles” is plural because marbles is plural, and a plural subject takes the verb without -s.",
+      "tip": "Change “marbles” to “sand” and it would become “rolls.”"
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which verb is correct? “There ___ two squirrels in the bird feeder again.”",
+     "opts": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "ans": 0,
+     "hint": "Find the subject after the verb.",
+     "steps": [
+      "“There” is never the subject.",
+      "The subject comes after the verb: two squirrels.",
+      "Two squirrels is plural.",
+      "So the plural verb “are” is correct."
+     ],
+     "ex": {
+      "main": "**are.** The real subject, “two squirrels,” follows the verb and is plural.",
+      "tip": "There is one, there are many."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which verb is correct? “The box of old photographs ___ in the attic.”",
+     "opts": [
+      "sit",
+      "sits",
+      "are sitting",
+      "have sat"
+     ],
+     "ans": 1,
+     "hint": "What is in the attic?",
+     "steps": [
+      "Cross out the phrase “of old photographs.”",
+      "The subject is “The box.”",
+      "One box is singular.",
+      "So the singular verb “sits” is correct."
+     ],
+     "ex": {
+      "main": "**sits.** The subject is “box,” not “photographs,” which sits inside a prepositional phrase.",
+      "tip": "Cross out “of …” before you choose a verb."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which pronoun is correct? “Neither of the girls remembered ___ umbrella.”",
+     "opts": [
+      "its",
+      "their",
+      "her",
+      "them"
+     ],
+     "ans": 2,
+     "hint": "Neither = not either one.",
+     "steps": [
+      "The antecedent is “Neither,” not “girls.”",
+      "“Neither” is always singular.",
+      "It refers to one girl at a time.",
+      "So the singular pronoun “her” matches."
+     ],
+     "ex": {
+      "main": "**her.** “Neither” is singular, and it refers to a girl, so the pronoun is “her.”",
+      "tip": "“Their” would match “girls,” but girls is not the antecedent."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which pronoun is correct? “Every one of the bicycles had a bell on ___ handlebars.”",
+     "opts": [
+      "his",
+      "their",
+      "it’s",
+      "its"
+     ],
+     "ans": 3,
+     "hint": "“Every one” is one bicycle at a time.",
+     "steps": [
+      "The antecedent is “Every one,” which is singular.",
+      "It refers to a bicycle, a thing.",
+      "The singular possessive for a thing is “its.”",
+      "“It’s” means “it is,” so it cannot show ownership."
+     ],
+     "ex": {
+      "main": "**its.** “Every one” is singular and refers to a thing, so the possessive is “its,” with no apostrophe.",
+      "tip": "It’s = it is. Its = belonging to it."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which pronoun is correct? “Any of the runners can enter if ___ register by Friday.”",
+     "opts": [
+      "they",
+      "it",
+      "he or she",
+      "each"
+     ],
+     "ans": 0,
+     "hint": "Any of the runners: one or many?",
+     "steps": [
+      "“Any” can be singular or plural.",
+      "Look at the noun after “of”: runners, which is plural.",
+      "The verb “register” is plural too.",
+      "So the plural pronoun “they” matches."
+     ],
+     "ex": {
+      "main": "**they.** “Any of the runners” is plural, and the plural verb “register” needs a plural subject.",
+      "tip": "“He or she” would need “registers.”"
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which choices are correct? “Any of the campers can join the hike if (it/they) (means/mean) (it/they) can get back before dark.”",
+     "opts": [
+      "they, mean, they",
+      "it, means, they",
+      "it, means, it",
+      "they, means, it"
+     ],
+     "ans": 1,
+     "hint": "What does the first pronoun stand for?",
+     "steps": [
+      "The first pronoun stands for the situation: joining the hike.",
+      "A situation is singular: “it means.”",
+      "The second pronoun stands for the campers, which is plural.",
+      "So the answer is it, means, they."
+     ],
+     "ex": {
+      "main": "**it, means, they.** “It” is the situation and takes “means”; “they” is the campers.",
+      "tip": "Two pronouns, two different antecedents."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which choices are correct? “Each of the backpacks (has/have) a pocket on (its/their) side, and there (is/are) a water bottle in every pocket.”",
+     "opts": [
+      "has, their, is",
+      "have, their, are",
+      "has, its, is",
+      "have, its, are"
+     ],
+     "ans": 2,
+     "hint": "Each is singular, and so is one water bottle.",
+     "steps": [
+      "“Each” is singular, so the verb is “has.”",
+      "The pronoun for each backpack is the singular “its.”",
+      "After “there,” the subject is “a water bottle,” singular.",
+      "So the answer is has, its, is."
+     ],
+     "ex": {
+      "main": "**has, its, is.** Each is singular, so verb and pronoun are singular; “a water bottle” takes “is.”",
+      "tip": "Find the true subject for every blank separately."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "“When Rosa called Mia, she was upset.” Which revision makes the pronoun reference clear?",
+     "opts": [
+      "Mia and Rosa talked, and she was upset.",
+      "When Rosa called Mia, she was very upset.",
+      "When she called Mia, Rosa’s friend cried.",
+      "Rosa was upset when she called Mia."
+     ],
+     "ans": 3,
+     "hint": "Who was upset?",
+     "steps": [
+      "In the original, “she” could be Rosa or Mia.",
+      "A clear revision leaves only one possible meaning.",
+      "“Rosa was upset when she called Mia” names who was upset first.",
+      "The other versions still leave “she” unclear."
+     ],
+     "ex": {
+      "main": "**Rosa was upset when she called Mia.** Naming Rosa as the one who was upset removes the doubt.",
+      "tip": "When a pronoun could mean two people, name one of them."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "“After the trucks delivered the boxes, they were stacked in the hallway.” Which revision is clearest?",
+     "opts": [
+      "The boxes were stacked in the hallway after the trucks delivered them.",
+      "After the trucks delivered the boxes, they were all stacked up.",
+      "After they delivered the boxes, they were stacked in the hallway.",
+      "The trucks delivered the boxes, and they were stacked in the hall."
+     ],
+     "ans": 0,
+     "hint": "What was stacked: trucks or boxes?",
+     "steps": [
+      "In the original, “they” could mean the trucks or the boxes.",
+      "The clear version names the boxes as the thing stacked.",
+      "Then “them” can only mean the boxes, since trucks cannot deliver themselves.",
+      "So the first revision is clearest."
+     ],
+     "ex": {
+      "main": "**The boxes were stacked in the hallway after the trucks delivered them.** It names what was stacked, so the pronoun has one possible antecedent.",
+      "tip": "Like the deck’s planes and passengers."
+     }
+    }
+   ],
+   "round": 10,
+   "prep": true,
+   "libv": 1
+  }
+ }
+}

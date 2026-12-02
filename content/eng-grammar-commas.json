@@ -1,0 +1,556 @@
+{
+ "v": 4,
+ "records": {
+  "unit-eng-gram-commas": {
+   "id": "unit-eng-gram-commas",
+   "type": "unit",
+   "updatedAt": 1796205481081,
+   "classId": "english",
+   "quarter": 2,
+   "title": "Grammar Test · 3 Commas",
+   "srcName": "Grammar Test practice deck (Drive, English 8)",
+   "source": "Grammar Test practice deck (Drive, English 8)",
+   "summary": {
+    "text": "The comma rules the grammar test practice deck asks you to apply when you add commas to a quotation: series, coordinate adjectives, a comma before a coordinating conjunction joining two sentences, direct address, interjections and repeated words, introductory elements, and extra information.",
+    "from": "source"
+   },
+   "why": {
+    "text": "The deck’s add-the-commas items each hide several different rules in one passage. Naming the rule for each comma is how you put every one in the right place and none in the wrong one.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Add commas to a passage and name the rule behind each one",
+     "from": "source"
+    },
+    {
+     "text": "Tell coordinate adjectives from cumulative ones",
+     "from": "source"
+    },
+    {
+     "text": "Use a comma before a coordinating conjunction only between two complete sentences",
+     "from": "source"
+    },
+    {
+     "text": "Set off direct address, interjections and appositives",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the class’s grammar test practice deck (answers in its speaker notes); the rule cards are ours. The deck’s two add-the-commas passages (one used twice) were checked and their answers are right. One fine point is on a card only: the old-fashioned “O” used when calling out takes no comma, while “Oh” does, which is why the deck writes “O look, look!” The deck itself prints no test date, so check the date with her teacher. Every graded question uses a fresh sentence; the deck’s own quotations appear only on cards, as worked examples.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Say the rule out loud for every comma, then a round of 10.",
+    "minutes": 15,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Commas in a series",
+     "def": "**Use commas between three or more items in a list.**\n• Items can be words, phrases or clauses: “for truth, for freedom, for little bunnies.”\n• The comma before “and” is standard in most school writing.",
+     "hint": "List of three or more = commas.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "Coordinate adjectives",
+     "def": "**Put a comma between two adjectives that each describe the noun on their own.**\n• Test: swap their order or put “and” between them. If it still sounds right, use a comma.\n• Deck example: “O the beautiful, fiery snow!”",
+     "hint": "“Beautiful and fiery” works, so comma.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Cumulative adjectives",
+     "def": "**No comma when the adjectives build on each other in a fixed order.**\n• “three small puppies,” “an old stone bridge,” “her new winter boots.”\n• “Stone and old bridge” sounds wrong, so no comma.",
+     "hint": "If “and” sounds wrong, no comma.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Comma before a coordinating conjunction",
+     "def": "**Use a comma before for, and, nor, but, or, yet, so when it joins two complete sentences.**\n• Deck example: “I'm sure you've heard of me, for I'm none other than Rigby Skeet.”\n• Here “for” means “because,” joining two complete thoughts.",
+     "hint": "FANBOYS + a full sentence on each side = comma.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "No comma before a second verb",
+     "def": "**Do not put a comma before “and” when it only joins two verbs with the same subject.**\n• “Aiden grabbed his helmet and raced out” — one subject, two verbs, no comma.\n• “Aiden grabbed his helmet, and he raced out” — two full sentences, comma.",
+     "hint": "Is there a new subject after “and”?",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Direct address",
+     "def": "**Set off the name of the person being spoken to.**\n• Deck example: “Stand up, Peter!”\n• In the middle of a sentence it needs a comma on both sides: “Yes, Mom, I fed the cat.”",
+     "hint": "Talking TO someone? Commas around the name.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Mild interjections",
+     "def": "**Put a comma after a mild interjection at the start of a sentence.**\n• Well, Oh, Yes, No, See: “See, the fire has reached the great bird's nest!”\n• A strong interjection can take an exclamation point instead.",
+     "hint": "A little word of feeling, then a comma.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Repeated words",
+     "def": "**Separate a word repeated for emphasis with a comma.**\n• Deck example: “O look, look!”\n• The old-fashioned “O” used when calling out takes no comma; “Oh” does.",
+     "hint": "look, look",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Introductory phrases and clauses",
+     "def": "**Put a comma after an introductory participial phrase, a long prepositional phrase, or an adverb clause.**\n• “Clearing his throat loudly, he stepped out.”\n• “Because the bus was late, we missed the bell.”",
+     "hint": "Intro done? Comma, then the subject.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Appositives and nonessential clauses",
+     "def": "**Set off extra information with commas on both sides.**\n• Deck example: “Rigby Skeet, free agent of the Royal Guard, sword for hire, the man for whom no job is too small!”\n• Three appositives in a row, each renaming Rigby Skeet.",
+     "hint": "Extra = commas.",
+     "from": "source"
+    },
+    {
+     "id": "c10",
+     "term": "The Heidi line, punctuated",
+     "def": "**“O look, look! the high rock up there is red with flame! O the beautiful, fiery snow! Stand up, Peter! See, the fire has reached the great bird's nest!”**\n• look, look = repeated word; beautiful, fiery = coordinate adjectives\n• Stand up, Peter = direct address; See, = interjection",
+     "hint": "Four different comma rules in one passage.",
+     "from": "source"
+    },
+    {
+     "id": "c11",
+     "term": "Comma rule chart",
+     "def": "**Series, coordinate adjectives, before FANBOYS, direct address, interjections, introductions, and extra information.**\n• Each comma should have a rule you can name.",
+     "hint": "Name the rule before you place the comma.",
+     "from": "added",
+     "graph": {
+      "table": {
+       "title": "Comma rules",
+       "head": [
+        "Rule",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Series",
+         "red, white, and blue"
+        ],
+        [
+         "Coordinate adjectives",
+         "a long, bumpy ride"
+        ],
+        [
+         "Before FANBOYS joining two sentences",
+         "It rained, so we stayed in."
+        ],
+        [
+         "Direct address",
+         "Thanks, Sam, for the help."
+        ],
+        [
+         "Mild interjection",
+         "Well, that was close."
+        ],
+        [
+         "Introductory element",
+         "After lunch, we left."
+        ],
+        [
+         "Extra information",
+         "Ana, my cousin, sings."
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence punctuates the direct address correctly?",
+     "opts": [
+      "Hand me the flashlight, Jonah, before it dies.",
+      "Hand me the flashlight Jonah, before it dies.",
+      "Hand me the flashlight, Jonah before it dies.",
+      "Hand me, the flashlight Jonah before it dies."
+     ],
+     "ans": 0,
+     "hint": "A name in the middle needs two commas.",
+     "steps": [
+      "The speaker is talking to Jonah, so his name is direct address.",
+      "His name sits in the middle of the sentence.",
+      "Direct address in the middle needs a comma on both sides.",
+      "Only the first version has both."
+     ],
+     "ex": {
+      "main": "**Hand me the flashlight, Jonah, before it dies.** The name of the person spoken to is set off on both sides.",
+      "tip": "Like the deck’s “Stand up, Peter!”"
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence needs a comma between its two adjectives?",
+     "opts": [
+      "She wore her new winter coat today.",
+      "We hiked through a dark gloomy forest.",
+      "He ordered two large pizzas for us.",
+      "They live in a small brick house."
+     ],
+     "ans": 1,
+     "hint": "Try putting “and” between the adjectives.",
+     "steps": [
+      "Put “and” between each pair of adjectives.",
+      "“dark and gloomy forest” sounds right.",
+      "“new and winter coat,” “two and large,” “small and brick” sound wrong.",
+      "So only “dark gloomy” are coordinate and need a comma."
+     ],
+     "ex": {
+      "main": "**We hiked through a dark gloomy forest.** Dark and gloomy each describe the forest on their own, so it should read “dark, gloomy forest.”",
+      "tip": "If “and” fits and the order can swap, use a comma."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does “Our long, bumpy ride ended at noon” have a comma after “long”?",
+     "opts": [
+      "It ends an introductory phrase",
+      "Every pair of adjectives takes one",
+      "They are coordinate adjectives",
+      "It joins two independent clauses"
+     ],
+     "ans": 2,
+     "hint": "Long and bumpy ride?",
+     "steps": [
+      "“long and bumpy ride” sounds right.",
+      "“bumpy, long ride” also works.",
+      "So the two adjectives each describe the ride on their own.",
+      "That makes them coordinate adjectives, which take a comma."
+     ],
+     "ex": {
+      "main": "**They are coordinate adjectives.** You could write “long and bumpy,” so a comma goes between them; not every pair qualifies.",
+      "tip": "Cumulative adjectives (two large pizzas) take no comma."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence uses a comma correctly with a coordinating conjunction?",
+     "opts": [
+      "We lit some candles, and played cards until the power came back.",
+      "The storm knocked out the power so, we played cards by candlelight.",
+      "The storm knocked out the power and, we played cards by candlelight.",
+      "The storm knocked out the power, so we played cards by candlelight."
+     ],
+     "ans": 3,
+     "hint": "Is there a full sentence on both sides of the conjunction?",
+     "steps": [
+      "A comma goes BEFORE the conjunction, not after it.",
+      "It is needed only when a full sentence sits on each side.",
+      "“The storm knocked out the power” and “we played cards by candlelight” are both full sentences.",
+      "So the first version is correct."
+     ],
+     "ex": {
+      "main": "**The storm knocked out the power, so we played cards by candlelight.** Comma, then the conjunction, joining two complete sentences.",
+      "tip": "The candles sentence has one subject and two verbs, so it takes no comma."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence needs a comma before “for,” because “for” joins two complete thoughts?",
+     "opts": [
+      "The farmer smiled for the rain had come.",
+      "The farmer waited all summer for rain.",
+      "The farmer thanked us for the seeds.",
+      "The farmer built a barrel for the rain."
+     ],
+     "ans": 0,
+     "hint": "Can you swap “for” with “because”?",
+     "steps": [
+      "Try replacing “for” with “because” in each sentence.",
+      "“The farmer smiled because the rain had come” makes sense.",
+      "In the others, “for” is a preposition before a noun.",
+      "So “The farmer smiled, for the rain had come” needs the comma."
+     ],
+     "ex": {
+      "main": "**The farmer smiled for the rain had come.** “For” means “because” there and joins two complete sentences, so it needs a comma before it.",
+      "tip": "The deck’s Rigby line uses the same rule: “heard of me, for I’m none other…”"
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence punctuates the mild interjection correctly?",
+     "opts": [
+      "Well I suppose, we could try again tomorrow.",
+      "Well, I suppose we could try again tomorrow.",
+      "Well I suppose we could try again, tomorrow.",
+      "Well; I suppose we could try again tomorrow."
+     ],
+     "ans": 1,
+     "hint": "The interjection is the first word.",
+     "steps": [
+      "“Well” at the start shows a mild feeling: it is an interjection.",
+      "A mild interjection is followed by a comma.",
+      "A semicolon is wrong because “Well” is not a sentence.",
+      "So the first version is correct."
+     ],
+     "ex": {
+      "main": "**Well, I suppose we could try again tomorrow.** A comma comes right after the mild interjection.",
+      "tip": "Like the deck’s “See, the fire has reached…”"
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence punctuates the series correctly?",
+     "opts": [
+      "She practiced, in the morning, at lunch and after dinner.",
+      "She practiced in the morning at lunch, and after dinner.",
+      "She practiced in the morning, at lunch, and after dinner.",
+      "She practiced in the morning, at lunch and, after dinner."
+     ],
+     "ans": 2,
+     "hint": "Three phrases in a list.",
+     "steps": [
+      "The list is “in the morning,” “at lunch” and “after dinner.”",
+      "Items in a series are separated by commas.",
+      "The comma goes before “and,” never after it.",
+      "So the first version is correct."
+     ],
+     "ex": {
+      "main": "**She practiced in the morning, at lunch, and after dinner.** Commas separate the three phrases in the series.",
+      "tip": "A series can be made of phrases, not only single words."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence punctuates its appositive correctly?",
+     "opts": [
+      "Our captain a seventh grader called, the play.",
+      "Our captain a seventh grader, called the play.",
+      "Our captain, a seventh grader called the play.",
+      "Our captain, a seventh grader, called the play."
+     ],
+     "ans": 3,
+     "hint": "The appositive is extra: two commas.",
+     "steps": [
+      "“a seventh grader” renames “captain.”",
+      "There is only one captain, so it is extra information.",
+      "Extra information in the middle needs commas on both sides.",
+      "So the first version is correct."
+     ],
+     "ex": {
+      "main": "**Our captain, a seventh grader, called the play.** A nonessential appositive is set off on both sides.",
+      "tip": "Read it without the appositive: “Our captain called the play.”"
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence correctly places the comma after its introductory phrase?",
+     "opts": [
+      "Grinning from ear to ear, the winner held up her ribbon.",
+      "Grinning from ear to ear the winner, held up her ribbon.",
+      "Grinning, from ear to ear the winner held up her ribbon.",
+      "Grinning from ear to ear the winner held up, her ribbon."
+     ],
+     "ans": 0,
+     "hint": "Where does the introductory phrase end?",
+     "steps": [
+      "The introductory participial phrase is “Grinning from ear to ear.”",
+      "The comma goes where the phrase ends.",
+      "Then comes the subject, “the winner.”",
+      "So the first version is correct."
+     ],
+     "ex": {
+      "main": "**Grinning from ear to ear, the winner held up her ribbon.** The comma marks the end of the introductory phrase, right before the subject.",
+      "tip": "Never put a comma between a subject and its verb."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which phrase is punctuated correctly?",
+     "opts": [
+      "an old, stone bridge",
+      "a cold, rainy afternoon",
+      "three, small puppies",
+      "her new, winter boots"
+     ],
+     "ans": 1,
+     "hint": "Test each with “and.”",
+     "steps": [
+      "Put “and” between each pair of adjectives.",
+      "“cold and rainy afternoon” sounds right.",
+      "“old and stone,” “three and small” and “new and winter” sound wrong.",
+      "So only “a cold, rainy afternoon” earns its comma."
+     ],
+     "ex": {
+      "main": "**a cold, rainy afternoon.** Cold and rainy are coordinate; the others are cumulative adjectives, which take no comma.",
+      "tip": "Numbers, materials and “kind” words (winter boots) are usually cumulative."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Yes, Mom, I already fed the cat,” what does the comma after “Mom” do?",
+     "opts": [
+      "It joins two independent clauses",
+      "It separates items in a series",
+      "It closes off the direct address",
+      "It follows an introductory clause"
+     ],
+     "ans": 2,
+     "hint": "Who is being spoken to?",
+     "steps": [
+      "The speaker is talking to Mom.",
+      "A name used to speak to someone is direct address.",
+      "Direct address in the middle is set off on both sides.",
+      "So the comma after “Mom” closes it off."
+     ],
+     "ex": {
+      "main": "**It closes off the direct address.** “Mom” is the person spoken to, so it is set off on both sides.",
+      "tip": "The comma after “Yes” is for the interjection."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which version punctuates this correctly: “Oh Grandpa the old wooden bridge creaked groaned and finally gave way”?",
+     "opts": [
+      "Oh, Grandpa the old wooden bridge creaked groaned and finally gave way.",
+      "Oh, Grandpa, the old, wooden bridge creaked, groaned, and finally gave way.",
+      "Oh Grandpa, the old wooden bridge creaked, groaned, and finally gave way.",
+      "Oh, Grandpa, the old wooden bridge creaked, groaned, and finally gave way."
+     ],
+     "ans": 3,
+     "hint": "Interjection, direct address, a series of verbs, and two adjectives to test.",
+     "steps": [
+      "“Oh” is a mild interjection and “Grandpa” is direct address: a comma after each.",
+      "“creaked, groaned, and finally gave way” is a series: commas between.",
+      "“old and wooden bridge” sounds wrong, so “old wooden” takes no comma.",
+      "So the first version is correct."
+     ],
+     "ex": {
+      "main": "**Oh, Grandpa, the old wooden bridge creaked, groaned, and finally gave way.** Each comma follows a named rule, and “old wooden” is cumulative.",
+      "tip": "Name the rule for every comma; a comma without a rule is usually a mistake."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence punctuates a word repeated for emphasis correctly?",
+     "opts": [
+      "Hurry, hurry! The bus is leaving.",
+      "Hurry hurry! The bus, is leaving.",
+      "Hurry hurry, the bus is leaving!",
+      "Hurry; hurry! The bus is leaving."
+     ],
+     "ans": 0,
+     "hint": "Separate the two copies of the word.",
+     "steps": [
+      "The word “hurry” is repeated for emphasis.",
+      "A repeated word is separated by a comma.",
+      "No comma belongs between “bus” and “is.”",
+      "So the first version is correct."
+     ],
+     "ex": {
+      "main": "**Hurry, hurry! The bus is leaving.** A comma separates the repeated word, like the deck’s “look, look!”",
+      "tip": "Never put a comma between a subject and its verb."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence has an unnecessary comma?",
+     "opts": [
+      "Aiden grabbed his helmet, and he raced outside.",
+      "Aiden grabbed his helmet, and raced out the door.",
+      "Aiden grabbed his helmet and raced out the door.",
+      "Grabbing his helmet, Aiden raced out the door."
+     ],
+     "ans": 1,
+     "hint": "Is there a new subject after “and”?",
+     "steps": [
+      "A comma before “and” is needed only if a full sentence follows.",
+      "In the first version, “raced out the door” has no subject of its own.",
+      "Aiden is doing both actions: one subject, two verbs.",
+      "So that comma is unnecessary."
+     ],
+     "ex": {
+      "main": "**Aiden grabbed his helmet, and raced out the door.** One subject with two verbs takes no comma before “and.”",
+      "tip": "Add “he” and the comma becomes correct."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence punctuates its introductory adverb clause correctly?",
+     "opts": [
+      "When, the whistle blew the swimmers dove in.",
+      "When the whistle blew the swimmers, dove in.",
+      "When the whistle blew, the swimmers dove in.",
+      "When the whistle, blew the swimmers dove in."
+     ],
+     "ans": 2,
+     "hint": "Where does the “when” clause end?",
+     "steps": [
+      "The introductory clause is “When the whistle blew.”",
+      "A comma goes at the end of an introductory adverb clause.",
+      "Then comes the main clause, “the swimmers dove in.”",
+      "So the first version is correct."
+     ],
+     "ex": {
+      "main": "**When the whistle blew, the swimmers dove in.** The comma separates the introductory clause from the main clause.",
+      "tip": "Without it, a reader might hear “the whistle blew the swimmers.”"
+     }
+    }
+   ],
+   "round": 10,
+   "prep": true,
+   "libv": 1
+  }
+ }
+}

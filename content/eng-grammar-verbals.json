@@ -1,0 +1,635 @@
+{
+ "v": 4,
+ "records": {
+  "unit-eng-gram-verbals": {
+   "id": "unit-eng-gram-verbals",
+   "type": "unit",
+   "updatedAt": 1796205481074,
+   "classId": "english",
+   "quarter": 2,
+   "title": "Grammar Test · 1 Verbals: Participles, Gerunds and Infinitives",
+   "srcName": "Grammar Test practice deck (Drive, English 8)",
+   "source": "Grammar Test practice deck (Drive, English 8)",
+   "summary": {
+    "text": "The three verbals the grammar test practice deck asks about most: participles and participial phrases, gerunds and gerund phrases, and infinitives and infinitive phrases, and how to say what each one is doing or modifying in a sentence.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Over half the practice deck asks the same thing: find the verbal phrase and say what it modifies or what job it does. Knowing the three jobs turns that into a short checklist.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Identify a participle, gerund or infinitive phrase in a sentence",
+     "from": "source"
+    },
+    {
+     "text": "Say which word a participial phrase modifies",
+     "from": "source"
+    },
+    {
+     "text": "Name a gerund or infinitive phrase’s job: subject, direct object or object of a preposition",
+     "from": "source"
+    },
+    {
+     "text": "Tell an adverb infinitive from an adjective infinitive",
+     "from": "source"
+    },
+    {
+     "text": "Spot a dangling modifier",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the class’s grammar test practice deck, whose answers are in its speaker notes. The deck has no definitions, so the rule cards are ours. Three of the deck’s verbal answers look off and are graded nowhere here: “by drinking from the cup of bitterness and hatred” is keyed as a direct object, but a gerund after “by” is the object of the preposition (the deck keys “gaining our rightful place” and “fighting monsters” that way); the electric-shock item is keyed both “adverb infinitive -> electric shock” and “adjective -> electric shock” on two slides, and an adverb cannot modify a noun; and the Hunger Games item keys only one phrase, though “landing on my back” is a second participial phrase modifying “I.” Worth asking her teacher which answers she expects. The deck itself prints no test date, so check the date with her teacher. Every graded question uses a fresh sentence; the deck’s own quotations appear only on cards, as worked examples.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "For each card, say what the phrase is DOING before you flip it. Then a round of 10.",
+    "minutes": 15,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Verbal",
+     "def": "**A verb form doing the job of another part of speech.**\n• Three kinds: participle (adjective), gerund (noun), infinitive (noun, adjective or adverb).\n• A verbal plus its objects and modifiers is a verbal PHRASE.",
+     "hint": "A verb in disguise.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "Verbal chart",
+     "def": "**Participle = adjective, gerund = noun, infinitive = noun, adjective or adverb.**\n• The ending alone never decides it: an -ing word can be a participle or a gerund.\n• The JOB in the sentence decides it.",
+     "hint": "Look at the job, not the ending.",
+     "from": "added",
+     "graph": {
+      "table": {
+       "title": "The three verbals",
+       "head": [
+        "Verbal",
+        "Looks like",
+        "Does the job of",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Participle",
+         "-ing, -ed, -en",
+         "adjective",
+         "the barking dog"
+        ],
+        [
+         "Gerund",
+         "-ing",
+         "noun",
+         "Swimming is fun."
+        ],
+        [
+         "Infinitive",
+         "to + verb",
+         "noun, adjective or adverb",
+         "I want to swim."
+        ]
+       ],
+       "rowHead": true,
+       "note": "Ask what the phrase is DOING in the sentence."
+      }
+     }
+    },
+    {
+     "id": "c2",
+     "term": "Participle",
+     "def": "**A verb form used as an adjective, describing a noun or pronoun.**\n• Present participles end in -ing (spitting, clearing).\n• Past participles usually end in -ed or -en (stunned, broken).",
+     "hint": "Participle = part verb, part adjective.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Participial phrase",
+     "def": "**A participle with its objects and modifiers, describing one noun or pronoun.**\n• Deck example: “Clearing his throat loudly, he stepped out from behind the bookshelves.”\n• “Clearing his throat loudly” modifies he.",
+     "hint": "Who is clearing his throat? That is the word it modifies.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "What a participial phrase modifies",
+     "def": "**Ask who or what is doing the action; that noun or pronoun is the one it modifies.**\n• An introductory phrase modifies the subject right after the comma.\n• Deck example: “Stunned, Jem and I looked at each other” — stunned (past participle) modifies Jem and I.",
+     "hint": "Who was stunned?",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Dangling modifier",
+     "def": "**A participial phrase with no sensible word to modify.**\n• “Running for the bus, my backpack fell open” says the backpack was running.\n• Fix it by putting the real doer right after the comma.",
+     "hint": "If the word after the comma cannot do the action, it dangles.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Gerund",
+     "def": "**An -ing verb form used as a noun.**\n• It can be a subject, a direct object, or the object of a preposition.\n• Test: replace the phrase with “it” or “something.” If the sentence still works, it is a gerund.",
+     "hint": "If “it” fits, it is a noun.",
+     "from": "added"
+    },
+    {
+     "id": "c7",
+     "term": "Gerund as subject",
+     "def": "**A gerund phrase can be the subject of the sentence.**\n• Deck example: “Sleeping on the Greenland Ice Sheet, waddling with penguins in Antarctica and cruising aboard an icebreaker … are typical days.”\n• All three gerund phrases together are the subject of “are.”",
+     "hint": "What are typical days? The three activities.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Gerund as object of a preposition",
+     "def": "**A gerund phrase right after a preposition is that preposition's object.**\n• Deck example: “anything except fighting monsters” — fighting monsters is the object of except.\n• Deck example: “In the process of gaining our rightful place” — the object of of.",
+     "hint": "Preposition first, then the -ing phrase it governs.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Infinitive",
+     "def": "**“To” plus the base form of a verb, used as a noun, adjective or adverb.**\n• to run, to see, to have realized.\n• “To” followed by a noun (to the store) is a prepositional phrase, not an infinitive.",
+     "hint": "To + verb, never to + noun.",
+     "from": "added"
+    },
+    {
+     "id": "c10",
+     "term": "Infinitive as a noun",
+     "def": "**An infinitive phrase can be a subject or a direct object.**\n• Subject: “to get his feet wet in such a temperature meant trouble.”\n• Direct object: “she tried to look down” — what did she try?",
+     "hint": "Answers “what?” after the verb, or is the subject itself.",
+     "from": "source"
+    },
+    {
+     "id": "c11",
+     "term": "Infinitive as an adverb",
+     "def": "**An infinitive phrase that tells why, or modifies an adjective, is working as an adverb.**\n• “too dark to see anything” — to see anything modifies dark.\n• “traveled through time to save the land” — to save the land tells why he traveled.",
+     "hint": "Too ___ to, ___ enough to, or “in order to.”",
+     "from": "source"
+    },
+    {
+     "id": "c12",
+     "term": "Infinitive as an adjective",
+     "def": "**An infinitive phrase right after a noun, telling which one or what kind, is an adjective.**\n• “the best place to watch the parade” — modifies place.\n• “the first student to finish” — modifies student.",
+     "hint": "Which place? The place to watch.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Shaking off the rain, the dog trotted into the kitchen,” what kind of verbal phrase is “Shaking off the rain”?",
+     "opts": [
+      "Participial phrase",
+      "Gerund phrase",
+      "Infinitive phrase",
+      "Prepositional phrase"
+     ],
+     "ans": 0,
+     "hint": "Is the phrase naming an activity, or describing someone?",
+     "steps": [
+      "The phrase starts with an -ing verb form, so it is a participle or a gerund.",
+      "It sits before the comma and describes the subject that follows.",
+      "Describing a noun is an adjective’s job.",
+      "So it is a participial phrase."
+     ],
+     "ex": {
+      "main": "**Participial phrase.** It describes the dog, which makes it an adjective, and an -ing verb used as an adjective is a participle.",
+      "tip": "An -ing phrase before the comma that describes the subject is almost always a participial phrase."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Clutching the map in both hands, Owen led us down the wrong trail,” which word does the phrase “Clutching the map in both hands” modify?",
+     "opts": [
+      "map",
+      "Owen",
+      "trail",
+      "led"
+     ],
+     "ans": 1,
+     "hint": "Who is doing the clutching?",
+     "steps": [
+      "The phrase is a participial phrase, so it describes a noun or pronoun.",
+      "Ask who is clutching the map.",
+      "Owen is, and his name comes right after the comma.",
+      "The phrase modifies Owen."
+     ],
+     "ex": {
+      "main": "**Owen.** He is the one clutching the map, and an introductory participial phrase modifies the subject right after the comma.",
+      "tip": "Map is inside the phrase, so it cannot be the word the phrase describes."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Baking bread on Sunday mornings is my grandfather’s favorite habit,” what kind of verbal phrase is “Baking bread on Sunday mornings”?",
+     "opts": [
+      "Infinitive phrase",
+      "Participial phrase",
+      "Gerund phrase",
+      "Adverb clause"
+     ],
+     "ans": 2,
+     "hint": "Try replacing the phrase with “It.”",
+     "steps": [
+      "Replace the phrase with “It”: “It is my grandfather’s favorite habit.”",
+      "The sentence still works, so the phrase is acting as a noun.",
+      "An -ing verb form acting as a noun is a gerund.",
+      "So it is a gerund phrase, the subject of “is.”"
+     ],
+     "ex": {
+      "main": "**Gerund phrase.** It names an activity and is the subject of the verb “is,” so it is doing a noun’s job.",
+      "tip": "Same -ing ending as a participle; the job decides which one it is."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “My sister talked about joining the robotics team,” what job does the gerund phrase “joining the robotics team” do?",
+     "opts": [
+      "Adjective describing the noun “sister”",
+      "Direct object of the verb “talked”",
+      "Subject of the sentence",
+      "Object of the preposition “about”"
+     ],
+     "ans": 3,
+     "hint": "Look at the word right before the phrase.",
+     "steps": [
+      "The phrase comes right after the word “about.”",
+      "“About” is a preposition.",
+      "A noun or gerund that follows a preposition is its object.",
+      "So the phrase is the object of the preposition “about.”"
+     ],
+     "ex": {
+      "main": "**Object of the preposition “about.”** “Talked” has no direct object here; the gerund phrase belongs to “about.”",
+      "tip": "Preposition, then -ing phrase: object of the preposition, every time."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Nobody enjoys waiting in a long line at the bank,” what job does the gerund phrase “waiting in a long line at the bank” do?",
+     "opts": [
+      "Direct object of “enjoys”",
+      "Subject of the sentence",
+      "Object of a preposition",
+      "Adjective modifying “Nobody”"
+     ],
+     "ans": 0,
+     "hint": "Nobody enjoys what?",
+     "steps": [
+      "Find the verb: enjoys.",
+      "Ask “enjoys what?”",
+      "The answer is waiting in a long line at the bank.",
+      "The thing that receives the action is the direct object."
+     ],
+     "ex": {
+      "main": "**Direct object of “enjoys.”** It answers the question “enjoys what?”, which is exactly what a direct object does.",
+      "tip": "The subject is Nobody; the -ing phrase comes after the verb."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Dad drove to the hardware store to pick up nails,” which group of words is an infinitive phrase?",
+     "opts": [
+      "to the hardware store",
+      "to pick up nails",
+      "drove to the hardware",
+      "the hardware store"
+     ],
+     "ans": 1,
+     "hint": "An infinitive is “to” plus a VERB.",
+     "steps": [
+      "Find every “to” in the sentence.",
+      "“to the hardware store” — “to” is followed by a noun, so it is a prepositional phrase.",
+      "“to pick up nails” — “to” is followed by the verb “pick.”",
+      "So the infinitive phrase is “to pick up nails.”"
+     ],
+     "ex": {
+      "main": "**to pick up nails.** “To” plus a verb is an infinitive; “to” plus a noun is a prepositional phrase.",
+      "tip": "Check the word right after “to”: verb or noun?"
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “To finish the puzzle before dinner was our only goal,” what job does the infinitive phrase do?",
+     "opts": [
+      "Adverb modifying “was”",
+      "Direct object of “was”",
+      "Subject of “was”",
+      "Adjective modifying “goal”"
+     ],
+     "ans": 2,
+     "hint": "What was our only goal?",
+     "steps": [
+      "Find the verb: was.",
+      "Ask who or what “was our only goal.”",
+      "To finish the puzzle before dinner was.",
+      "So the infinitive phrase is the subject."
+     ],
+     "ex": {
+      "main": "**Subject of “was.”** The whole phrase names the thing that was the goal, so it is doing a noun’s job as the subject.",
+      "tip": "“Was” is a linking verb, so it never takes a direct object."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “The soup was too hot to eat right away,” what does the infinitive phrase “to eat right away” modify?",
+     "opts": [
+      "The adverb “away”",
+      "The noun “soup”",
+      "The linking verb “was”",
+      "The adjective “hot”"
+     ],
+     "ans": 3,
+     "hint": "“Too ___ to …”",
+     "steps": [
+      "The phrase follows “too hot.”",
+      "It tells how hot: too hot to eat.",
+      "A phrase that modifies an adjective is acting as an adverb.",
+      "So it modifies the adjective “hot.”"
+     ],
+     "ex": {
+      "main": "**The adjective “hot.”** It explains how hot the soup was, which is an adverb’s job.",
+      "tip": "Too ___ to and ___ enough to almost always mean an adverb infinitive."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Maya woke early to catch the sunrise,” what is the infinitive phrase “to catch the sunrise” doing?",
+     "opts": [
+      "Adverb modifying “woke”",
+      "Adjective modifying “Maya”",
+      "Noun, the direct object",
+      "Adjective modifying “early”"
+     ],
+     "ans": 0,
+     "hint": "Why did she wake early?",
+     "steps": [
+      "Ask why Maya woke early.",
+      "To catch the sunrise: the phrase gives a reason.",
+      "Telling why is an adverb’s job, and it explains the verb.",
+      "So it is an adverb modifying “woke.”"
+     ],
+     "ex": {
+      "main": "**Adverb modifying “woke.”** It tells WHY she woke, and reasons attach to the verb.",
+      "tip": "You could add “in order”: woke early in order to catch the sunrise."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “The best place to watch the parade is the library steps,” what job does “to watch the parade” do?",
+     "opts": [
+      "Adverb modifying the verb “is”",
+      "Adjective modifying “place”",
+      "Noun, the subject of “is”",
+      "Noun, the direct object"
+     ],
+     "ans": 1,
+     "hint": "Which place?",
+     "steps": [
+      "The phrase comes right after the noun “place.”",
+      "Ask which place: the place to watch the parade.",
+      "Telling which one is an adjective’s job.",
+      "So it is an adjective modifying “place.”"
+     ],
+     "ex": {
+      "main": "**Adjective modifying “place.”** It narrows down which place, and the subject is “place,” not the infinitive.",
+      "tip": "An infinitive right after a noun that tells which one is an adjective."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Exhausted by the long hike, the campers fell asleep early,” what is “Exhausted by the long hike”?",
+     "opts": [
+      "A gerund phrase acting as the subject",
+      "A past participial phrase modifying “hike”",
+      "A past participial phrase modifying “campers”",
+      "An infinitive phrase modifying “fell”"
+     ],
+     "ans": 2,
+     "hint": "Who was exhausted?",
+     "steps": [
+      "“Exhausted” is a past participle (-ed).",
+      "Ask who was exhausted: the campers.",
+      "The phrase sits before the comma, describing the subject.",
+      "So it is a past participial phrase modifying “campers.”"
+     ],
+     "ex": {
+      "main": "**A past participial phrase modifying “campers.”** The campers were exhausted, and the hike is only inside the phrase.",
+      "tip": "The noun inside a phrase is never the word the phrase modifies."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "In which sentence is the -ing phrase a GERUND rather than a participle?",
+     "opts": [
+      "Leo, painting the fence, whistled a tune.",
+      "Painting the fence, Leo got paint on his shoes.",
+      "The girl painting the fence is my cousin.",
+      "Painting the fence took the whole afternoon."
+     ],
+     "ans": 3,
+     "hint": "Which one names an activity that does something?",
+     "steps": [
+      "Try replacing each -ing phrase with “It.”",
+      "“It took the whole afternoon” works: the phrase is the subject, a noun.",
+      "In the other three the phrase describes Leo or the girl, an adjective’s job.",
+      "So the gerund is in “Painting the fence took the whole afternoon.”"
+     ],
+     "ex": {
+      "main": "**Painting the fence took the whole afternoon.** There the phrase is the subject of “took,” a noun; elsewhere it describes a person.",
+      "tip": "Same words, different jobs. The job decides."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence has a dangling modifier?",
+     "opts": [
+      "Running for the bus, my backpack fell open.",
+      "Running for the bus, I felt my backpack open.",
+      "My backpack fell open as I ran for the bus.",
+      "I was running for the bus when it fell open."
+     ],
+     "ans": 0,
+     "hint": "Who is running in each one?",
+     "steps": [
+      "An introductory participial phrase modifies the word right after the comma.",
+      "In the first, that word is “backpack.”",
+      "A backpack cannot run for a bus.",
+      "So “Running for the bus, my backpack fell open” dangles."
+     ],
+     "ex": {
+      "main": "**Running for the bus, my backpack fell open.** It says the backpack was running; the real runner never appears after the comma.",
+      "tip": "Fix it by putting the person right after the comma."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Hoping to win the science fair, Priya tested her model bridge all weekend,” what is “to win the science fair” doing?",
+     "opts": [
+      "An adverb modifying “tested”",
+      "A noun, the object of “Hoping”",
+      "An adjective modifying “Priya”",
+      "An adjective modifying “bridge”"
+     ],
+     "ans": 1,
+     "hint": "Hoping what?",
+     "steps": [
+      "“Hoping to win the science fair” is a participial phrase modifying Priya.",
+      "Inside it, ask: hoping what?",
+      "To win the science fair: the infinitive answers “what?”",
+      "So it is a noun, the object of the participle “Hoping.”"
+     ],
+     "ex": {
+      "main": "**A noun, the object of “Hoping.”** A verbal can take its own object, and here that object is an infinitive phrase.",
+      "tip": "Phrases nest. Work outside in: the big phrase first, then what is inside it."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Hiking the canyon, swimming in the creek, and camping under the stars made the trip unforgettable,” what job do the three -ing phrases do?",
+     "opts": [
+      "They are the direct object",
+      "They modify the noun “trip”",
+      "Together they are the subject",
+      "They modify the noun “stars”"
+     ],
+     "ans": 2,
+     "hint": "What made the trip unforgettable?",
+     "steps": [
+      "Find the verb: made.",
+      "Ask what made the trip unforgettable.",
+      "Hiking, swimming and camping did: all three phrases.",
+      "They are gerund phrases working together as the subject."
+     ],
+     "ex": {
+      "main": "**Together they are the subject.** Three gerund phrases joined by commas and “and” form a compound subject of “made.”",
+      "tip": "A list of activities before the verb is a compound subject."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "A participle always does the job of which part of speech?",
+     "opts": [
+      "Preposition",
+      "Noun",
+      "Adverb",
+      "Adjective"
+     ],
+     "ans": 3,
+     "hint": "It describes.",
+     "steps": [
+      "A participle is a verb form.",
+      "In a sentence it describes a noun or pronoun.",
+      "Describing a noun is what adjectives do.",
+      "So a participle works as an adjective."
+     ],
+     "ex": {
+      "main": "**Adjective.** A participle looks like a verb but describes a noun or pronoun, which is an adjective’s job.",
+      "tip": "Gerunds are nouns; infinitives can be three things."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which verbal is ALWAYS used as a noun?",
+     "opts": [
+      "Gerund",
+      "Participle",
+      "Infinitive",
+      "Appositive"
+     ],
+     "ans": 0,
+     "hint": "Infinitives can do three jobs.",
+     "steps": [
+      "A participle is always an adjective.",
+      "An infinitive can be a noun, an adjective or an adverb.",
+      "An appositive is not a verbal at all.",
+      "Only the gerund is always a noun."
+     ],
+     "ex": {
+      "main": "**Gerund.** An -ing verb used as a noun; the infinitive can be a noun too, but not always.",
+      "tip": "Gerund and noun: the one-job verbal."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Grinning at the crowd, the drummer counted off the first song,” which word does the participial phrase modify?",
+     "opts": [
+      "crowd",
+      "drummer",
+      "song",
+      "counted"
+     ],
+     "ans": 1,
+     "hint": "Who is grinning?",
+     "steps": [
+      "The phrase is “Grinning at the crowd.”",
+      "Ask who is grinning.",
+      "The drummer, named right after the comma.",
+      "So it modifies “drummer.”"
+     ],
+     "ex": {
+      "main": "**drummer.** The drummer is the one grinning; the crowd is only inside the phrase.",
+      "tip": "Verbals modify nouns or pronouns, never a verb, when they are participles."
+     }
+    }
+   ],
+   "round": 10,
+   "prep": true,
+   "libv": 1
+  }
+ }
+}
