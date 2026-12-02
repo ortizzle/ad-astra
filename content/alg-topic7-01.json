@@ -1,0 +1,3089 @@
+{
+ "v": 4,
+ "records": {
+  "unit-alg-t7-01": {
+   "id": "unit-alg-t7-01",
+   "type": "unit",
+   "updatedAt": 1796241309376,
+   "classId": "algeo",
+   "quarter": 2,
+   "title": "Topic 7 · 7-1 Angles and the Unit Circle",
+   "srcName": "enVision Algebra 2, Lesson 7-1 (Drive)",
+   "source": "enVision Algebra 2 Lesson 7-1: Angles and the Unit Circle",
+   "summary": {
+    "text": "Lesson 7-1 puts angles in standard position on the coordinate plane: angles past 360°, negative angles and coterminal angles; radian measure and converting between degrees and radians; arc length, s = rθ; and the unit circle, where the terminal point of θ is (cos θ, sin θ).",
+    "from": "source"
+   },
+   "why": {
+    "text": "Radians and the unit circle are the language of everything that follows in trigonometry — the sine and cosine graphs in 7-3 are just the unit circle unrolled.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Draw and name angles in standard position, including negative angles and angles past 360°",
+     "from": "source"
+    },
+    {
+     "text": "Find coterminal angles",
+     "from": "source"
+    },
+    {
+     "text": "Convert between degrees and radians",
+     "from": "source"
+    },
+    {
+     "text": "Find an arc length or a central angle with s = rθ",
+     "from": "source"
+    },
+    {
+     "text": "Read sine, cosine and tangent from a point on the unit circle",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Two slips cost the most marks here. The first is the conversion factor turned the wrong way (π/180 versus 180/π): a quick check is that the π should cancel. The second is using degrees in s = rθ, which only works in radians. One textbook slip is worth knowing: the practice exercises on converting degrees to radians say \"See Example 4\", but the conversions are Example 3.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Get 180° = π into your head first; every conversion and every unit-circle question leans on it.",
+    "minutes": 20,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Standard position",
+     "def": "**An angle is in standard position when its vertex is at the origin and its initial side lies along the positive x-axis.**\n• The terminal side is the other ray; where it ends up decides the quadrant.\n• Positive angles turn counterclockwise from the initial side.",
+     "hint": "Vertex at the origin, starting along the positive x-axis.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          0.6428,
+          0.766
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          0.0
+         ],
+         [
+          0.2202,
+          0.008
+         ],
+         [
+          0.2201,
+          0.016
+         ],
+         [
+          0.2197,
+          0.0241
+         ],
+         [
+          0.2191,
+          0.0321
+         ],
+         [
+          0.2181,
+          0.0401
+         ],
+         [
+          0.2168,
+          0.0481
+         ],
+         [
+          0.2153,
+          0.056
+         ],
+         [
+          0.2134,
+          0.0639
+         ],
+         [
+          0.2113,
+          0.0717
+         ],
+         [
+          0.2089,
+          0.0795
+         ],
+         [
+          0.2062,
+          0.0872
+         ],
+         [
+          0.2032,
+          0.0947
+         ],
+         [
+          0.1999,
+          0.1022
+         ],
+         [
+          0.1964,
+          0.1096
+         ],
+         [
+          0.1925,
+          0.1168
+         ],
+         [
+          0.1884,
+          0.1239
+         ],
+         [
+          0.1841,
+          0.1309
+         ],
+         [
+          0.1795,
+          0.1377
+         ],
+         [
+          0.1746,
+          0.1444
+         ],
+         [
+          0.1695,
+          0.1509
+         ],
+         [
+          0.1642,
+          0.1572
+         ],
+         [
+          0.1586,
+          0.1633
+         ],
+         [
+          0.1528,
+          0.1692
+         ],
+         [
+          0.1468,
+          0.1749
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 0.6428,
+        "y": 0.766,
+        "label": "terminal side",
+        "pos": "ne"
+       },
+       {
+        "x": 1.25,
+        "y": 0,
+        "label": "initial side",
+        "pos": "ne"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c1",
+     "term": "Negative angles",
+     "def": "**A negative angle turns clockwise from the positive x-axis.**\n• −130° turns 130° clockwise and lands in Quadrant III.\n• Adding 360° gives the positive angle with the same terminal side: −130° + 360° = 230°.",
+     "hint": "Minus means clockwise.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -0.6428,
+          -0.766
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          -0.0
+         ],
+         [
+          0.2202,
+          -0.0135
+         ],
+         [
+          0.2195,
+          -0.0271
+         ],
+         [
+          0.218,
+          -0.0406
+         ],
+         [
+          0.2157,
+          -0.054
+         ],
+         [
+          0.2125,
+          -0.0673
+         ],
+         [
+          0.2086,
+          -0.0804
+         ],
+         [
+          0.2038,
+          -0.0933
+         ],
+         [
+          0.1982,
+          -0.1059
+         ],
+         [
+          0.1918,
+          -0.1181
+         ],
+         [
+          0.1847,
+          -0.13
+         ],
+         [
+          0.1768,
+          -0.1414
+         ],
+         [
+          0.1683,
+          -0.1524
+         ],
+         [
+          0.159,
+          -0.1628
+         ],
+         [
+          0.1491,
+          -0.1727
+         ],
+         [
+          0.1386,
+          -0.182
+         ],
+         [
+          0.1275,
+          -0.1906
+         ],
+         [
+          0.1159,
+          -0.1986
+         ],
+         [
+          0.1038,
+          -0.2059
+         ],
+         [
+          0.0912,
+          -0.2124
+         ],
+         [
+          0.0782,
+          -0.2181
+         ],
+         [
+          0.0649,
+          -0.2231
+         ],
+         [
+          0.0512,
+          -0.2272
+         ],
+         [
+          0.0373,
+          -0.2305
+         ],
+         [
+          0.0231,
+          -0.2329
+         ],
+         [
+          0.0089,
+          -0.2345
+         ],
+         [
+          -0.0055,
+          -0.2352
+         ],
+         [
+          -0.02,
+          -0.235
+         ],
+         [
+          -0.0344,
+          -0.2339
+         ],
+         [
+          -0.0488,
+          -0.2319
+         ],
+         [
+          -0.0631,
+          -0.229
+         ],
+         [
+          -0.0772,
+          -0.2253
+         ],
+         [
+          -0.0911,
+          -0.2207
+         ],
+         [
+          -0.1047,
+          -0.2152
+         ],
+         [
+          -0.118,
+          -0.2089
+         ],
+         [
+          -0.1309,
+          -0.2018
+         ],
+         [
+          -0.1434,
+          -0.1938
+         ],
+         [
+          -0.1553,
+          -0.1851
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -0.6428,
+        "y": -0.766,
+        "label": "−130°",
+        "pos": "sw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c2",
+     "term": "Quadrants by angle",
+     "def": "**Quadrant I is 0° to 90°, II is 90° to 180°, III is 180° to 270°, IV is 270° to 360°.**\n• In radians the boundaries are 0, π/2, π, 3π/2 and 2π.\n• An angle exactly on a boundary sits on an axis and is in no quadrant.",
+     "hint": "Every quarter turn is 90°, or π/2.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Where the terminal side lands",
+       "head": [
+        "Quadrant",
+        "Degrees",
+        "Radians"
+       ],
+       "rows": [
+        [
+         "I",
+         "0° to 90°",
+         "0 to π/2"
+        ],
+        [
+         "II",
+         "90° to 180°",
+         "π/2 to π"
+        ],
+        [
+         "III",
+         "180° to 270°",
+         "π to 3π/2"
+        ],
+        [
+         "IV",
+         "270° to 360°",
+         "3π/2 to 2π"
+        ]
+       ],
+       "rowHead": true,
+       "note": "Positive angles turn counterclockwise."
+      }
+     }
+    },
+    {
+     "id": "c3",
+     "term": "Coterminal angles",
+     "def": "**Angles that share a terminal side; they differ by a whole number of full turns, θ + 360°k.**\n• 40°, 400° and −320° are all coterminal: 400 − 360 = 40 and −320 + 360 = 40.\n• In radians, add or subtract multiples of 2π.",
+     "eq": "θ + 360°·k   (k any integer)",
+     "hint": "Add or subtract full turns; the terminal side never moves.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          0.766,
+          0.6428
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          0.0
+         ],
+         [
+          0.22,
+          0.0188
+         ],
+         [
+          0.2184,
+          0.0376
+         ],
+         [
+          0.2152,
+          0.0562
+         ],
+         [
+          0.2104,
+          0.0746
+         ],
+         [
+          0.2041,
+          0.0925
+         ],
+         [
+          0.1962,
+          0.1099
+         ],
+         [
+          0.1868,
+          0.1267
+         ],
+         [
+          0.176,
+          0.1426
+         ],
+         [
+          0.1638,
+          0.1576
+         ],
+         [
+          0.1503,
+          0.1716
+         ],
+         [
+          0.1357,
+          0.1844
+         ],
+         [
+          0.1199,
+          0.196
+         ],
+         [
+          0.1032,
+          0.2062
+         ],
+         [
+          0.0856,
+          0.215
+         ],
+         [
+          0.0672,
+          0.2223
+         ],
+         [
+          0.0483,
+          0.228
+         ],
+         [
+          0.0288,
+          0.232
+         ],
+         [
+          0.009,
+          0.2345
+         ],
+         [
+          -0.011,
+          0.2352
+         ],
+         [
+          -0.0311,
+          0.2342
+         ],
+         [
+          -0.0511,
+          0.2315
+         ],
+         [
+          -0.0708,
+          0.2271
+         ],
+         [
+          -0.0902,
+          0.221
+         ],
+         [
+          -0.109,
+          0.2133
+         ],
+         [
+          -0.1272,
+          0.2039
+         ],
+         [
+          -0.1445,
+          0.193
+         ],
+         [
+          -0.161,
+          0.1806
+         ],
+         [
+          -0.1763,
+          0.1668
+         ],
+         [
+          -0.1905,
+          0.1518
+         ],
+         [
+          -0.2034,
+          0.1355
+         ],
+         [
+          -0.2149,
+          0.1181
+         ],
+         [
+          -0.2249,
+          0.0997
+         ],
+         [
+          -0.2333,
+          0.0805
+         ],
+         [
+          -0.2401,
+          0.0605
+         ],
+         [
+          -0.2452,
+          0.04
+         ],
+         [
+          -0.2485,
+          0.0191
+         ],
+         [
+          -0.2501,
+          -0.0021
+         ],
+         [
+          -0.2498,
+          -0.0235
+         ],
+         [
+          -0.2477,
+          -0.0448
+         ],
+         [
+          -0.2438,
+          -0.0659
+         ],
+         [
+          -0.2381,
+          -0.0866
+         ],
+         [
+          -0.2306,
+          -0.1069
+         ],
+         [
+          -0.2213,
+          -0.1265
+         ],
+         [
+          -0.2104,
+          -0.1454
+         ],
+         [
+          -0.198,
+          -0.1633
+         ],
+         [
+          -0.1839,
+          -0.1801
+         ],
+         [
+          -0.1685,
+          -0.1957
+         ],
+         [
+          -0.1517,
+          -0.2099
+         ],
+         [
+          -0.1337,
+          -0.2228
+         ],
+         [
+          -0.1147,
+          -0.2341
+         ],
+         [
+          -0.0946,
+          -0.2437
+         ],
+         [
+          -0.0738,
+          -0.2517
+         ],
+         [
+          -0.0523,
+          -0.2578
+         ],
+         [
+          -0.0303,
+          -0.2622
+         ],
+         [
+          -0.0079,
+          -0.2646
+         ],
+         [
+          0.0147,
+          -0.2651
+         ],
+         [
+          0.0373,
+          -0.2637
+         ],
+         [
+          0.0598,
+          -0.2604
+         ],
+         [
+          0.0819,
+          -0.2551
+         ],
+         [
+          0.1037,
+          -0.248
+         ],
+         [
+          0.1247,
+          -0.239
+         ],
+         [
+          0.145,
+          -0.2282
+         ],
+         [
+          0.1644,
+          -0.2157
+         ],
+         [
+          0.1827,
+          -0.2015
+         ],
+         [
+          0.1998,
+          -0.1858
+         ],
+         [
+          0.2155,
+          -0.1687
+         ],
+         [
+          0.2297,
+          -0.1502
+         ],
+         [
+          0.2424,
+          -0.1305
+         ],
+         [
+          0.2534,
+          -0.1097
+         ],
+         [
+          0.2625,
+          -0.088
+         ],
+         [
+          0.2699,
+          -0.0656
+         ],
+         [
+          0.2753,
+          -0.0425
+         ],
+         [
+          0.2787,
+          -0.019
+         ],
+         [
+          0.2801,
+          0.0048
+         ],
+         [
+          0.2795,
+          0.0287
+         ],
+         [
+          0.2769,
+          0.0525
+         ],
+         [
+          0.2722,
+          0.076
+         ],
+         [
+          0.2655,
+          0.0992
+         ],
+         [
+          0.2568,
+          0.1218
+         ],
+         [
+          0.2462,
+          0.1436
+         ],
+         [
+          0.2338,
+          0.1645
+         ],
+         [
+          0.2196,
+          0.1843
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 0.766,
+        "y": 0.6428,
+        "label": "400°",
+        "pos": "ne"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c4",
+     "term": "Radian",
+     "def": "**One radian is the central angle whose arc is exactly as long as the radius.**\n• A full turn holds 2π radians, because the circumference is 2πr.\n• One radian is a little under 60° (about 57.3°).",
+     "hint": "Bend the radius around the edge of the circle: that angle is 1 radian.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          0.5403,
+          0.8415
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          1.0,
+          0.0
+         ],
+         [
+          0.9994,
+          0.0333
+         ],
+         [
+          0.9978,
+          0.0666
+         ],
+         [
+          0.995,
+          0.0998
+         ],
+         [
+          0.9911,
+          0.1329
+         ],
+         [
+          0.9861,
+          0.1659
+         ],
+         [
+          0.9801,
+          0.1987
+         ],
+         [
+          0.9729,
+          0.2312
+         ],
+         [
+          0.9647,
+          0.2635
+         ],
+         [
+          0.9553,
+          0.2955
+         ],
+         [
+          0.945,
+          0.3272
+         ],
+         [
+          0.9335,
+          0.3585
+         ],
+         [
+          0.9211,
+          0.3894
+         ],
+         [
+          0.9076,
+          0.4199
+         ],
+         [
+          0.8931,
+          0.4499
+         ],
+         [
+          0.8776,
+          0.4794
+         ],
+         [
+          0.8611,
+          0.5084
+         ],
+         [
+          0.8437,
+          0.5368
+         ],
+         [
+          0.8253,
+          0.5646
+         ],
+         [
+          0.8061,
+          0.5918
+         ],
+         [
+          0.7859,
+          0.6184
+         ],
+         [
+          0.7648,
+          0.6442
+         ],
+         [
+          0.7429,
+          0.6693
+         ],
+         [
+          0.7202,
+          0.6937
+         ],
+         [
+          0.6967,
+          0.7174
+         ],
+         [
+          0.6724,
+          0.7402
+         ],
+         [
+          0.6474,
+          0.7622
+         ],
+         [
+          0.6216,
+          0.7833
+         ],
+         [
+          0.5952,
+          0.8036
+         ],
+         [
+          0.568,
+          0.823
+         ],
+         [
+          0.5403,
+          0.8415
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 0.5403,
+        "y": 0.8415,
+        "label": "arc = radius",
+        "pos": "ne"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c5",
+     "term": "Axis angles in radians",
+     "def": "**0° = 0, 90° = π/2, 180° = π, 270° = 3π/2, and 360° = 2π.**\n• Half a turn is π; a quarter turn is π/2.\n• Radians are written without a unit; degrees always carry the ° sign.",
+     "hint": "Half a turn is π.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "circle",
+        "r": 1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 1,
+        "y": 0,
+        "label": "0°",
+        "pos": "ne"
+       },
+       {
+        "x": 0,
+        "y": 1,
+        "label": "90°",
+        "pos": "ne"
+       },
+       {
+        "x": -1,
+        "y": 0,
+        "label": "180°",
+        "pos": "nw"
+       },
+       {
+        "x": 0,
+        "y": -1,
+        "label": "270°",
+        "pos": "se"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c6",
+     "term": "Degrees to radians",
+     "def": "**Multiply the degrees by π/180.**\n• 105° · π/180 = 105π/180 = 7π/12.\n• Simplify the fraction and leave π in the answer unless a decimal is asked for.",
+     "eq": "radians = degrees · π/180",
+     "hint": "Going TO radians, π goes on top.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -0.2588,
+          0.9659
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          0.0
+         ],
+         [
+          0.2202,
+          0.0122
+         ],
+         [
+          0.2197,
+          0.0245
+         ],
+         [
+          0.2185,
+          0.0367
+         ],
+         [
+          0.2167,
+          0.0489
+         ],
+         [
+          0.2141,
+          0.061
+         ],
+         [
+          0.2109,
+          0.073
+         ],
+         [
+          0.207,
+          0.0848
+         ],
+         [
+          0.2025,
+          0.0964
+         ],
+         [
+          0.1973,
+          0.1077
+         ],
+         [
+          0.1914,
+          0.1188
+         ],
+         [
+          0.185,
+          0.1295
+         ],
+         [
+          0.1779,
+          0.1399
+         ],
+         [
+          0.1703,
+          0.1499
+         ],
+         [
+          0.1621,
+          0.1595
+         ],
+         [
+          0.1533,
+          0.1687
+         ],
+         [
+          0.1441,
+          0.1773
+         ],
+         [
+          0.1343,
+          0.1855
+         ],
+         [
+          0.1241,
+          0.1931
+         ],
+         [
+          0.1135,
+          0.2002
+         ],
+         [
+          0.1024,
+          0.2066
+         ],
+         [
+          0.091,
+          0.2125
+         ],
+         [
+          0.0792,
+          0.2177
+         ],
+         [
+          0.0672,
+          0.2223
+         ],
+         [
+          0.0549,
+          0.2262
+         ],
+         [
+          0.0423,
+          0.2294
+         ],
+         [
+          0.0296,
+          0.2319
+         ],
+         [
+          0.0167,
+          0.2337
+         ],
+         [
+          0.0037,
+          0.2348
+         ],
+         [
+          -0.0093,
+          0.2352
+         ],
+         [
+          -0.0224,
+          0.2348
+         ],
+         [
+          -0.0355,
+          0.2338
+         ],
+         [
+          -0.0485,
+          0.2319
+         ],
+         [
+          -0.0615,
+          0.2294
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -0.2588,
+        "y": 0.9659,
+        "label": "105°",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c7",
+     "term": "Radians to degrees",
+     "def": "**Multiply the radians by 180/π.**\n• 11π/9 · 180/π = 220°; the π cancels.\n• A bare number such as 2 means 2 radians: 2 · 180/π ≈ 114.6°.",
+     "eq": "degrees = radians · 180/π",
+     "hint": "Going TO degrees, π goes underneath so it cancels.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -0.766,
+          -0.6428
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          0.0
+         ],
+         [
+          0.2201,
+          0.0163
+         ],
+         [
+          0.219,
+          0.0326
+         ],
+         [
+          0.2167,
+          0.0488
+         ],
+         [
+          0.2132,
+          0.0649
+         ],
+         [
+          0.2085,
+          0.0807
+         ],
+         [
+          0.2026,
+          0.0961
+         ],
+         [
+          0.1956,
+          0.1112
+         ],
+         [
+          0.1874,
+          0.1257
+         ],
+         [
+          0.1782,
+          0.1396
+         ],
+         [
+          0.1679,
+          0.1528
+         ],
+         [
+          0.1567,
+          0.1653
+         ],
+         [
+          0.1445,
+          0.177
+         ],
+         [
+          0.1314,
+          0.1877
+         ],
+         [
+          0.1176,
+          0.1975
+         ],
+         [
+          0.103,
+          0.2063
+         ],
+         [
+          0.0878,
+          0.214
+         ],
+         [
+          0.072,
+          0.2205
+         ],
+         [
+          0.0557,
+          0.2259
+         ],
+         [
+          0.039,
+          0.2301
+         ],
+         [
+          0.022,
+          0.2331
+         ],
+         [
+          0.0047,
+          0.2348
+         ],
+         [
+          -0.0126,
+          0.2352
+         ],
+         [
+          -0.03,
+          0.2343
+         ],
+         [
+          -0.0474,
+          0.2321
+         ],
+         [
+          -0.0646,
+          0.2287
+         ],
+         [
+          -0.0815,
+          0.224
+         ],
+         [
+          -0.0981,
+          0.218
+         ],
+         [
+          -0.1143,
+          0.2108
+         ],
+         [
+          -0.1299,
+          0.2024
+         ],
+         [
+          -0.1449,
+          0.1928
+         ],
+         [
+          -0.1592,
+          0.1821
+         ],
+         [
+          -0.1727,
+          0.1704
+         ],
+         [
+          -0.1853,
+          0.1576
+         ],
+         [
+          -0.197,
+          0.1439
+         ],
+         [
+          -0.2077,
+          0.1294
+         ],
+         [
+          -0.2173,
+          0.114
+         ],
+         [
+          -0.2257,
+          0.098
+         ],
+         [
+          -0.233,
+          0.0813
+         ],
+         [
+          -0.2391,
+          0.0641
+         ],
+         [
+          -0.2438,
+          0.0464
+         ],
+         [
+          -0.2473,
+          0.0283
+         ],
+         [
+          -0.2494,
+          0.0101
+         ],
+         [
+          -0.2502,
+          -0.0084
+         ],
+         [
+          -0.2496,
+          -0.0269
+         ],
+         [
+          -0.2476,
+          -0.0454
+         ],
+         [
+          -0.2443,
+          -0.0637
+         ],
+         [
+          -0.2396,
+          -0.0818
+         ],
+         [
+          -0.2335,
+          -0.0995
+         ],
+         [
+          -0.2262,
+          -0.1168
+         ],
+         [
+          -0.2176,
+          -0.1335
+         ],
+         [
+          -0.2077,
+          -0.1496
+         ],
+         [
+          -0.1966,
+          -0.165
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -0.766,
+        "y": -0.6428,
+        "label": "11π/9",
+        "pos": "sw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c8",
+     "term": "Common angles in both units",
+     "def": "**30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2, 120° = 2π/3, 135° = 3π/4, 150° = 5π/6.**\n• Every one is a fraction of 180° = π.\n• Learn the first three; the rest are built from them.",
+     "hint": "Each is 180° cut into equal pieces.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Degrees and radians",
+       "head": [
+        "Degrees",
+        "Radians"
+       ],
+       "rows": [
+        [
+         "30°",
+         "π/6"
+        ],
+        [
+         "45°",
+         "π/4"
+        ],
+        [
+         "60°",
+         "π/3"
+        ],
+        [
+         "90°",
+         "π/2"
+        ],
+        [
+         "120°",
+         "2π/3"
+        ],
+        [
+         "135°",
+         "3π/4"
+        ],
+        [
+         "150°",
+         "5π/6"
+        ],
+        [
+         "180°",
+         "π"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         7,
+         1
+        ]
+       ],
+       "note": "180° = π radians is the one fact to remember."
+      }
+     }
+    },
+    {
+     "id": "c9",
+     "term": "Arc length",
+     "def": "**s = rθ, with θ in radians: the arc is the radius times the angle.**\n• A 3 cm radius and a 2π/3 angle give s = 3 · 2π/3 = 2π ≈ 6.28 cm.\n• Given degrees, convert to radians first, and keep s and r in the same unit.",
+     "eq": "s = rθ   (θ in radians)",
+     "hint": "Only radians work in s = rθ.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -4,
+       4,
+       -4,
+       4
+      ],
+      "square": true,
+      "gx": 1,
+      "gy": 1,
+      "lx": 2,
+      "ly": 2,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -1.5,
+          2.5981
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 3
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          3.0,
+          0.0
+         ],
+         [
+          2.9959,
+          0.157
+         ],
+         [
+          2.9836,
+          0.3136
+         ],
+         [
+          2.9631,
+          0.4693
+         ],
+         [
+          2.9344,
+          0.6237
+         ],
+         [
+          2.8978,
+          0.7765
+         ],
+         [
+          2.8532,
+          0.9271
+         ],
+         [
+          2.8007,
+          1.0751
+         ],
+         [
+          2.7406,
+          1.2202
+         ],
+         [
+          2.673,
+          1.362
+         ],
+         [
+          2.5981,
+          1.5
+         ],
+         [
+          2.516,
+          1.6339
+         ],
+         [
+          2.4271,
+          1.7634
+         ],
+         [
+          2.3314,
+          1.888
+         ],
+         [
+          2.2294,
+          2.0074
+         ],
+         [
+          2.1213,
+          2.1213
+         ],
+         [
+          2.0074,
+          2.2294
+         ],
+         [
+          1.888,
+          2.3314
+         ],
+         [
+          1.7634,
+          2.4271
+         ],
+         [
+          1.6339,
+          2.516
+         ],
+         [
+          1.5,
+          2.5981
+         ],
+         [
+          1.362,
+          2.673
+         ],
+         [
+          1.2202,
+          2.7406
+         ],
+         [
+          1.0751,
+          2.8007
+         ],
+         [
+          0.9271,
+          2.8532
+         ],
+         [
+          0.7765,
+          2.8978
+         ],
+         [
+          0.6237,
+          2.9344
+         ],
+         [
+          0.4693,
+          2.9631
+         ],
+         [
+          0.3136,
+          2.9836
+         ],
+         [
+          0.157,
+          2.9959
+         ],
+         [
+          0.0,
+          3.0
+         ],
+         [
+          -0.157,
+          2.9959
+         ],
+         [
+          -0.3136,
+          2.9836
+         ],
+         [
+          -0.4693,
+          2.9631
+         ],
+         [
+          -0.6237,
+          2.9344
+         ],
+         [
+          -0.7765,
+          2.8978
+         ],
+         [
+          -0.9271,
+          2.8532
+         ],
+         [
+          -1.0751,
+          2.8007
+         ],
+         [
+          -1.2202,
+          2.7406
+         ],
+         [
+          -1.362,
+          2.673
+         ],
+         [
+          -1.5,
+          2.5981
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -1.5,
+        "y": 2.5981,
+        "label": "θ = 2π/3",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c10",
+     "term": "The unit circle",
+     "def": "**The circle of radius 1 centered at the origin; the terminal side of θ meets it at (cos θ, sin θ).**\n• The x-coordinate is cos θ and the y-coordinate is sin θ.\n• tan θ = y/x = sin θ / cos θ.",
+     "eq": "(x, y) = (cos θ, sin θ)",
+     "hint": "x goes with cos, y goes with sin — alphabetical order.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          0.8192,
+          0.5736
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          0.0
+         ],
+         [
+          0.2202,
+          0.0064
+         ],
+         [
+          0.2202,
+          0.0128
+         ],
+         [
+          0.22,
+          0.0192
+         ],
+         [
+          0.2196,
+          0.0257
+         ],
+         [
+          0.2191,
+          0.0321
+         ],
+         [
+          0.2183,
+          0.0385
+         ],
+         [
+          0.2174,
+          0.0449
+         ],
+         [
+          0.2162,
+          0.0512
+         ],
+         [
+          0.2149,
+          0.0576
+         ],
+         [
+          0.2134,
+          0.0639
+         ],
+         [
+          0.2117,
+          0.0702
+         ],
+         [
+          0.2099,
+          0.0764
+         ],
+         [
+          0.2078,
+          0.0826
+         ],
+         [
+          0.2056,
+          0.0887
+         ],
+         [
+          0.2032,
+          0.0947
+         ],
+         [
+          0.2006,
+          0.1007
+         ],
+         [
+          0.1978,
+          0.1067
+         ],
+         [
+          0.1949,
+          0.1125
+         ],
+         [
+          0.1917,
+          0.1183
+         ],
+         [
+          0.1884,
+          0.1239
+         ],
+         [
+          0.185,
+          0.1295
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.8192,
+          0.5736
+         ],
+         [
+          0.8192,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 0.8192,
+        "y": 0.5736,
+        "label": "(cos θ, sin θ)",
+        "pos": "ne"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c11",
+     "term": "Values on the axes",
+     "def": "**At 0°: (1, 0). At 90°: (0, 1). At 180°: (−1, 0). At 270°: (0, −1).**\n• So cos 180° = −1, sin 270° = −1, and tan 0° = 0.\n• tan 90° and tan 270° are undefined, because x = 0 there.",
+     "hint": "Read cos as x and sin as y off the four axis points.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Sine, cosine and tangent on the axes",
+       "head": [
+        "θ",
+        "cos θ",
+        "sin θ",
+        "tan θ"
+       ],
+       "rows": [
+        [
+         "0°",
+         "1",
+         "0",
+         "0"
+        ],
+        [
+         "90°",
+         "0",
+         "1",
+         "undefined"
+        ],
+        [
+         "180°",
+         "−1",
+         "0",
+         "0"
+        ],
+        [
+         "270°",
+         "0",
+         "−1",
+         "undefined"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         1,
+         3
+        ],
+        [
+         3,
+         3
+        ]
+       ],
+       "note": "tan θ = sin θ ÷ cos θ, so it fails wherever cos θ = 0."
+      }
+     }
+    },
+    {
+     "id": "c12",
+     "term": "Calculator mode",
+     "def": "**Check the mode before any trig key: degree answers from a radian-mode calculator are plausible-looking nonsense.**\n• Test it: sin 30 should give 0.5 in degree mode.\n• In radian mode sin 30 gives about −0.988, because it reads 30 radians.",
+     "hint": "sin 30 = 0.5 is the one-second test.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In which quadrant does the terminal side of a 214° angle lie?",
+     "opts": [
+      "Quadrant III",
+      "Quadrant II",
+      "Quadrant IV",
+      "Quadrant I"
+     ],
+     "ans": 0,
+     "hint": "Which two axis angles is 214° between?",
+     "steps": [
+      "The boundaries are 90°, 180°, 270° and 360°.",
+      "214° is more than 180° and less than 270°.",
+      "Angles between 180° and 270° land in Quadrant III.",
+      "The terminal side lies in Quadrant III."
+     ],
+     "ex": {
+      "main": "**Quadrant III.** 214° is 34° past the negative x-axis, turning counterclockwise, which carries it below the axis on the left. Quadrant II would need an angle under 180°; Quadrant IV starts at 270°.",
+      "tip": "Find the two axis angles it sits between."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 160° in radians?",
+     "opts": [
+      "9π/8",
+      "8π/9",
+      "160π",
+      "8/9"
+     ],
+     "ans": 1,
+     "hint": "Multiply by π/180, then simplify.",
+     "steps": [
+      "radians = degrees · π/180.",
+      "160 · π/180 = 160π/180.",
+      "Divide top and bottom by 20: 8π/9.",
+      "160° = 8π/9."
+     ],
+     "ex": {
+      "main": "**8π/9.** 160/180 simplifies to 8/9 and the π stays. 9π/8 is the fraction flipped (180/160), 160π forgot to divide by 180, and 8/9 dropped the π.",
+      "tip": "Going to radians, π goes on top."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 7π/9 radians in degrees?",
+     "opts": [
+      "70°",
+      "280°",
+      "140°",
+      "2.44°"
+     ],
+     "ans": 2,
+     "hint": "Multiply by 180/π; the π cancels.",
+     "steps": [
+      "degrees = radians · 180/π.",
+      "7π/9 · 180/π = 7 · 180/9.",
+      "7 · 20 = 140.",
+      "7π/9 = 140°."
+     ],
+     "ex": {
+      "main": "**140°.** π/9 is 20°, and seven of them make 140°. 280° used 360/π (a full turn instead of a half), 70° used 90/π, and 2.44 is just 7π/9 as a decimal — still radians, never converted.",
+      "tip": "π = 180°, so π/9 = 20°."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which angle is coterminal with 75°?",
+     "opts": [
+      "165°",
+      "285°",
+      "−75°",
+      "435°"
+     ],
+     "ans": 3,
+     "hint": "Coterminal angles differ by a whole number of full turns.",
+     "steps": [
+      "Add or subtract 360° to stay on the same terminal side.",
+      "75° + 360° = 435°.",
+      "Check the others: 285 − 75 = 210, 75 − (−75) = 150, 165 − 75 = 90 — none is a multiple of 360.",
+      "435° is coterminal with 75°."
+     ],
+     "ex": {
+      "main": "**435°.** It is 75° plus one full turn. 285° is 360° − 75°, which is the mirror image below the axis; −75° flips the direction; 165° added a quarter turn, not a full one.",
+      "tip": "Full turns only: ±360°, ±720°, …"
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the radian measure of a 270° angle?",
+     "opts": [
+      "3π/2",
+      "3π/4",
+      "2π/3",
+      "3π"
+     ],
+     "ans": 0,
+     "hint": "270° is three quarter turns.",
+     "steps": [
+      "A quarter turn is 90° = π/2.",
+      "270° is three quarter turns.",
+      "3 · π/2 = 3π/2.",
+      "270° = 3π/2."
+     ],
+     "ex": {
+      "main": "**3π/2.** Three quarter turns of π/2 each. 3π/4 treats a full turn as π, 2π/3 is 270/180 written upside down, and 3π is one and a half full turns.",
+      "tip": "Count quarter turns of π/2."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "On the unit circle, how long is the arc cut off by a central angle of 2.5 radians?",
+     "opts": [
+      "2.5π units",
+      "2.5 units",
+      "5 units",
+      "0.4 units"
+     ],
+     "ans": 1,
+     "hint": "On a circle of radius 1, s = rθ becomes s = θ.",
+     "steps": [
+      "Arc length is s = rθ with θ in radians.",
+      "On the unit circle r = 1.",
+      "s = 1 · 2.5 = 2.5.",
+      "The arc is 2.5 units long."
+     ],
+     "ex": {
+      "main": "**2.5 units.** On the unit circle the arc length and the radian measure are the same number. 2.5π wrongly tacks on a π, 5 doubles it as if the radius were 2, and 0.4 is 1 ÷ 2.5.",
+      "tip": "On the unit circle, radians ARE arc lengths."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In which quadrant does the terminal side of 5π/3 lie?",
+     "opts": [
+      "Quadrant I",
+      "Quadrant III",
+      "Quadrant IV",
+      "Quadrant II"
+     ],
+     "ans": 2,
+     "hint": "Compare 5π/3 with 3π/2 and 2π.",
+     "steps": [
+      "The boundaries are π/2, π, 3π/2 and 2π.",
+      "5π/3 ≈ 1.67π, which is past 3π/2 = 1.5π and short of 2π.",
+      "Angles between 3π/2 and 2π land in Quadrant IV.",
+      "The terminal side lies in Quadrant IV."
+     ],
+     "ex": {
+      "main": "**Quadrant IV.** 5π/3 is 300°: past 270° and short of a full turn. Quadrant III ends at 3π/2, and Quadrant I would need an angle under π/2 — π/3 is there, but 5π/3 is five times as far round.",
+      "tip": "Compare the fraction of π with 1/2, 1, 3/2 and 2."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which negative angle between −360° and 0° is coterminal with 130°?",
+     "opts": [
+      "490°",
+      "−130°",
+      "−50°",
+      "−230°"
+     ],
+     "ans": 3,
+     "hint": "Subtract one full turn.",
+     "steps": [
+      "Coterminal angles differ by 360°.",
+      "130° − 360° = −230°.",
+      "−230° is between −360° and 0°.",
+      "The negative coterminal angle is −230°."
+     ],
+     "ex": {
+      "main": "**−230°.** Turning 230° clockwise lands on the same ray as turning 130° counterclockwise. −130° only flips the sign, which reflects the ray below the x-axis; −50° is a reference-angle slip; 490° is coterminal but positive.",
+      "tip": "Subtract 360°, do not just add a minus sign."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A circle has radius 12 cm. How long is the arc cut off by a central angle of 5π/6?",
+     "opts": [
+      "10π cm",
+      "20π cm",
+      "1,800 cm",
+      "5π/72 cm"
+     ],
+     "ans": 0,
+     "hint": "s = rθ, with θ already in radians.",
+     "steps": [
+      "Use s = rθ.",
+      "s = 12 · 5π/6.",
+      "12 · 5/6 = 10, so s = 10π cm.",
+      "The arc is 10π cm, about 31.4 cm."
+     ],
+     "ex": {
+      "main": "**10π cm.** The angle is already in radians, so multiply straight away. 20π used the diameter, 1,800 used 150 degrees as if it were radians, and 5π/72 divided by the radius instead of multiplying.",
+      "tip": "Radius times radians."
+     },
+     "graph": {
+      "w": [
+       -18,
+       18,
+       -18,
+       18
+      ],
+      "square": true,
+      "gx": 6,
+      "gy": 6,
+      "lx": 6,
+      "ly": 6,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -10.3923,
+          6.0
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 12
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          12.0,
+          0.0
+         ],
+         [
+          11.9743,
+          0.7848
+         ],
+         [
+          11.8973,
+          1.5663
+         ],
+         [
+          11.7694,
+          2.3411
+         ],
+         [
+          11.5911,
+          3.1058
+         ],
+         [
+          11.3632,
+          3.8573
+         ],
+         [
+          11.0866,
+          4.5922
+         ],
+         [
+          10.7625,
+          5.3075
+         ],
+         [
+          10.3923,
+          6.0
+         ],
+         [
+          9.9776,
+          6.6668
+         ],
+         [
+          9.5202,
+          7.3051
+         ],
+         [
+          9.0221,
+          7.9121
+         ],
+         [
+          8.4853,
+          8.4853
+         ],
+         [
+          7.9121,
+          9.0221
+         ],
+         [
+          7.3051,
+          9.5202
+         ],
+         [
+          6.6668,
+          9.9776
+         ],
+         [
+          6.0,
+          10.3923
+         ],
+         [
+          5.3075,
+          10.7625
+         ],
+         [
+          4.5922,
+          11.0866
+         ],
+         [
+          3.8573,
+          11.3632
+         ],
+         [
+          3.1058,
+          11.5911
+         ],
+         [
+          2.3411,
+          11.7694
+         ],
+         [
+          1.5663,
+          11.8973
+         ],
+         [
+          0.7848,
+          11.9743
+         ],
+         [
+          0.0,
+          12.0
+         ],
+         [
+          -0.7848,
+          11.9743
+         ],
+         [
+          -1.5663,
+          11.8973
+         ],
+         [
+          -2.3411,
+          11.7694
+         ],
+         [
+          -3.1058,
+          11.5911
+         ],
+         [
+          -3.8573,
+          11.3632
+         ],
+         [
+          -4.5922,
+          11.0866
+         ],
+         [
+          -5.3075,
+          10.7625
+         ],
+         [
+          -6.0,
+          10.3923
+         ],
+         [
+          -6.6668,
+          9.9776
+         ],
+         [
+          -7.3051,
+          9.5202
+         ],
+         [
+          -7.9121,
+          9.0221
+         ],
+         [
+          -8.4853,
+          8.4853
+         ],
+         [
+          -9.0221,
+          7.9121
+         ],
+         [
+          -9.5202,
+          7.3051
+         ],
+         [
+          -9.9776,
+          6.6668
+         ],
+         [
+          -10.3923,
+          6.0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          12,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -10.3923,
+        "y": 6.0,
+        "label": "5π/6",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A wheel of radius 15 m turns until a point on its rim has traveled 9 m along the circle. Through what angle did the wheel turn?",
+     "opts": [
+      "1.67 radians",
+      "0.6 radians",
+      "135 radians",
+      "0.6°"
+     ],
+     "ans": 1,
+     "hint": "Solve s = rθ for θ.",
+     "steps": [
+      "s = rθ, so θ = s/r.",
+      "θ = 9/15.",
+      "θ = 0.6.",
+      "The wheel turned through 0.6 radians."
+     ],
+     "ex": {
+      "main": "**0.6 radians.** Arc over radius gives radians, never degrees. 1.67 is radius over arc, 135 multiplied the two, and 0.6° puts the right number in the wrong unit — 0.6 radians is about 34°.",
+      "tip": "θ = s ÷ r, in radians."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 2.4 radians in degrees, to the nearest tenth?",
+     "opts": [
+      "432.0°",
+      "0.04°",
+      "137.5°",
+      "68.8°"
+     ],
+     "ans": 2,
+     "hint": "A bare number is radians: multiply by 180/π.",
+     "steps": [
+      "degrees = radians · 180/π.",
+      "2.4 · 180 = 432.",
+      "432 ÷ π ≈ 137.51.",
+      "2.4 radians ≈ 137.5°."
+     ],
+     "ex": {
+      "main": "**137.5°.** 2.4 · 180/π ≈ 137.5. 0.04 multiplied by π/180 (the wrong way), 432.0 stopped before dividing by π, and 68.8 used 90 instead of 180.",
+      "tip": "One radian is about 57.3°, so 2.4 radians should be a bit under 140°."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which set contains three angles that are all coterminal?",
+     "opts": [
+      "40°, 760°, −400°",
+      "40°, 320°, −40°",
+      "40°, 220°, 400°",
+      "40°, 400°, −320°"
+     ],
+     "ans": 3,
+     "hint": "Each pair must differ by a multiple of 360°.",
+     "steps": [
+      "400 − 40 = 360, a full turn.",
+      "40 − (−320) = 360, a full turn.",
+      "In each other set one difference fails: 320 − 40 = 280, 220 − 40 = 180, 40 − (−400) = 440.",
+      "40°, 400° and −320° are coterminal."
+     ],
+     "ex": {
+      "main": "**40°, 400°, −320°.** Each is a whole number of turns from the others. 320° and −40° are reflections of 40° below the x-axis; 220° is half a turn away; −400° is coterminal with −40°, not 40°.",
+      "tip": "Test every pair, not just the first two."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is tan 450°?",
+     "opts": [
+      "Undefined",
+      "Exactly 0",
+      "Exactly 1",
+      "Exactly −1"
+     ],
+     "ans": 0,
+     "hint": "Find a coterminal angle between 0° and 360° first.",
+     "steps": [
+      "450° − 360° = 90°.",
+      "At 90° the unit-circle point is (0, 1).",
+      "tan θ = y/x = 1/0, and dividing by 0 is undefined.",
+      "tan 450° is undefined."
+     ],
+     "ex": {
+      "main": "**Undefined.** 450° lands on the positive y-axis, where x = 0, and tan θ = y/x divides by that 0. The answer 0 comes from x/y — the ratio flipped — and 1 or −1 would need x and y the same size.",
+      "tip": "Tangent fails wherever the point is on the y-axis."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "The terminal side of θ passes through the marked point on the unit circle, and 0 ≤ θ < 2π. What is θ?",
+     "opts": [
+      "π/4",
+      "3π/4",
+      "5π/4",
+      "7π/4"
+     ],
+     "ans": 1,
+     "hint": "Which quadrant is the point in, and what acute angle does its ray make with the x-axis?",
+     "steps": [
+      "The point is up and to the left: Quadrant II.",
+      "Its x and y are the same size, so the ray makes 45° = π/4 with the x-axis.",
+      "In Quadrant II that is π − π/4.",
+      "θ = 3π/4."
+     ],
+     "ex": {
+      "main": "**3π/4.** The ray sits halfway between the positive y-axis and the negative x-axis, a quarter turn plus half of one more. π/4 is the acute angle it makes with the axis, not the angle itself; 5π/4 and 7π/4 point into Quadrants III and IV.",
+      "tip": "Name the quadrant before you name the angle."
+     },
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -0.7071,
+          0.7071
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -0.7071,
+        "y": 0.7071,
+        "label": "P",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A satellite orbits 480 km above a planet of radius 6,400 km. It can be tracked while it sweeps a central angle of 2π/9. About how far does it travel while being tracked?",
+     "opts": [
+      "About 335 km",
+      "About 4,468 km",
+      "About 4,803 km",
+      "About 275,200 km"
+     ],
+     "ans": 2,
+     "hint": "The radius of the orbit is measured from the planet's center.",
+     "steps": [
+      "Orbit radius = 6,400 + 480 = 6,880 km.",
+      "s = rθ = 6,880 · 2π/9.",
+      "6,880 · 2π/9 ≈ 4,803.",
+      "It travels about 4,803 km."
+     ],
+     "ex": {
+      "main": "**About 4,803 km.** The satellite circles the planet's center, so its radius is the planet's radius plus the height. 4,468 forgot the height, 335 used the height alone, and 275,200 multiplied by 40 — the angle in degrees.",
+      "tip": "Radius from the center, angle in radians."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A student converts 3π/4 radians to degrees by multiplying by π/180 and gets about 0.04°. What should the student have done?",
+     "opts": [
+      "Nothing; radians become tiny degrees",
+      "Multiplied by 360/π, giving 270°",
+      "Added 180 to 3π/4, giving 182.4°",
+      "Multiplied by 180/π, giving 135°"
+     ],
+     "ans": 3,
+     "hint": "Which factor makes the π cancel?",
+     "steps": [
+      "To go from radians to degrees, π has to cancel.",
+      "That needs π underneath: multiply by 180/π.",
+      "3π/4 · 180/π = 3 · 45 = 135.",
+      "The angle is 135°."
+     ],
+     "ex": {
+      "main": "**Multiply by 180/π, giving 135°.** Multiplying by π/180 converts the wrong way and leaves π² in the answer. 360/π doubles everything, and adding 180 mixes units. A quick check: 3π/4 is three quarters of π = 180°.",
+      "tip": "The π must cancel; if it squares, you used the wrong factor."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A wheel turns 1,000° counterclockwise. Which angle between 0° and 360° shares its terminal side, and where does that side lie?",
+     "opts": [
+      "280°, in Quadrant IV",
+      "280°, in Quadrant III",
+      "640°, in Quadrant III",
+      "100°, in Quadrant II"
+     ],
+     "ans": 0,
+     "hint": "Take away as many full turns as fit.",
+     "steps": [
+      "1,000 ÷ 360 ≈ 2.78, so two full turns fit.",
+      "1,000 − 720 = 280.",
+      "280° is between 270° and 360°.",
+      "280°, in Quadrant IV."
+     ],
+     "ex": {
+      "main": "**280°, in Quadrant IV.** Two full turns leave 280°, just past 270°. 640° stopped after one turn (and is still not under 360°), Quadrant III misplaces 280°, and 100° came from subtracting 900 — two and a half turns.",
+      "tip": "Subtract full turns until the angle is under 360°."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A clock's minute hand moves for 20 minutes. Measured as an angle in standard position, through how many radians does it turn?",
+     "opts": [
+      "2π/3",
+      "−2π/3",
+      "−π/3",
+      "−4π/3"
+     ],
+     "ans": 1,
+     "hint": "What fraction of a full turn is 20 minutes, and which way does a clock hand turn?",
+     "steps": [
+      "20 minutes is 20/60 = 1/3 of an hour, so 1/3 of a full turn.",
+      "1/3 · 2π = 2π/3.",
+      "Clock hands turn clockwise, and clockwise angles are negative.",
+      "The hand turns −2π/3 radians."
+     ],
+     "ex": {
+      "main": "**−2π/3.** A third of a turn is 2π/3, and a clock hand turns clockwise, which makes the angle negative. 2π/3 drops the direction, −π/3 is a sixth of a turn, and −4π/3 is two thirds.",
+      "tip": "Clockwise means negative."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A lawn sprinkler sprays 18 m and sweeps back and forth through 105°. How long is the curved outer edge of the area it waters?",
+     "opts": [
+      "1,890 m",
+      "21π m",
+      "21π/2 m",
+      "7π/12 m"
+     ],
+     "ans": 2,
+     "hint": "s = rθ only works with θ in radians.",
+     "steps": [
+      "Convert the angle: 105° · π/180 = 7π/12.",
+      "s = rθ = 18 · 7π/12.",
+      "18 · 7/12 = 10.5, so s = 21π/2 m.",
+      "The edge is 21π/2 m, about 33.0 m."
+     ],
+     "ex": {
+      "main": "**21π/2 m.** The angle must be in radians, 7π/12, before multiplying by the radius 18. 21π used the diameter, 1,890 multiplied 18 by 105 degrees, and 7π/12 is the angle by itself, not the arc.",
+      "tip": "Degrees in s = rθ? Convert first."
+     },
+     "graph": {
+      "w": [
+       -24,
+       24,
+       -24,
+       24
+      ],
+      "square": true,
+      "gx": 6,
+      "gy": 6,
+      "lx": 12,
+      "ly": 12,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -4.6587,
+          17.3867
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 18
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          18.0,
+          0.0
+         ],
+         [
+          17.9811,
+          0.8244
+         ],
+         [
+          17.9245,
+          1.647
+         ],
+         [
+          17.8302,
+          2.4662
+         ],
+         [
+          17.6986,
+          3.2802
+         ],
+         [
+          17.5298,
+          4.0874
+         ],
+         [
+          17.3242,
+          4.8859
+         ],
+         [
+          17.0822,
+          5.6742
+         ],
+         [
+          16.8044,
+          6.4506
+         ],
+         [
+          16.4914,
+          7.2135
+         ],
+         [
+          16.1437,
+          7.9612
+         ],
+         [
+          15.7622,
+          8.6922
+         ],
+         [
+          15.3475,
+          9.405
+         ],
+         [
+          14.9007,
+          10.098
+         ],
+         [
+          14.4226,
+          10.7698
+         ],
+         [
+          13.9142,
+          11.4191
+         ],
+         [
+          13.3766,
+          12.0444
+         ],
+         [
+          12.811,
+          12.6443
+         ],
+         [
+          12.2184,
+          13.2178
+         ],
+         [
+          11.6002,
+          13.7635
+         ],
+         [
+          10.9577,
+          14.2804
+         ],
+         [
+          10.2922,
+          14.7672
+         ],
+         [
+          9.6051,
+          15.2231
+         ],
+         [
+          8.8978,
+          15.647
+         ],
+         [
+          8.1718,
+          16.0381
+         ],
+         [
+          7.4287,
+          16.3955
+         ],
+         [
+          6.67,
+          16.7186
+         ],
+         [
+          5.8973,
+          17.0065
+         ],
+         [
+          5.1123,
+          17.2588
+         ],
+         [
+          4.3165,
+          17.4748
+         ],
+         [
+          3.5116,
+          17.6541
+         ],
+         [
+          2.6994,
+          17.7964
+         ],
+         [
+          1.8815,
+          17.9014
+         ],
+         [
+          1.0597,
+          17.9688
+         ],
+         [
+          0.2356,
+          17.9985
+         ],
+         [
+          -0.5889,
+          17.9904
+         ],
+         [
+          -1.4123,
+          17.9445
+         ],
+         [
+          -2.2326,
+          17.861
+         ],
+         [
+          -3.0483,
+          17.74
+         ],
+         [
+          -3.8576,
+          17.5818
+         ],
+         [
+          -4.6587,
+          17.3867
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          18,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y"
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "The terminal side of θ meets the unit circle at the marked point P. Which statement is true?",
+     "opts": [
+      "cos θ = 0.8, and θ is in Quadrant II",
+      "sin θ = −0.6, and θ is in Quadrant II",
+      "sin θ = 0.8, and θ is in Quadrant I",
+      "sin θ = 0.8, and θ is in Quadrant II"
+     ],
+     "ans": 3,
+     "hint": "Read P's coordinates from the grid: x is cos θ, y is sin θ.",
+     "steps": [
+      "P is at (−0.6, 0.8): left of the y-axis and above the x-axis.",
+      "Up and to the left is Quadrant II.",
+      "sin θ is the y-coordinate, 0.8; cos θ is the x-coordinate, −0.6.",
+      "sin θ = 0.8 and θ is in Quadrant II."
+     ],
+     "ex": {
+      "main": "**sin θ = 0.8, and θ is in Quadrant II.** Sine is the y-coordinate. −0.6 is the x-coordinate, which is cos θ; Quadrant I would need a positive x; and cos θ = 0.8 swaps the two coordinates.",
+      "tip": "x is cos, y is sin."
+     },
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.2,
+      "gy": 0.2,
+      "lx": 0.4,
+      "ly": 0.4,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -0.6,
+          0.8
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -0.6,
+        "y": 0.8,
+        "label": "P",
+        "pos": "nw"
+       }
+      ]
+     }
+    }
+   ],
+   "libv": 1
+  }
+ }
+}

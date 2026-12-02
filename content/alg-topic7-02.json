@@ -1,0 +1,3078 @@
+{
+ "v": 4,
+ "records": {
+  "unit-alg-t7-02": {
+   "id": "unit-alg-t7-02",
+   "type": "unit",
+   "updatedAt": 1796241309563,
+   "classId": "algeo",
+   "quarter": 2,
+   "title": "Topic 7 · 7-2 Evaluating Trigonometric Functions",
+   "srcName": "enVision Algebra 2, Lesson 7-2 (Drive)",
+   "source": "enVision Algebra 2 Lesson 7-2: Evaluating Trigonometric Functions",
+   "summary": {
+    "text": "Lesson 7-2 finds sine, cosine and tangent for any angle: reference angles, the signs in each quadrant, the special 30°-60°-90° and 45°-45°-90° points on the unit circle, the reciprocal functions cosecant, secant and cotangent, the Pythagorean identity sin²θ + cos²θ = 1, and points on circles of any radius.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Reference angles turn every angle into one of a handful of familiar ones. The same five special values come back on every trig graph, in physics problems with angles, and in calculus.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Find the reference angle of any angle, in degrees or radians",
+     "from": "source"
+    },
+    {
+     "text": "Evaluate the six trigonometric functions using reference angles and quadrant signs",
+     "from": "source"
+    },
+    {
+     "text": "Know the unit-circle points for π/6, π/4 and π/3",
+     "from": "source"
+    },
+    {
+     "text": "Use sin²θ + cos²θ = 1 with a quadrant to find a missing value",
+     "from": "source"
+    },
+    {
+     "text": "Find a point on a circle of any radius with (r cos θ, r sin θ)",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "The slip worth watching is the sign: the size of a value comes from the reference angle, but the sign comes from the quadrant, and that second step is the one that gets skipped. The other is pairing the reciprocals backward (secant goes with cosine). Two typos in the textbook's Example 2 are worth knowing: it says \"the reference angle for 295°\" while working 285°, and it writes the unit-circle point as \"(cos x, sin y)\" where it means (cos θ, sin θ).",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Learn the π/6, π/4 and π/3 points first; the reference-angle method reuses them for every other angle.",
+    "minutes": 25,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Reference angle",
+     "def": "**The acute angle between an angle's terminal side and the x-axis.**\n• For 140° it is 180° − 140° = 40°.\n• Always between 0° and 90° — never negative, and measured to the x-axis, never the y-axis.",
+     "hint": "Drop from the terminal point straight to the x-axis.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -0.766,
+          0.6428
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          0.0
+         ],
+         [
+          0.2202,
+          0.0138
+         ],
+         [
+          0.2195,
+          0.0276
+         ],
+         [
+          0.2179,
+          0.0414
+         ],
+         [
+          0.2154,
+          0.0552
+         ],
+         [
+          0.2121,
+          0.0687
+         ],
+         [
+          0.208,
+          0.0821
+         ],
+         [
+          0.203,
+          0.0952
+         ],
+         [
+          0.1971,
+          0.108
+         ],
+         [
+          0.1905,
+          0.1205
+         ],
+         [
+          0.1831,
+          0.1325
+         ],
+         [
+          0.1749,
+          0.1441
+         ],
+         [
+          0.1659,
+          0.1552
+         ],
+         [
+          0.1563,
+          0.1657
+         ],
+         [
+          0.146,
+          0.1756
+         ],
+         [
+          0.1351,
+          0.1849
+         ],
+         [
+          0.1236,
+          0.1935
+         ],
+         [
+          0.1115,
+          0.2014
+         ],
+         [
+          0.0989,
+          0.2085
+         ],
+         [
+          0.0859,
+          0.2148
+         ],
+         [
+          0.0725,
+          0.2204
+         ],
+         [
+          0.0587,
+          0.225
+         ],
+         [
+          0.0446,
+          0.2289
+         ],
+         [
+          0.0303,
+          0.2318
+         ],
+         [
+          0.0157,
+          0.2338
+         ],
+         [
+          0.0011,
+          0.235
+         ],
+         [
+          -0.0137,
+          0.2352
+         ],
+         [
+          -0.0285,
+          0.2344
+         ],
+         [
+          -0.0432,
+          0.2328
+         ],
+         [
+          -0.0578,
+          0.2302
+         ],
+         [
+          -0.0723,
+          0.2267
+         ],
+         [
+          -0.0866,
+          0.2223
+         ],
+         [
+          -0.1006,
+          0.217
+         ],
+         [
+          -0.1143,
+          0.2108
+         ],
+         [
+          -0.1275,
+          0.2037
+         ],
+         [
+          -0.1404,
+          0.1958
+         ],
+         [
+          -0.1528,
+          0.1871
+         ],
+         [
+          -0.1646,
+          0.1776
+         ],
+         [
+          -0.1758,
+          0.1674
+         ],
+         [
+          -0.1864,
+          0.1564
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          -0.766,
+          0.6428
+         ],
+         [
+          -0.766,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -0.766,
+        "y": 0.6428,
+        "label": "140°",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c1",
+     "term": "Reference angle by quadrant",
+     "def": "**Quadrant II: 180° − θ. Quadrant III: θ − 180°. Quadrant IV: 360° − θ.**\n• In radians: π − θ, θ − π and 2π − θ.\n• In Quadrant I the angle is its own reference angle.",
+     "hint": "Measure the gap to the nearest part of the x-axis.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Finding the reference angle",
+       "head": [
+        "Quadrant",
+        "Degrees",
+        "Radians"
+       ],
+       "rows": [
+        [
+         "I",
+         "θ",
+         "θ"
+        ],
+        [
+         "II",
+         "180° − θ",
+         "π − θ"
+        ],
+        [
+         "III",
+         "θ − 180°",
+         "θ − π"
+        ],
+        [
+         "IV",
+         "360° − θ",
+         "2π − θ"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c2",
+     "term": "Signs by quadrant",
+     "def": "**All three are positive in Quadrant I; only sine in II; only tangent in III; only cosine in IV.**\n• The signs come from the point (x, y): cos is x, sin is y, tan is y/x.\n• Memory hook: All Students Take Calculus, counterclockwise from Quadrant I.",
+     "hint": "A-S-T-C, counterclockwise from Quadrant I.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Which functions are positive?",
+       "head": [
+        "Quadrant",
+        "sin θ",
+        "cos θ",
+        "tan θ"
+       ],
+       "rows": [
+        [
+         "I",
+         "+",
+         "+",
+         "+"
+        ],
+        [
+         "II",
+         "+",
+         "−",
+         "−"
+        ],
+        [
+         "III",
+         "−",
+         "−",
+         "+"
+        ],
+        [
+         "IV",
+         "−",
+         "+",
+         "−"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "note": "Highlighted: the positive ones — All, Sine, Tangent, Cosine."
+      }
+     }
+    },
+    {
+     "id": "c3",
+     "term": "Same reference angle, same size",
+     "def": "**Angles with the same reference angle have the same sine, cosine and tangent up to sign.**\n• 40°, 140°, 220° and 320° all have reference angle 40°.\n• Their points are (x, y), (−x, y), (−x, −y) and (x, −y); the quadrant sets the signs.",
+     "hint": "Four mirror images of one point.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          0.766,
+          0.6428
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 0.766,
+        "y": 0.6428,
+        "label": "(x, y)",
+        "pos": "ne"
+       },
+       {
+        "x": -0.766,
+        "y": 0.6428,
+        "label": "(−x, y)",
+        "pos": "nw"
+       },
+       {
+        "x": -0.766,
+        "y": -0.6428,
+        "label": "(−x, −y)",
+        "pos": "sw"
+       },
+       {
+        "x": 0.766,
+        "y": -0.6428,
+        "label": "(x, −y)",
+        "pos": "se"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c4",
+     "term": "The π/4 point",
+     "def": "**The terminal side of π/4 (45°) meets the unit circle at (√2/2, √2/2).**\n• It makes a 45°-45°-90° triangle with hypotenuse 1, so both legs are √2/2.\n• So sin π/4 = cos π/4 = √2/2, and tan π/4 = 1.",
+     "hint": "Equal legs, so equal coordinates.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          0.7071,
+          0.7071
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          0.0
+         ],
+         [
+          0.2202,
+          0.0075
+         ],
+         [
+          0.2201,
+          0.0151
+         ],
+         [
+          0.2198,
+          0.0226
+         ],
+         [
+          0.2192,
+          0.0301
+         ],
+         [
+          0.2184,
+          0.0377
+         ],
+         [
+          0.2173,
+          0.0452
+         ],
+         [
+          0.216,
+          0.0526
+         ],
+         [
+          0.2144,
+          0.0601
+         ],
+         [
+          0.2125,
+          0.0674
+         ],
+         [
+          0.2104,
+          0.0748
+         ],
+         [
+          0.208,
+          0.082
+         ],
+         [
+          0.2054,
+          0.0892
+         ],
+         [
+          0.2025,
+          0.0963
+         ],
+         [
+          0.1994,
+          0.1033
+         ],
+         [
+          0.196,
+          0.1102
+         ],
+         [
+          0.1924,
+          0.117
+         ],
+         [
+          0.1886,
+          0.1237
+         ],
+         [
+          0.1845,
+          0.1303
+         ],
+         [
+          0.1802,
+          0.1367
+         ],
+         [
+          0.1757,
+          0.143
+         ],
+         [
+          0.171,
+          0.1491
+         ],
+         [
+          0.166,
+          0.1551
+         ],
+         [
+          0.1609,
+          0.1609
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.7071,
+          0.7071
+         ],
+         [
+          0.7071,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 0.7071,
+        "y": 0.7071,
+        "label": "π/4",
+        "pos": "ne"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c5",
+     "term": "The π/6 point",
+     "def": "**The terminal side of π/6 (30°) meets the unit circle at (√3/2, 1/2).**\n• In a 30°-60°-90° triangle with hypotenuse 1, the short leg is 1/2 and the long leg √3/2.\n• A shallow angle: wide (x is big) and short (y is small).",
+     "hint": "Shallow angle, short height: y = 1/2.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          0.866,
+          0.5
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          0.0
+         ],
+         [
+          0.2202,
+          0.0055
+         ],
+         [
+          0.2202,
+          0.011
+         ],
+         [
+          0.2201,
+          0.0165
+         ],
+         [
+          0.2199,
+          0.022
+         ],
+         [
+          0.2195,
+          0.0275
+         ],
+         [
+          0.219,
+          0.033
+         ],
+         [
+          0.2183,
+          0.0385
+         ],
+         [
+          0.2175,
+          0.044
+         ],
+         [
+          0.2166,
+          0.0494
+         ],
+         [
+          0.2155,
+          0.0549
+         ],
+         [
+          0.2143,
+          0.0603
+         ],
+         [
+          0.213,
+          0.0657
+         ],
+         [
+          0.2115,
+          0.0711
+         ],
+         [
+          0.2099,
+          0.0764
+         ],
+         [
+          0.2081,
+          0.0817
+         ],
+         [
+          0.2062,
+          0.0869
+         ],
+         [
+          0.2042,
+          0.0921
+         ],
+         [
+          0.2021,
+          0.0973
+         ],
+         [
+          0.1998,
+          0.1024
+         ],
+         [
+          0.1974,
+          0.1075
+         ],
+         [
+          0.1949,
+          0.1125
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.866,
+          0.5
+         ],
+         [
+          0.866,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 0.866,
+        "y": 0.5,
+        "label": "π/6",
+        "pos": "ne"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c6",
+     "term": "The π/3 point",
+     "def": "**The terminal side of π/3 (60°) meets the unit circle at (1/2, √3/2).**\n• The same triangle as π/6, stood on its end: the coordinates swap.\n• A steep angle: narrow (x is small) and tall (y is big).",
+     "hint": "Steep angle, tall height: y = √3/2.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          0.5,
+          0.866
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          0.0
+         ],
+         [
+          0.2202,
+          0.0089
+         ],
+         [
+          0.2201,
+          0.0178
+         ],
+         [
+          0.2195,
+          0.0267
+         ],
+         [
+          0.2187,
+          0.0355
+         ],
+         [
+          0.2174,
+          0.0444
+         ],
+         [
+          0.2158,
+          0.0532
+         ],
+         [
+          0.2139,
+          0.062
+         ],
+         [
+          0.2116,
+          0.0706
+         ],
+         [
+          0.2089,
+          0.0792
+         ],
+         [
+          0.2059,
+          0.0877
+         ],
+         [
+          0.2026,
+          0.0961
+         ],
+         [
+          0.1989,
+          0.1044
+         ],
+         [
+          0.1949,
+          0.1125
+         ],
+         [
+          0.1905,
+          0.1205
+         ],
+         [
+          0.1858,
+          0.1283
+         ],
+         [
+          0.1808,
+          0.1359
+         ],
+         [
+          0.1755,
+          0.1433
+         ],
+         [
+          0.1699,
+          0.1505
+         ],
+         [
+          0.1639,
+          0.1575
+         ],
+         [
+          0.1577,
+          0.1642
+         ],
+         [
+          0.1512,
+          0.1707
+         ],
+         [
+          0.1445,
+          0.177
+         ],
+         [
+          0.1375,
+          0.1829
+         ],
+         [
+          0.1302,
+          0.1887
+         ],
+         [
+          0.1227,
+          0.1941
+         ],
+         [
+          0.115,
+          0.1992
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.5,
+          0.866
+         ],
+         [
+          0.5,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 0.5,
+        "y": 0.866,
+        "label": "π/3",
+        "pos": "ne"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c7",
+     "term": "Special-angle values",
+     "def": "**sin climbs 0, 1/2, √2/2, √3/2, 1 from 0 to π/2; cos runs the same list backward.**\n• tan = sin ÷ cos: 0, √3/3, 1, √3, then undefined at π/2.\n• Every other quadrant reuses these values with a sign.",
+     "hint": "Sine climbs, cosine falls, along the same five values.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Special angles in Quadrant I",
+       "head": [
+        "θ",
+        "0",
+        "π/6",
+        "π/4",
+        "π/3",
+        "π/2"
+       ],
+       "rows": [
+        [
+         "sin",
+         "0",
+         "1/2",
+         "√2/2",
+         "√3/2",
+         "1"
+        ],
+        [
+         "cos",
+         "1",
+         "√3/2",
+         "√2/2",
+         "1/2",
+         "0"
+        ],
+        [
+         "tan",
+         "0",
+         "√3/3",
+         "1",
+         "√3",
+         "—"
+        ]
+       ],
+       "rowHead": true,
+       "note": "— : tan π/2 is undefined, because cos π/2 = 0."
+      }
+     }
+    },
+    {
+     "id": "c8",
+     "term": "Evaluating any angle",
+     "def": "**Find the quadrant, find the reference angle, take its value, then give it the quadrant's sign.**\n• cos 210°: Quadrant III, reference 30°, cos 30° = √3/2, and cos is negative in III.\n• So cos 210° = −√3/2.",
+     "hint": "Quadrant, reference angle, value, sign.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -0.866,
+          -0.5
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          0.0
+         ],
+         [
+          0.2201,
+          0.0158
+         ],
+         [
+          0.2191,
+          0.0317
+         ],
+         [
+          0.2169,
+          0.0475
+         ],
+         [
+          0.2136,
+          0.0632
+         ],
+         [
+          0.2092,
+          0.0786
+         ],
+         [
+          0.2036,
+          0.0937
+         ],
+         [
+          0.197,
+          0.1084
+         ],
+         [
+          0.1892,
+          0.1226
+         ],
+         [
+          0.1805,
+          0.1363
+         ],
+         [
+          0.1708,
+          0.1494
+         ],
+         [
+          0.1601,
+          0.1617
+         ],
+         [
+          0.1485,
+          0.1733
+         ],
+         [
+          0.1361,
+          0.1841
+         ],
+         [
+          0.1229,
+          0.194
+         ],
+         [
+          0.109,
+          0.2029
+         ],
+         [
+          0.0944,
+          0.2108
+         ],
+         [
+          0.0792,
+          0.2177
+         ],
+         [
+          0.0636,
+          0.2235
+         ],
+         [
+          0.0475,
+          0.2281
+         ],
+         [
+          0.0311,
+          0.2316
+         ],
+         [
+          0.0144,
+          0.234
+         ],
+         [
+          -0.0024,
+          0.2351
+         ],
+         [
+          -0.0193,
+          0.235
+         ],
+         [
+          -0.0363,
+          0.2337
+         ],
+         [
+          -0.0531,
+          0.2311
+         ],
+         [
+          -0.0698,
+          0.2274
+         ],
+         [
+          -0.0862,
+          0.2224
+         ],
+         [
+          -0.1022,
+          0.2163
+         ],
+         [
+          -0.1178,
+          0.209
+         ],
+         [
+          -0.1329,
+          0.2006
+         ],
+         [
+          -0.1474,
+          0.191
+         ],
+         [
+          -0.1612,
+          0.1805
+         ],
+         [
+          -0.1742,
+          0.1689
+         ],
+         [
+          -0.1864,
+          0.1564
+         ],
+         [
+          -0.1977,
+          0.143
+         ],
+         [
+          -0.2081,
+          0.1288
+         ],
+         [
+          -0.2174,
+          0.1139
+         ],
+         [
+          -0.2256,
+          0.0982
+         ],
+         [
+          -0.2327,
+          0.082
+         ],
+         [
+          -0.2387,
+          0.0653
+         ],
+         [
+          -0.2434,
+          0.0481
+         ],
+         [
+          -0.2469,
+          0.0306
+         ],
+         [
+          -0.2492,
+          0.0128
+         ],
+         [
+          -0.2501,
+          -0.0051
+         ],
+         [
+          -0.2498,
+          -0.0231
+         ],
+         [
+          -0.2482,
+          -0.0411
+         ],
+         [
+          -0.2453,
+          -0.059
+         ],
+         [
+          -0.241,
+          -0.0767
+         ],
+         [
+          -0.2355,
+          -0.094
+         ],
+         [
+          -0.2288,
+          -0.111
+         ],
+         [
+          -0.2208,
+          -0.1275
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          -0.866,
+          -0.5
+         ],
+         [
+          -0.866,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -0.866,
+        "y": -0.5,
+        "label": "210°",
+        "pos": "sw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c9",
+     "term": "Reciprocal functions",
+     "def": "**csc θ = 1/sin θ, sec θ = 1/cos θ, cot θ = 1/tan θ.**\n• Each pairs with the function it is ONE over: csc with sin, sec with cos.\n• Undefined wherever the function underneath is 0.",
+     "eq": "csc θ = 1/sin θ,  sec θ = 1/cos θ,  cot θ = cos θ/sin θ",
+     "hint": "Cosecant goes with sine, secant with cosine — each \"co\" pairs with the one without it.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "The reciprocal functions at θ = π/6",
+       "head": [
+        "Function",
+        "One over",
+        "At π/6"
+       ],
+       "rows": [
+        [
+         "csc θ",
+         "sin θ",
+         "2"
+        ],
+        [
+         "sec θ",
+         "cos θ",
+         "2√3/3"
+        ],
+        [
+         "cot θ",
+         "tan θ",
+         "√3"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c10",
+     "term": "Pythagorean identity",
+     "def": "**sin²θ + cos²θ = 1 for every angle θ.**\n• It is the Pythagorean Theorem on the unit-circle triangle: legs |cos θ| and |sin θ|, hypotenuse 1.\n• sin²θ means (sin θ)², never sin(θ²).",
+     "eq": "sin²θ + cos²θ = 1",
+     "hint": "Legs squared add to the hypotenuse squared, and the hypotenuse is 1.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -0.5736,
+          0.8192
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          0.0
+         ],
+         [
+          0.2202,
+          0.0134
+         ],
+         [
+          0.2195,
+          0.0267
+         ],
+         [
+          0.2181,
+          0.0401
+         ],
+         [
+          0.2158,
+          0.0534
+         ],
+         [
+          0.2127,
+          0.0665
+         ],
+         [
+          0.2089,
+          0.0795
+         ],
+         [
+          0.2042,
+          0.0922
+         ],
+         [
+          0.1987,
+          0.1047
+         ],
+         [
+          0.1925,
+          0.1168
+         ],
+         [
+          0.1856,
+          0.1286
+         ],
+         [
+          0.1779,
+          0.14
+         ],
+         [
+          0.1695,
+          0.1509
+         ],
+         [
+          0.1605,
+          0.1613
+         ],
+         [
+          0.1508,
+          0.1711
+         ],
+         [
+          0.1405,
+          0.1804
+         ],
+         [
+          0.1297,
+          0.1891
+         ],
+         [
+          0.1183,
+          0.1971
+         ],
+         [
+          0.1064,
+          0.2044
+         ],
+         [
+          0.0941,
+          0.211
+         ],
+         [
+          0.0813,
+          0.2168
+         ],
+         [
+          0.0682,
+          0.2219
+         ],
+         [
+          0.0548,
+          0.2262
+         ],
+         [
+          0.0411,
+          0.2297
+         ],
+         [
+          0.0272,
+          0.2323
+         ],
+         [
+          0.0131,
+          0.2341
+         ],
+         [
+          -0.0011,
+          0.235
+         ],
+         [
+          -0.0154,
+          0.2351
+         ],
+         [
+          -0.0297,
+          0.2343
+         ],
+         [
+          -0.0439,
+          0.2327
+         ],
+         [
+          -0.0581,
+          0.2301
+         ],
+         [
+          -0.0721,
+          0.2268
+         ],
+         [
+          -0.0859,
+          0.2225
+         ],
+         [
+          -0.0995,
+          0.2174
+         ],
+         [
+          -0.1127,
+          0.2115
+         ],
+         [
+          -0.1256,
+          0.2048
+         ],
+         [
+          -0.1381,
+          0.1973
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          -0.5736,
+          0.8192
+         ],
+         [
+          -0.5736,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -0.5736,
+        "y": 0.8192,
+        "label": "(cos θ, sin θ)",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c11",
+     "term": "One value and a quadrant",
+     "def": "**Use the identity to get the other value's size, then let the quadrant choose its sign.**\n• cos θ = −12/13 in Quadrant III: sin²θ = 1 − 144/169 = 25/169, so sin θ = ±5/13.\n• Quadrant III has y negative, so sin θ = −5/13.",
+     "hint": "The square root gives ±; the quadrant picks one.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -0.9231,
+          -0.3846
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          -0.0
+         ],
+         [
+          0.2202,
+          -0.0144
+         ],
+         [
+          0.2194,
+          -0.0289
+         ],
+         [
+          0.2176,
+          -0.0433
+         ],
+         [
+          0.2149,
+          -0.0575
+         ],
+         [
+          0.2113,
+          -0.0717
+         ],
+         [
+          0.2067,
+          -0.0856
+         ],
+         [
+          0.2013,
+          -0.0992
+         ],
+         [
+          0.1949,
+          -0.1124
+         ],
+         [
+          0.1877,
+          -0.1253
+         ],
+         [
+          0.1796,
+          -0.1376
+         ],
+         [
+          0.1707,
+          -0.1495
+         ],
+         [
+          0.161,
+          -0.1608
+         ],
+         [
+          0.1505,
+          -0.1714
+         ],
+         [
+          0.1394,
+          -0.1814
+         ],
+         [
+          0.1276,
+          -0.1906
+         ],
+         [
+          0.1152,
+          -0.1991
+         ],
+         [
+          0.1022,
+          -0.2067
+         ],
+         [
+          0.0887,
+          -0.2136
+         ],
+         [
+          0.0747,
+          -0.2195
+         ],
+         [
+          0.0604,
+          -0.2245
+         ],
+         [
+          0.0457,
+          -0.2286
+         ],
+         [
+          0.0308,
+          -0.2317
+         ],
+         [
+          0.0156,
+          -0.2338
+         ],
+         [
+          0.0003,
+          -0.235
+         ],
+         [
+          -0.0151,
+          -0.2351
+         ],
+         [
+          -0.0305,
+          -0.2343
+         ],
+         [
+          -0.0459,
+          -0.2324
+         ],
+         [
+          -0.0611,
+          -0.2295
+         ],
+         [
+          -0.0762,
+          -0.2256
+         ],
+         [
+          -0.091,
+          -0.2207
+         ],
+         [
+          -0.1055,
+          -0.2148
+         ],
+         [
+          -0.1197,
+          -0.208
+         ],
+         [
+          -0.1333,
+          -0.2003
+         ],
+         [
+          -0.1465,
+          -0.1916
+         ],
+         [
+          -0.1592,
+          -0.1821
+         ],
+         [
+          -0.1712,
+          -0.1718
+         ],
+         [
+          -0.1825,
+          -0.1606
+         ],
+         [
+          -0.1931,
+          -0.1487
+         ],
+         [
+          -0.2029,
+          -0.1362
+         ],
+         [
+          -0.2119,
+          -0.1229
+         ],
+         [
+          -0.2201,
+          -0.1091
+         ],
+         [
+          -0.2273,
+          -0.0947
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          -0.9231,
+          -0.3846
+         ],
+         [
+          -0.9231,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -0.9231,
+        "y": -0.3846,
+        "label": "Quadrant III",
+        "pos": "sw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c12",
+     "term": "Circles of any radius",
+     "def": "**On a circle of radius r centered at the origin, the terminal point of θ is (r cos θ, r sin θ).**\n• It is the unit-circle point scaled up by r.\n• Radius 4 at 150°: 4(−√3/2, 1/2) = (−2√3, 2).",
+     "eq": "(x, y) = (r cos θ, r sin θ)",
+     "hint": "Unit-circle point, times the radius.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -5.2,
+       5.2,
+       -5.2,
+       5.2
+      ],
+      "square": true,
+      "gx": 2.0,
+      "gy": 2.0,
+      "lx": 4,
+      "ly": 4,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -3.4641,
+          2.0
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 4
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.88,
+          0.0
+         ],
+         [
+          0.8806,
+          0.0563
+         ],
+         [
+          0.8777,
+          0.1127
+         ],
+         [
+          0.8711,
+          0.1689
+         ],
+         [
+          0.8609,
+          0.2248
+         ],
+         [
+          0.8471,
+          0.28
+         ],
+         [
+          0.8298,
+          0.3344
+         ],
+         [
+          0.8089,
+          0.3878
+         ],
+         [
+          0.7847,
+          0.4398
+         ],
+         [
+          0.7571,
+          0.4903
+         ],
+         [
+          0.7262,
+          0.539
+         ],
+         [
+          0.6922,
+          0.5859
+         ],
+         [
+          0.6551,
+          0.6305
+         ],
+         [
+          0.6152,
+          0.6728
+         ],
+         [
+          0.5726,
+          0.7126
+         ],
+         [
+          0.5273,
+          0.7497
+         ],
+         [
+          0.4797,
+          0.7839
+         ],
+         [
+          0.4298,
+          0.8151
+         ],
+         [
+          0.3779,
+          0.8431
+         ],
+         [
+          0.3242,
+          0.8677
+         ],
+         [
+          0.2689,
+          0.889
+         ],
+         [
+          0.2122,
+          0.9067
+         ],
+         [
+          0.1543,
+          0.9208
+         ],
+         [
+          0.0955,
+          0.9312
+         ],
+         [
+          0.0359,
+          0.9378
+         ],
+         [
+          -0.024,
+          0.9407
+         ],
+         [
+          -0.0842,
+          0.9396
+         ],
+         [
+          -0.1444,
+          0.9348
+         ],
+         [
+          -0.2043,
+          0.926
+         ],
+         [
+          -0.2636,
+          0.9135
+         ],
+         [
+          -0.3222,
+          0.8971
+         ],
+         [
+          -0.3797,
+          0.8769
+         ],
+         [
+          -0.436,
+          0.8531
+         ],
+         [
+          -0.4908,
+          0.8256
+         ],
+         [
+          -0.5439,
+          0.7946
+         ],
+         [
+          -0.595,
+          0.7602
+         ],
+         [
+          -0.6439,
+          0.7225
+         ],
+         [
+          -0.6904,
+          0.6817
+         ],
+         [
+          -0.7344,
+          0.6378
+         ],
+         [
+          -0.7755,
+          0.5911
+         ],
+         [
+          -0.8137,
+          0.5418
+         ],
+         [
+          -0.8487,
+          0.49
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -3.4641,
+        "y": 2.0,
+        "label": "(−2√3, 2)",
+        "pos": "nw"
+       }
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the reference angle of a 158° angle?",
+     "opts": [
+      "22°",
+      "68°",
+      "338°",
+      "202°"
+     ],
+     "ans": 0,
+     "hint": "Which part of the x-axis is the terminal side nearest?",
+     "steps": [
+      "158° is in Quadrant II.",
+      "In Quadrant II the reference angle is 180° − θ.",
+      "180 − 158 = 22.",
+      "The reference angle is 22°."
+     ],
+     "ex": {
+      "main": "**22°.** The terminal side is 22° short of the negative x-axis. 68° measures to the y-axis (158 − 90), 338° added 180, and 202° used the Quadrant IV rule, 360 − θ — none of them is even acute except 68°.",
+      "tip": "A reference angle is measured to the x-axis and is always acute."
+     },
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.5,
+      "gy": 0.5,
+      "lx": 1,
+      "ly": 1,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -0.9272,
+          0.3746
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.22,
+          0.0
+         ],
+         [
+          0.2202,
+          0.0145
+         ],
+         [
+          0.2193,
+          0.029
+         ],
+         [
+          0.2176,
+          0.0434
+         ],
+         [
+          0.2149,
+          0.0578
+         ],
+         [
+          0.2112,
+          0.0719
+         ],
+         [
+          0.2066,
+          0.0859
+         ],
+         [
+          0.2011,
+          0.0995
+         ],
+         [
+          0.1947,
+          0.1128
+         ],
+         [
+          0.1874,
+          0.1257
+         ],
+         [
+          0.1792,
+          0.1381
+         ],
+         [
+          0.1702,
+          0.15
+         ],
+         [
+          0.1605,
+          0.1613
+         ],
+         [
+          0.15,
+          0.1719
+         ],
+         [
+          0.1387,
+          0.1819
+         ],
+         [
+          0.1269,
+          0.1911
+         ],
+         [
+          0.1144,
+          0.1996
+         ],
+         [
+          0.1013,
+          0.2072
+         ],
+         [
+          0.0877,
+          0.214
+         ],
+         [
+          0.0737,
+          0.2199
+         ],
+         [
+          0.0593,
+          0.2249
+         ],
+         [
+          0.0445,
+          0.2289
+         ],
+         [
+          0.0295,
+          0.2319
+         ],
+         [
+          0.0142,
+          0.234
+         ],
+         [
+          -0.0012,
+          0.235
+         ],
+         [
+          -0.0166,
+          0.2351
+         ],
+         [
+          -0.0321,
+          0.2341
+         ],
+         [
+          -0.0475,
+          0.2321
+         ],
+         [
+          -0.0628,
+          0.2291
+         ],
+         [
+          -0.0779,
+          0.2251
+         ],
+         [
+          -0.0928,
+          0.2201
+         ],
+         [
+          -0.1073,
+          0.2141
+         ],
+         [
+          -0.1214,
+          0.2071
+         ],
+         [
+          -0.1351,
+          0.1992
+         ],
+         [
+          -0.1483,
+          0.1904
+         ],
+         [
+          -0.1608,
+          0.1807
+         ],
+         [
+          -0.1728,
+          0.1702
+         ],
+         [
+          -0.1841,
+          0.1589
+         ],
+         [
+          -0.1946,
+          0.1469
+         ],
+         [
+          -0.2043,
+          0.1342
+         ],
+         [
+          -0.2133,
+          0.1208
+         ],
+         [
+          -0.2213,
+          0.1068
+         ],
+         [
+          -0.2284,
+          0.0923
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -0.9272,
+        "y": 0.3746,
+        "label": "158°",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the reference angle of 11π/6?",
+     "opts": [
+      "5π/6",
+      "π/6",
+      "π/3",
+      "−π/6"
+     ],
+     "ans": 1,
+     "hint": "Which quadrant is 11π/6 in?",
+     "steps": [
+      "11π/6 is just short of 2π, so it is in Quadrant IV.",
+      "In Quadrant IV the reference angle is 2π − θ.",
+      "2π − 11π/6 = π/6.",
+      "The reference angle is π/6."
+     ],
+     "ex": {
+      "main": "**π/6.** 11π/6 stops π/6 short of a full turn. 5π/6 is θ − π, the Quadrant III rule; π/3 measures to the y-axis; and −π/6 is the signed gap — a reference angle is never negative.",
+      "tip": "Quadrant IV: subtract from 2π."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In which quadrant is sin θ negative and cos θ positive?",
+     "opts": [
+      "Quadrant III",
+      "Quadrant II",
+      "Quadrant IV",
+      "Quadrant I"
+     ],
+     "ans": 2,
+     "hint": "cos θ is x and sin θ is y.",
+     "steps": [
+      "cos θ positive means x > 0: right of the y-axis.",
+      "sin θ negative means y < 0: below the x-axis.",
+      "Right and below is Quadrant IV.",
+      "The answer is Quadrant IV."
+     ],
+     "ex": {
+      "main": "**Quadrant IV.** Positive x and negative y. Quadrant II is the reverse (x negative, y positive), Quadrant III has both negative, and Quadrant I has both positive.",
+      "tip": "All Students Take Calculus: only cosine is positive in IV."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is sin(π/3)?",
+     "opts": [
+      "√2/2",
+      "1/2",
+      "√3",
+      "√3/2"
+     ],
+     "ans": 3,
+     "hint": "π/3 is the steep special angle.",
+     "steps": [
+      "π/3 = 60°.",
+      "Its unit-circle point is (1/2, √3/2).",
+      "sin is the y-coordinate.",
+      "sin(π/3) = √3/2."
+     ],
+     "ex": {
+      "main": "**√3/2.** The steep angle reaches the tall height. 1/2 is its cosine (the x-coordinate), √3 is its tangent, and √2/2 belongs to π/4.",
+      "tip": "Steep angle, tall y."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "The secant function is the reciprocal of which function?",
+     "opts": [
+      "cos θ",
+      "sin θ",
+      "tan θ",
+      "cot θ"
+     ],
+     "ans": 0,
+     "hint": "sec θ = 1/(?).",
+     "steps": [
+      "The three reciprocal functions are csc, sec and cot.",
+      "csc pairs with sin, and cot pairs with tan.",
+      "sec θ = 1/cos θ.",
+      "Secant is the reciprocal of cosine."
+     ],
+     "ex": {
+      "main": "**cos θ.** sec θ = 1/cos θ. The pairing is the one that trips people: secant goes with COsine and COsecant goes with sine. tan θ's reciprocal is cot θ, and cot θ's is tan θ.",
+      "tip": "Each \"co\" function pairs with one that has no \"co\"."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is tan(π/4)?",
+     "opts": [
+      "√2/2",
+      "1",
+      "0",
+      "√3"
+     ],
+     "ans": 1,
+     "hint": "tan θ = y/x at the π/4 point.",
+     "steps": [
+      "The π/4 point is (√2/2, √2/2).",
+      "tan θ = y/x.",
+      "(√2/2) ÷ (√2/2) = 1.",
+      "tan(π/4) = 1."
+     ],
+     "ex": {
+      "main": "**1.** At 45° the two coordinates are equal, so their ratio is 1. √2/2 is the sine or cosine, not the ratio; 0 is tan 0; √3 is tan(π/3).",
+      "tip": "Equal coordinates, ratio 1."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Where does the terminal side of π/6 meet the unit circle?",
+     "opts": [
+      "(√2/2, √2/2)",
+      "(1/2, √3/2)",
+      "(√3/2, 1/2)",
+      "(√3, 1)"
+     ],
+     "ans": 2,
+     "hint": "π/6 is the shallow special angle.",
+     "steps": [
+      "π/6 = 30°, a shallow angle.",
+      "A shallow angle reaches far right and not very high.",
+      "So x = √3/2 and y = 1/2.",
+      "The point is (√3/2, 1/2)."
+     ],
+     "ex": {
+      "main": "**(√3/2, 1/2).** At 30° the point is wide and short. (1/2, √3/2) is the π/3 point with the coordinates swapped, (√2/2, √2/2) is π/4, and (√3, 1) is the right shape but not on a circle of radius 1.",
+      "tip": "Shallow angle: x is the big one."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is cos 210°?",
+     "opts": [
+      "1/2",
+      "√3/2",
+      "−1/2",
+      "−√3/2"
+     ],
+     "ans": 3,
+     "hint": "Quadrant, reference angle, value, sign.",
+     "steps": [
+      "210° is in Quadrant III.",
+      "Its reference angle is 210° − 180° = 30°.",
+      "cos 30° = √3/2, and cosine (x) is negative in Quadrant III.",
+      "cos 210° = −√3/2."
+     ],
+     "ex": {
+      "main": "**−√3/2.** The size comes from 30° and the sign from Quadrant III, where x is negative. √3/2 forgot the sign, and −1/2 and 1/2 are sine values for 30°.",
+      "tip": "Get the size from the reference angle, the sign from the quadrant."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is sin(7π/4)?",
+     "opts": [
+      "−√2/2",
+      "√2/2",
+      "−1/2",
+      "−1"
+     ],
+     "ans": 0,
+     "hint": "7π/4 is π/4 short of a full turn.",
+     "steps": [
+      "7π/4 is in Quadrant IV.",
+      "Its reference angle is 2π − 7π/4 = π/4.",
+      "sin(π/4) = √2/2, and sine (y) is negative in Quadrant IV.",
+      "sin(7π/4) = −√2/2."
+     ],
+     "ex": {
+      "main": "**−√2/2.** Below the x-axis, so negative, with the π/4 size. √2/2 has the Quadrant I sign, −1/2 belongs to a 30° reference angle, and −1 is sin(3π/2).",
+      "tip": "Below the x-axis, sine is negative."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is tan 120°?",
+     "opts": [
+      "√3",
+      "−√3",
+      "−√3/3",
+      "−√3/2"
+     ],
+     "ans": 1,
+     "hint": "tan θ = y/x at the 120° point.",
+     "steps": [
+      "120° is in Quadrant II with reference angle 60°.",
+      "The point is (−1/2, √3/2).",
+      "tan = (√3/2) ÷ (−1/2) = −√3.",
+      "tan 120° = −√3."
+     ],
+     "ex": {
+      "main": "**−√3.** y over x, with x negative in Quadrant II. √3 drops the sign, −√3/3 is x over y (the ratio flipped), and −√3/2 is just a coordinate.",
+      "tip": "Tangent is y over x — not x over y."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is csc 300°?",
+     "opts": [
+      "−√3/2",
+      "2",
+      "−2√3/3",
+      "2√3/3"
+     ],
+     "ans": 2,
+     "hint": "csc θ = 1/sin θ.",
+     "steps": [
+      "300° is in Quadrant IV with reference angle 60°.",
+      "sin 300° = −√3/2.",
+      "csc 300° = 1 ÷ (−√3/2) = −2/√3 = −2√3/3.",
+      "csc 300° = −2√3/3."
+     ],
+     "ex": {
+      "main": "**−2√3/3.** Cosecant flips the sine, and the sine is negative below the x-axis. 2 is 1/cos 300° — the secant; −√3/2 is the sine itself, not flipped; 2√3/3 lost the sign.",
+      "tip": "Flip the sine; keep its sign."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "The terminal side of θ meets the unit circle at the marked point P. What is tan θ?",
+     "opts": [
+      "−0.8",
+      "−3/4",
+      "4/3",
+      "−4/3"
+     ],
+     "ans": 3,
+     "hint": "Read P from the grid, then take y over x.",
+     "steps": [
+      "P is at (0.6, −0.8).",
+      "tan θ = y/x.",
+      "−0.8 ÷ 0.6 = −4/3.",
+      "tan θ = −4/3."
+     ],
+     "ex": {
+      "main": "**−4/3.** y over x, and P is below the axis, so y is negative. −3/4 is x over y, 4/3 dropped the sign, and −0.8 is just the y-coordinate, which is sin θ.",
+      "tip": "Read x and y first; then decide which ratio you need."
+     },
+     "graph": {
+      "w": [
+       -1.3,
+       1.3,
+       -1.3,
+       1.3
+      ],
+      "square": true,
+      "gx": 0.2,
+      "gy": 0.2,
+      "lx": 0.4,
+      "ly": 0.4,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          0.6,
+          -0.8
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 0.6,
+        "y": -0.8,
+        "label": "P",
+        "pos": "se"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Given cos 70° ≈ 0.34 and sin 70° ≈ 0.94, what is cos 250°?",
+     "opts": [
+      "About −0.34",
+      "About 0.34",
+      "About −0.94",
+      "About 0.94"
+     ],
+     "ans": 0,
+     "hint": "What is the reference angle of 250°?",
+     "steps": [
+      "250° is in Quadrant III.",
+      "Its reference angle is 250° − 180° = 70°.",
+      "cos 70° ≈ 0.34, and cosine is negative in Quadrant III.",
+      "cos 250° ≈ −0.34."
+     ],
+     "ex": {
+      "main": "**About −0.34.** 250° has reference angle 70°, so the size is cos 70°, and x is negative in Quadrant III. 0.34 keeps the Quadrant I sign; −0.94 and 0.94 are the sine's size.",
+      "tip": "Same reference angle, same size."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Angle θ is in Quadrant III and sin θ = −7/25. What is cos θ?",
+     "opts": [
+      "24/25",
+      "−24/25",
+      "−18/25",
+      "−7/24"
+     ],
+     "ans": 1,
+     "hint": "Use sin²θ + cos²θ = 1, then the quadrant.",
+     "steps": [
+      "cos²θ = 1 − (−7/25)² = 1 − 49/625 = 576/625.",
+      "cos θ = ±24/25.",
+      "In Quadrant III, x is negative.",
+      "cos θ = −24/25."
+     ],
+     "ex": {
+      "main": "**−24/25.** The identity gives the size, 24/25, and Quadrant III makes it negative. 24/25 has the wrong sign; −18/25 is 1 − 7/25, which skipped the squares; −7/24 divides the two coordinates.",
+      "tip": "Square, subtract from 1, root, then choose the sign."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Angle θ is in Quadrant IV and cos θ = 8/17. What is tan θ?",
+     "opts": [
+      "−8/15",
+      "15/8",
+      "−15/8",
+      "−15/17"
+     ],
+     "ans": 2,
+     "hint": "Find sin θ first, then tan θ = sin θ / cos θ.",
+     "steps": [
+      "sin²θ = 1 − 64/289 = 225/289, so sin θ = ±15/17.",
+      "In Quadrant IV, y is negative: sin θ = −15/17.",
+      "tan θ = (−15/17) ÷ (8/17) = −15/8.",
+      "tan θ = −15/8."
+     ],
+     "ex": {
+      "main": "**−15/8.** The identity gives sin θ = −15/17 below the axis, and dividing by cos θ = 8/17 leaves −15/8. 15/8 lost the sign, −8/15 is cos over sin, and −15/17 stopped at the sine.",
+      "tip": "Tangent is negative in Quadrant IV."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A search team leaves camp and walks 6 km in a straight line, 60° north of due west. With east as positive x and north as positive y, where do they end up relative to camp?",
+     "opts": [
+      "(−1/2, √3/2)",
+      "(3, 3√3)",
+      "(−3√3, 3)",
+      "(−3, 3√3)"
+     ],
+     "ans": 3,
+     "hint": "Turn the compass direction into an angle in standard position first.",
+     "steps": [
+      "Due west is 180°; turning 60° toward north gives 180° − 60° = 120°.",
+      "The point is (6 cos 120°, 6 sin 120°).",
+      "6 · (−1/2) = −3 and 6 · (√3/2) = 3√3.",
+      "They end at (−3, 3√3): 3 km west and about 5.2 km north."
+     ],
+     "ex": {
+      "main": "**(−3, 3√3).** The heading is the angle 120°, and a radius of 6 scales the unit-circle point by 6. (3, 3√3) is 60° from east instead of west, (−3√3, 3) swaps sine and cosine, and (−1/2, √3/2) forgot to multiply by 6.",
+      "tip": "Compass direction → standard angle → (r cos θ, r sin θ)."
+     },
+     "graph": {
+      "w": [
+       -8,
+       8,
+       -8,
+       8
+      ],
+      "square": true,
+      "gx": 2,
+      "gy": 2,
+      "lx": 4,
+      "ly": 4,
+      "series": [
+       {
+        "type": "circle",
+        "r": 6
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 0,
+        "y": 6,
+        "label": "N",
+        "pos": "ne"
+       },
+       {
+        "x": 6,
+        "y": 0,
+        "label": "E",
+        "pos": "ne"
+       },
+       {
+        "x": -6,
+        "y": 0,
+        "label": "W",
+        "pos": "nw"
+       },
+       {
+        "x": 0,
+        "y": -6,
+        "label": "S",
+        "pos": "se"
+       },
+       {
+        "x": 0,
+        "y": 0,
+        "label": "camp",
+        "pos": "se"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A student wrote sec 150° = −√3/2. What is the correct value?",
+     "opts": [
+      "−2√3/3",
+      "−√3/2",
+      "2√3/3",
+      "−2"
+     ],
+     "ans": 0,
+     "hint": "What is secant the reciprocal of?",
+     "steps": [
+      "sec θ = 1/cos θ.",
+      "cos 150° = −√3/2 — the student stopped here.",
+      "1 ÷ (−√3/2) = −2/√3 = −2√3/3.",
+      "sec 150° = −2√3/3."
+     ],
+     "ex": {
+      "main": "**−2√3/3.** The student found the cosine and never flipped it. 2√3/3 flips it but loses the Quadrant II sign, and −2 flips the sine's size, 1/2, instead of the cosine.",
+      "tip": "Find cos, then take one over it."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A carousel has radius 10 m. A rider starts at the point (10, 0) and the carousel turns 225° counterclockwise before stopping. How far is the rider, in a straight line, from where they started?",
+     "opts": [
+      "About 39.3 m",
+      "About 18.5 m",
+      "Exactly 20 m",
+      "About 7.7 m"
+     ],
+     "ans": 1,
+     "hint": "Find the stopping point with (r cos θ, r sin θ), then use the distance formula.",
+     "steps": [
+      "Stop: (10 cos 225°, 10 sin 225°) = (−5√2, −5√2) ≈ (−7.07, −7.07).",
+      "Distance from (10, 0): √[(10 + 7.07)² + 7.07²].",
+      "√(291.4 + 50) ≈ √341.4 ≈ 18.5.",
+      "The rider is about 18.5 m from the start."
+     ],
+     "ex": {
+      "main": "**About 18.5 m.** The straight-line distance is a chord, not the path. 39.3 m is the arc traveled (10 · 5π/4), 20 m is the diameter (that would need 180°), and 7.7 m is the chord for 45°, the reference angle.",
+      "tip": "Straight line means distance formula, not arc length."
+     },
+     "graph": {
+      "w": [
+       -13.0,
+       13.0,
+       -13.0,
+       13.0
+      ],
+      "square": true,
+      "gx": 5,
+      "gy": 5,
+      "lx": 10,
+      "ly": 10,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          -7.0711,
+          -7.0711
+         ]
+        ]
+       },
+       {
+        "type": "circle",
+        "r": 10
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          2.2,
+          0.0
+         ],
+         [
+          2.201,
+          0.1634
+         ],
+         [
+          2.1899,
+          0.3269
+         ],
+         [
+          2.1666,
+          0.4897
+         ],
+         [
+          2.1312,
+          0.6508
+         ],
+         [
+          2.0837,
+          0.8093
+         ],
+         [
+          2.0245,
+          0.9644
+         ],
+         [
+          1.9537,
+          1.1151
+         ],
+         [
+          1.8716,
+          1.2606
+         ],
+         [
+          1.7787,
+          1.4001
+         ],
+         [
+          1.6754,
+          1.5327
+         ],
+         [
+          1.5622,
+          1.6577
+         ],
+         [
+          1.4397,
+          1.7743
+         ],
+         [
+          1.3084,
+          1.8818
+         ],
+         [
+          1.1691,
+          1.9796
+         ],
+         [
+          1.0225,
+          2.067
+         ],
+         [
+          0.8694,
+          2.1436
+         ],
+         [
+          0.7105,
+          2.2088
+         ],
+         [
+          0.5467,
+          2.2622
+         ],
+         [
+          0.3788,
+          2.3035
+         ],
+         [
+          0.2079,
+          2.3323
+         ],
+         [
+          0.0348,
+          2.3483
+         ],
+         [
+          -0.1396,
+          2.3515
+         ],
+         [
+          -0.3142,
+          2.3418
+         ],
+         [
+          -0.4881,
+          2.319
+         ],
+         [
+          -0.6604,
+          2.2833
+         ],
+         [
+          -0.8301,
+          2.2348
+         ],
+         [
+          -0.9962,
+          2.1736
+         ],
+         [
+          -1.1578,
+          2.1001
+         ],
+         [
+          -1.3139,
+          2.0146
+         ],
+         [
+          -1.4638,
+          1.9174
+         ],
+         [
+          -1.6064,
+          1.8091
+         ],
+         [
+          -1.741,
+          1.6901
+         ],
+         [
+          -1.8667,
+          1.5611
+         ],
+         [
+          -1.9829,
+          1.4228
+         ],
+         [
+          -2.0889,
+          1.2758
+         ],
+         [
+          -2.1839,
+          1.1209
+         ],
+         [
+          -2.2674,
+          0.9589
+         ],
+         [
+          -2.3388,
+          0.7907
+         ],
+         [
+          -2.3978,
+          0.6172
+         ],
+         [
+          -2.4439,
+          0.4392
+         ],
+         [
+          -2.4767,
+          0.2578
+         ],
+         [
+          -2.4961,
+          0.074
+         ],
+         [
+          -2.5018,
+          -0.1113
+         ],
+         [
+          -2.4937,
+          -0.297
+         ],
+         [
+          -2.4718,
+          -0.4822
+         ],
+         [
+          -2.4362,
+          -0.6657
+         ],
+         [
+          -2.3869,
+          -0.8466
+         ],
+         [
+          -2.3241,
+          -1.0238
+         ],
+         [
+          -2.2482,
+          -1.1963
+         ],
+         [
+          -2.1595,
+          -1.3633
+         ],
+         [
+          -2.0583,
+          -1.5236
+         ],
+         [
+          -1.9452,
+          -1.6764
+         ],
+         [
+          -1.8208,
+          -1.8208
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": -7.0711,
+        "y": -7.0711,
+        "label": "stop",
+        "pos": "sw"
+       },
+       {
+        "x": 10,
+        "y": 0,
+        "label": "start",
+        "pos": "ne"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Angle θ is in Quadrant II and tan θ = −3/4. What is sin θ?",
+     "opts": [
+      "4/5",
+      "−3/5",
+      "3/5",
+      "−4/5"
+     ],
+     "ans": 2,
+     "hint": "Build the point: in Quadrant II, x is negative and y is positive.",
+     "steps": [
+      "tan θ = y/x = 3/(−4), so take y = 3 and x = −4.",
+      "The distance to the origin is √(9 + 16) = 5.",
+      "Scale to the unit circle: (−4/5, 3/5).",
+      "sin θ = 3/5."
+     ],
+     "ex": {
+      "main": "**3/5.** In Quadrant II the point is (−4/5, 3/5), and sine is the positive y. −3/5 puts the minus on the wrong coordinate, 4/5 is the size of the cosine, and −4/5 is the cosine itself.",
+      "tip": "Put the minus sign where the quadrant says."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ball kicked at speed v ft/s and angle θ travels d = (v²/32) · sin 2θ feet. About how far does a ball kicked at 40 ft/s and 30° travel?",
+     "opts": [
+      "About −15 ft",
+      "Exactly 25 ft",
+      "Exactly 50 ft",
+      "About 43 ft"
+     ],
+     "ans": 3,
+     "hint": "Double the angle before taking the sine.",
+     "steps": [
+      "v²/32 = 1,600/32 = 50.",
+      "2θ = 60°, and sin 60° = √3/2 ≈ 0.866.",
+      "d = 50 · 0.866 ≈ 43.3.",
+      "The ball travels about 43 ft."
+     ],
+     "ex": {
+      "main": "**About 43 ft.** The formula wants sin 60°, not sin 30°. 25 ft used sin 30°, 50 ft treated sin 2θ as if it were 1, and −15 ft is what a calculator in radian mode gives for 50 · sin 60 — a negative distance is the giveaway.",
+      "tip": "A negative answer for a distance means the calculator is in radian mode."
+     }
+    }
+   ],
+   "libv": 1
+  }
+ }
+}

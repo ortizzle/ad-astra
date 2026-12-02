@@ -1134,6 +1134,64 @@ diacritics.
 **Verified by flipping the prodigy answer to protégé and planting the answer
 in the gratis stem**, and watching exactly those assertions fail.
 
+### Pictures for the lesson, and study sets that ship live (v223 / Wayfinder v207–v209)
+
+Chris, 12/2: *"Can we make questions for self practice and study? No need to
+ask for approval in the app, you can just post them all to the app when
+ready."* and, for Sedona, *"the more graphic we can make it the better, so for
+science and math, the better the charts, graphs, and images showing what is
+being taught."*
+
+**Units built from class material now ship with no `status`** (absent =
+approved), so they go live on the next "Check the library" rather than
+waiting in the review queue. `check_content.py` reports "status is None" on
+these files by design; the checker stays as the guard against an accidental
+one. **The one exception he named is River's Phantom Tollbooth**, whose
+chapter reviews stay drafts so he can pace them. This rule is per request,
+not permanent: ask again if a later batch is ambiguous.
+
+**The graph field grew (engine, identical in both apps):**
+
+- `g.table = {title, head, rows, rowHead, hl:[[r,c]], note}`: a labelled
+  table (Punnett squares, numeral charts, sign charts, data tables), drawn by
+  `tableNode()` through `graphNode()`, so every place a graph renders shows
+  one. Wide tables must fit 390px; the genetics test measures overflow.
+- Series `circle` (`r, cx, cy`) and `trig` (`f:'sin'|'cos'|'tan', a, b, h, k`);
+  `g.xpi` labels x ticks in multiples of pi (`piLabel`); `g.square` keeps equal
+  scale so a circle is round; `pts[].pos` (`ne|nw|se|sw`) moves a label.
+- A card's graph renders on both flashcard faces here (back only in
+  Wayfinder).
+- **Axis tick labels draw AFTER the series, with a paper-coloured halo**, so a
+  sine curve crossing zero no longer strikes through its pi/2 label.
+- A question's picture must never show its own answer: a question's Punnett
+  square carries "?" in every box, and the unit-circle cards put the
+  coordinates on the back only. Several tests pin this.
+
+**The content, all `quarter:2`, all live:**
+
+| id | title | |
+|---|---|---|
+| `unit-eng-gram-verbals` / `-clauses` / `-commas` / `-agree` | `Grammar Test · 1–4` | from the class deck; its answer-key slips are taught on cards only |
+| `unit-latin-numerals` | `Latin I · Roman Numerals` | 13 tables; the slides' *octaginta* and *dua* are named beside the usual *octōgintā* and *duae* |
+| `unit-latin-banquet` | `Latin I · The Roman Banquet` | the triclinium plan as a table; the Apicius date is not graded |
+| `unit-bio-u7-quiz` | `Biology 8 · Unit 7 Genetics Quiz Review` | `guide:true`, `order:1`, key re-derived, a variant on every question |
+| `unit-bio-u7b` | `Biology 8 · Unit 7-2: Punnett Square Practice` | from the sub-plan worksheet; test crosses, dihybrids, X-linked carriers, blood donation |
+| `unit-alg-t7-01..03` | `Topic 7 · 7-1 … 7-3` | angles and the unit circle, evaluating trig functions, graphing sine and cosine; 38 of 40 cards carry a picture |
+
+- **Every number is computed and asserted in its builder** (sympy for trig,
+  allele crosses for genetics, a converter for numerals), every distractor is
+  a named slip, and none of the sources' own examples is graded.
+- **Key and textbook errors, named in each parentNote rather than taught:**
+  the genetics quiz's Q3 answer settles Unit 7-1's open question (dominant
+  means "can hide the recessive"), its Q14 calls a dominant heterozygote a
+  "carrier", and the 7-3 textbook says |b| > 1 *increases* the period (it
+  decreases it), along with four smaller slips in 7-2 and 7-3.
+- The sub plan's cover sheet (teacher, rooms) was not used; nothing names
+  anyone.
+
+Tests: `test_visuals.js` (same file, both apps), `test_eng_grammar.js`,
+`test_latin_dec.js`, `test_bio_genetics_quiz.js`, `test_alg_topic7.js`.
+
 ### A slow start is not an empty app (v222 / Wayfinder v204, both apps)
 
 Chris, the morning after v221: *"Sedona's app was empty. I logged in as a

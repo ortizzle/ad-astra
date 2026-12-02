@@ -1,0 +1,1295 @@
+{
+ "v": 4,
+ "records": {
+  "unit-alg-t7-03": {
+   "id": "unit-alg-t7-03",
+   "type": "unit",
+   "updatedAt": 1796241309703,
+   "classId": "algeo",
+   "quarter": 2,
+   "title": "Topic 7 · 7-3 Graphing Sine and Cosine Functions",
+   "srcName": "enVision Algebra 2, Lesson 7-3 (Drive)",
+   "source": "enVision Algebra 2 Lesson 7-3: Graphing Sine and Cosine Functions",
+   "summary": {
+    "text": "Lesson 7-3 graphs y = sin x and y = cos x and their stretches y = a sin bx and y = a cos bx: periodic functions, period, amplitude, midline and frequency, the five key points of one cycle, reflections from a negative a, comparing a function given by an equation with one given by a graph, and modeling a repeating motion such as a clock hand with a cosine.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Anything that repeats — tides, sound, a Ferris wheel, alternating current, the seasons — is modeled with these two curves, and reading amplitude and period straight off a graph is the skill every one of those uses.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Describe the graphs of y = sin x and y = cos x: zeros, maxima, minima, domain and range",
+     "from": "source"
+    },
+    {
+     "text": "Find the amplitude, period and frequency of y = a sin bx and y = a cos bx",
+     "from": "source"
+    },
+    {
+     "text": "Sketch one cycle from its five key points, including when a is negative",
+     "from": "source"
+    },
+    {
+     "text": "Read amplitude and period from a graph and match a graph to its equation",
+     "from": "source"
+    },
+    {
+     "text": "Write a sine or cosine model from a description of a repeating motion",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "The commonest slip is the period: 2π is DIVIDED by b, so a bigger b means a shorter period. Worth knowing because the textbook itself gets it backward once: Example 4B says that when |b| > 1 \"the period is increased\" — it is decreased (2π shrinks to 2 for y = 3 cos πx). Three more printing slips in the same lesson: Example 4A's heading reads \"5 sin2 ½x\" for 5 sin ½x; Example 6's whiteboard, which should show the equation for f, shows a complex-number exercise instead (the worked text implies something like f(x) = 4 sin(πx/4)); and the Concept Summary gives the frequency as b/2π where it should be |b|/2π. The midline card goes one step past the lesson's y = 0 midlines, because the tide exercise needs it.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Learn \"period = 2π ÷ b\" and the five-point pattern first; every graph question uses both.",
+    "minutes": 25,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Periodic function",
+     "def": "**A function whose outputs repeat at regular intervals; the shortest repeat length is the period.**\n• f(x) = f(x + p) for every x, and the smallest such p is the period.\n• Sine and cosine repeat every 2π because coterminal angles share a point on the unit circle.",
+     "hint": "One full trip around the unit circle, then the values start over.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -6.583185307179586,
+       6.583185307179586,
+       -1.45,
+       1.45
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 0.5,
+      "series": [
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 1,
+        "b": 1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true,
+      "lx": 3.141592653589793,
+      "ly": 1
+     }
+    },
+    {
+     "id": "c1",
+     "term": "The graph of y = sin x",
+     "def": "**Starts at 0, rises to 1 at π/2, back to 0 at π, down to −1 at 3π/2, and back to 0 at 2π.**\n• Zeros at every multiple of π.\n• Domain all real numbers, range −1 ≤ y ≤ 1, period 2π.",
+     "eq": "y = sin x",
+     "hint": "Sine starts on the midline and goes UP.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -0.4,
+       6.683185307179587,
+       -1.45,
+       1.45
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 0.5,
+      "series": [
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 1,
+        "b": 1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true,
+      "pts": [
+       {
+        "x": 1.5708,
+        "y": 1,
+        "label": "(π/2, 1)",
+        "pos": "ne"
+       },
+       {
+        "x": 4.7124,
+        "y": -1,
+        "label": "(3π/2, −1)",
+        "pos": "se"
+       }
+      ],
+      "ly": 1
+     }
+    },
+    {
+     "id": "c2",
+     "term": "The graph of y = cos x",
+     "def": "**Starts at its maximum 1, falls to 0 at π/2, to −1 at π, back to 0 at 3π/2, and up to 1 at 2π.**\n• Zeros at π/2, 3π/2 and every π after.\n• Same shape as sine, shifted π/2 to the left.",
+     "eq": "y = cos x",
+     "hint": "Cosine starts at the top.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -0.4,
+       6.683185307179587,
+       -1.45,
+       1.45
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 0.5,
+      "series": [
+       {
+        "type": "trig",
+        "f": "cos",
+        "a": 1,
+        "b": 1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true,
+      "pts": [
+       {
+        "x": 0,
+        "y": 1,
+        "label": "(0, 1)",
+        "pos": "ne"
+       },
+       {
+        "x": 3.1416,
+        "y": -1,
+        "label": "(π, −1)",
+        "pos": "se"
+       }
+      ],
+      "ly": 1
+     }
+    },
+    {
+     "id": "c3",
+     "term": "Five key points",
+     "def": "**One period splits into four equal quarters, giving five key points: zero, max, zero, min, zero for sine.**\n• For cosine the pattern is max, zero, min, zero, max.\n• To sketch any y = a sin bx, find the period, quarter it, and plot the five points.",
+     "hint": "Quarter the period, then plot five points.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "One period of each parent function",
+       "head": [
+        "x",
+        "0",
+        "π/2",
+        "π",
+        "3π/2",
+        "2π"
+       ],
+       "rows": [
+        [
+         "sin x",
+         "0",
+         "1",
+         "0",
+         "−1",
+         "0"
+        ],
+        [
+         "cos x",
+         "1",
+         "0",
+         "−1",
+         "0",
+         "1"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         4
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         3
+        ]
+       ],
+       "note": "Highlighted: the maximum and minimum of each."
+      }
+     }
+    },
+    {
+     "id": "c4",
+     "term": "Amplitude",
+     "def": "**The distance from the midline to a maximum or minimum: |a| in y = a sin bx or y = a cos bx.**\n• y = 2 sin x reaches 2 and −2; its amplitude is 2.\n• Amplitude is a distance, so it is never negative: y = −2 sin x also has amplitude 2.",
+     "eq": "amplitude = |a|",
+     "hint": "Midline to peak, not bottom to peak.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -0.4,
+       6.683185307179587,
+       -2.6,
+       2.6
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 1,
+      "series": [
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 2,
+        "b": 1
+       },
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 1,
+        "b": 1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true,
+      "pts": [
+       {
+        "x": 1.5708,
+        "y": 2,
+        "label": "y = 2 sin x",
+        "pos": "ne"
+       },
+       {
+        "x": 4.7124,
+        "y": -1,
+        "label": "y = sin x",
+        "pos": "se"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c5",
+     "term": "Midline",
+     "def": "**The horizontal line halfway between the maximum and the minimum.**\n• For y = a sin bx and y = a cos bx it is y = 0, the x-axis.\n• In general it is (max + min) ÷ 2: a wave from 1 to 5 has midline y = 3 and amplitude 2.",
+     "hint": "Average the highest and lowest values.",
+     "from": "added",
+     "graph": {
+      "w": [
+       -0.4,
+       6.683185307179587,
+       -0.6,
+       5.6
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 1,
+      "series": [
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 2,
+        "b": 1,
+        "k": 3
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          -0.4,
+          3
+         ],
+         [
+          6.683185307179587,
+          3
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true,
+      "pts": [
+       {
+        "x": 1.5708,
+        "y": 5,
+        "label": "max 5",
+        "pos": "ne"
+       },
+       {
+        "x": 4.7124,
+        "y": 1,
+        "label": "min 1",
+        "pos": "se"
+       },
+       {
+        "x": 6.2832,
+        "y": 3,
+        "label": "midline y = 3",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c6",
+     "term": "Period from b",
+     "def": "**In y = a sin bx or y = a cos bx the period is 2π / |b|.**\n• y = sin 2x repeats twice as often as sin x, so its period is π.\n• A bigger |b| squeezes the wave; a |b| under 1 stretches it.",
+     "eq": "period = 2π / |b|",
+     "hint": "Divide 2π by b — never multiply.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -0.4,
+       6.683185307179587,
+       -1.45,
+       1.45
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 0.5,
+      "series": [
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 1,
+        "b": 2
+       },
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 1,
+        "b": 1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true,
+      "pts": [
+       {
+        "x": 0.7854,
+        "y": 1,
+        "label": "y = sin 2x",
+        "pos": "ne"
+       },
+       {
+        "x": 4.7124,
+        "y": -1,
+        "label": "y = sin x",
+        "pos": "se"
+       }
+      ],
+      "ly": 1
+     }
+    },
+    {
+     "id": "c7",
+     "term": "Frequency",
+     "def": "**Frequency is the reciprocal of the period, |b| / 2π: how many cycles fit in one unit.**\n• y = sin x: period 2π, frequency 1/(2π).\n• Shorter period, higher frequency — the two always move in opposite directions.",
+     "eq": "frequency = 1 / period = |b| / 2π",
+     "hint": "Period flipped upside down.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Period and frequency",
+       "head": [
+        "Function",
+        "Period",
+        "Frequency"
+       ],
+       "rows": [
+        [
+         "y = sin x",
+         "2π",
+         "1/(2π)"
+        ],
+        [
+         "y = sin 2x",
+         "π",
+         "1/π"
+        ],
+        [
+         "y = sin(x/2)",
+         "4π",
+         "1/(4π)"
+        ],
+        [
+         "y = cos πx",
+         "2",
+         "1/2"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c8",
+     "term": "A negative a",
+     "def": "**A negative a flips the graph over the x-axis; the amplitude stays |a|.**\n• y = −2 sin x goes DOWN first: zero, min, zero, max, zero.\n• The period does not change.",
+     "hint": "The minus turns the wave upside down, nothing more.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -0.4,
+       6.683185307179587,
+       -2.6,
+       2.6
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 1,
+      "series": [
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": -2,
+        "b": 1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true,
+      "pts": [
+       {
+        "x": 1.5708,
+        "y": -2,
+        "label": "(π/2, −2)",
+        "pos": "se"
+       },
+       {
+        "x": 4.7124,
+        "y": 2,
+        "label": "(3π/2, 2)",
+        "pos": "ne"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c9",
+     "term": "When b contains π",
+     "def": "**y = 2 cos πx has period 2π / π = 2, so the x-axis uses plain numbers, not multiples of π.**\n• Max at x = 0 and x = 2, min at x = 1.\n• The x-values are still radians inside the cosine; π has just cancelled.",
+     "hint": "2π ÷ π = 2.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -0.3,
+       4.3,
+       -2.6,
+       2.6
+      ],
+      "gx": 0.5,
+      "gy": 1,
+      "series": [
+       {
+        "type": "trig",
+        "f": "cos",
+        "a": 2,
+        "b": 3.141592653589793
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 1,
+        "y": -2,
+        "label": "(1, −2)",
+        "pos": "se"
+       },
+       {
+        "x": 2,
+        "y": 2,
+        "label": "(2, 2)",
+        "pos": "ne"
+       }
+      ],
+      "lx": 1
+     }
+    },
+    {
+     "id": "c10",
+     "term": "Reading the period off a graph",
+     "def": "**Measure from one maximum to the next (or minimum to minimum): that horizontal distance is the period.**\n• Maxima at x = 1.5 and x = 7.5 mean a period of 6.\n• Zero to the next zero is only HALF a period.",
+     "hint": "Peak to peak, not peak to trough.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -0.5,
+       9.5,
+       -2.1,
+       2.1
+      ],
+      "gx": 1,
+      "gy": 0.5,
+      "series": [
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 1.5,
+        "b": 1.0471975511965976
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 1.5,
+        "y": 1.5,
+        "label": "(1.5, 1.5)",
+        "pos": "ne"
+       },
+       {
+        "x": 7.5,
+        "y": 1.5,
+        "label": "(7.5, 1.5)",
+        "pos": "nw"
+       }
+      ],
+      "lx": 3,
+      "ly": 1
+     }
+    },
+    {
+     "id": "c11",
+     "term": "Sine or cosine?",
+     "def": "**Look at x = 0: a graph starting on the midline and rising is a sine; one starting at a maximum is a cosine.**\n• Starting on the midline and FALLING: a negative sine.\n• Starting at a minimum: a negative cosine.",
+     "hint": "Check where the graph crosses the y-axis.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -0.4,
+       6.683185307179587,
+       -1.45,
+       1.45
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 0.5,
+      "series": [
+       {
+        "type": "trig",
+        "f": "cos",
+        "a": 1,
+        "b": 1
+       },
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 1,
+        "b": 1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true,
+      "pts": [
+       {
+        "x": 0,
+        "y": 1,
+        "label": "cos",
+        "pos": "ne"
+       },
+       {
+        "x": 1.5708,
+        "y": 1,
+        "label": "sin",
+        "pos": "ne"
+       }
+      ],
+      "ly": 1
+     }
+    },
+    {
+     "id": "c12",
+     "term": "Domain and range",
+     "def": "**Domain: all real numbers. Range: −|a| ≤ y ≤ |a|.**\n• y = 2.5 cos x takes every value from −2.5 to 2.5.\n• The range is twice the amplitude tall.",
+     "hint": "Range runs from −amplitude to +amplitude.",
+     "from": "source"
+    },
+    {
+     "id": "c13",
+     "term": "Modeling with a cosine",
+     "def": "**Read the amplitude from the size of the swing, the period from one full cycle, and pick cos if it starts at the top.**\n• A seat 4 m from a wheel's center, starting at the top, one turn every 10 s: y = 4 cos(πx/5).\n• b = 2π ÷ period = 2π/10 = π/5.",
+     "eq": "b = 2π / period",
+     "hint": "Starts at the top → cosine. Starts in the middle going up → sine.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -0.6,
+       20.6,
+       -6.2,
+       6.2
+      ],
+      "gx": 2.5,
+      "gy": 1,
+      "series": [
+       {
+        "type": "trig",
+        "f": "cos",
+        "a": 4,
+        "b": 0.6283185307179586
+       }
+      ],
+      "xl": "time (s)",
+      "yl": "height (m)",
+      "pts": [
+       {
+        "x": 0,
+        "y": 4,
+        "label": "top",
+        "pos": "ne"
+       },
+       {
+        "x": 5,
+        "y": -4,
+        "label": "bottom",
+        "pos": "se"
+       }
+      ],
+      "lx": 5,
+      "ly": 2
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the amplitude of y = −7 cos 3x?",
+     "opts": [
+      "7",
+      "−7",
+      "3",
+      "2π/3"
+     ],
+     "ans": 0,
+     "hint": "Amplitude is |a|.",
+     "steps": [
+      "In y = a cos bx, a = −7 and b = 3.",
+      "Amplitude is |a|, a distance.",
+      "|−7| = 7.",
+      "The amplitude is 7."
+     ],
+     "ex": {
+      "main": "**7.** The minus sign flips the graph but cannot make a distance negative. 3 is b, which controls the period, and 2π/3 is the period itself.",
+      "tip": "Amplitude is never negative."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the period of y = 4 sin 5x?",
+     "opts": [
+      "10π",
+      "2π/5",
+      "5/(2π)",
+      "2π"
+     ],
+     "ans": 1,
+     "hint": "Period = 2π / |b|.",
+     "steps": [
+      "Here b = 5.",
+      "Period = 2π / 5.",
+      "The 4 is the amplitude and does not change the period.",
+      "The period is 2π/5."
+     ],
+     "ex": {
+      "main": "**2π/5.** Five cycles squeeze into each 2π. 10π multiplied by b instead of dividing, 5/(2π) is the frequency, and 2π is the parent function's period, ignoring b.",
+      "tip": "Divide 2π by b."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the frequency of y = sin(x/3)?",
+     "opts": [
+      "3/(2π)",
+      "6π",
+      "1/(6π)",
+      "2π/3"
+     ],
+     "ans": 2,
+     "hint": "Find the period first, then flip it.",
+     "steps": [
+      "b = 1/3.",
+      "Period = 2π ÷ (1/3) = 6π.",
+      "Frequency = 1/period = 1/(6π).",
+      "The frequency is 1/(6π)."
+     ],
+     "ex": {
+      "main": "**1/(6π).** A b under 1 stretches the period to 6π, so very little of a cycle fits in one unit. 6π is the period, 3/(2π) used b = 3, and 2π/3 multiplied 2π by b.",
+      "tip": "Frequency is the period upside down."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the range of y = 2.5 cos x?",
+     "opts": [
+      "−1.25 ≤ y ≤ 1.25",
+      "0 ≤ y ≤ 2.5",
+      "−5 ≤ y ≤ 5",
+      "−2.5 ≤ y ≤ 2.5"
+     ],
+     "ans": 3,
+     "hint": "The amplitude is 2.5 and the midline is y = 0.",
+     "steps": [
+      "cos x runs from −1 to 1.",
+      "Multiplying by 2.5 makes it run from −2.5 to 2.5.",
+      "The midline stays y = 0.",
+      "The range is −2.5 ≤ y ≤ 2.5."
+     ],
+     "ex": {
+      "main": "**−2.5 ≤ y ≤ 2.5.** The wave swings 2.5 above and 2.5 below the x-axis. 0 to 2.5 forgets the half below the axis, −5 to 5 doubles the amplitude, and −1.25 to 1.25 halves it.",
+      "tip": "The range runs from −amplitude to +amplitude."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the amplitude of the function graphed?",
+     "opts": [
+      "3",
+      "6",
+      "2",
+      "π"
+     ],
+     "ans": 0,
+     "hint": "Read the highest value and the midline.",
+     "steps": [
+      "The graph peaks at y = 3 and bottoms out at y = −3.",
+      "The midline is halfway between: y = 0.",
+      "Amplitude is the distance from midline to peak: 3 − 0.",
+      "The amplitude is 3."
+     ],
+     "ex": {
+      "main": "**3.** Midline to peak. 6 is peak to trough — the whole height, twice the amplitude. 2 is the number of cycles per 2π, and π is the period.",
+      "tip": "Measure from the middle, not from the bottom."
+     },
+     "graph": {
+      "w": [
+       -0.4,
+       6.683185307179587,
+       -3.6,
+       3.6
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 1,
+      "series": [
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 3,
+        "b": 2
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Where does y = cos x cross the x-axis between 0 and 2π?",
+     "opts": [
+      "0, π and 2π",
+      "π/2 and 3π/2",
+      "Only at π",
+      "At 0 and at 2π"
+     ],
+     "ans": 1,
+     "hint": "Where is the x-coordinate on the unit circle 0?",
+     "steps": [
+      "cos x is the x-coordinate of the unit-circle point.",
+      "x = 0 on the vertical axis: at π/2 and at 3π/2.",
+      "Both are between 0 and 2π.",
+      "The zeros are π/2 and 3π/2."
+     ],
+     "ex": {
+      "main": "**π/2 and 3π/2.** Cosine is 0 where the unit-circle point is straight up or straight down. 0, π and 2π are the zeros of SINE; at π cosine is −1, and at 0 and 2π it is 1, its maximum.",
+      "tip": "Cosine's zeros are a quarter turn off from sine's."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which function has a period of π?",
+     "opts": [
+      "y = cos(x/2)",
+      "y = 2 cos 3x",
+      "y = 3 cos 2x",
+      "y = π sin x"
+     ],
+     "ans": 2,
+     "hint": "Period = 2π / |b|. Which b gives π?",
+     "steps": [
+      "You need 2π / b = π, so b = 2.",
+      "y = 3 cos 2x has b = 2: period π.",
+      "The others have periods 2π/3, 4π and 2π.",
+      "The answer is y = 3 cos 2x."
+     ],
+     "ex": {
+      "main": "**y = 3 cos 2x.** Only b = 2 halves the period to π. y = 2 cos 3x has period 2π/3, cos(x/2) stretches to 4π, and π sin x has the π in the AMPLITUDE, leaving the period at 2π.",
+      "tip": "Look at b, not at a."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the period of the function graphed?",
+     "opts": [
+      "2",
+      "3",
+      "12",
+      "6"
+     ],
+     "ans": 3,
+     "hint": "Find two neighboring maximum points.",
+     "steps": [
+      "The graph has maxima at x = 0, x = 6 and x = 12.",
+      "Neighboring maxima are 6 apart.",
+      "Peak to peak is one full cycle.",
+      "The period is 6."
+     ],
+     "ex": {
+      "main": "**6.** One full cycle runs from a peak to the next peak. 3 is peak to trough — half a cycle — 12 skips a peak, and 2 is the amplitude.",
+      "tip": "Peak to next peak."
+     },
+     "graph": {
+      "w": [
+       -0.5,
+       12.5,
+       -2.6,
+       2.6
+      ],
+      "gx": 1,
+      "gy": 1,
+      "series": [
+       {
+        "type": "trig",
+        "f": "cos",
+        "a": 2,
+        "b": 1.0471975511965976
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "lx": 2
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which equation matches the graph?",
+     "opts": [
+      "y = −1.5 sin 2x",
+      "y = 1.5 sin 2x",
+      "y = −1.5 cos 2x",
+      "y = −1.5 sin(x/2)"
+     ],
+     "ans": 0,
+     "hint": "Check three things: where it starts, which way it goes first, and how long one cycle is.",
+     "steps": [
+      "At x = 0 the graph is on the midline: a sine.",
+      "It goes DOWN first, so a is negative; the lowest value is −1.5.",
+      "One cycle ends at x = π, so 2π/b = π and b = 2.",
+      "y = −1.5 sin 2x."
+     ],
+     "ex": {
+      "main": "**y = −1.5 sin 2x.** Starting on the midline means sine, heading down means a negative a, and a cycle of π means b = 2. 1.5 sin 2x would rise first, −1.5 cos 2x would start at the bottom, and sin(x/2) would take 4π for one cycle.",
+      "tip": "Start, direction, period — in that order."
+     },
+     "graph": {
+      "w": [
+       -0.4,
+       6.683185307179587,
+       -2,
+       2
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 0.5,
+      "series": [
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": -1.5,
+        "b": 2
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true,
+      "ly": 1
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the first maximum point of y = 4 sin 3x to the right of the y-axis?",
+     "opts": [
+      "(π/2, 4)",
+      "(π/6, 4)",
+      "(2π/3, 4)",
+      "(π/6, 3)"
+     ],
+     "ans": 1,
+     "hint": "The max of sin is where its input is π/2.",
+     "steps": [
+      "sin reaches its max when its input is π/2.",
+      "So 3x = π/2, and x = π/6.",
+      "There y = 4 · 1 = 4.",
+      "The first maximum is (π/6, 4)."
+     ],
+     "ex": {
+      "main": "**(π/6, 4).** The input 3x hits π/2 when x = π/6. (π/2, 4) is where the PARENT sine peaks — here 4 sin(3π/2) = −4 is a minimum. At x = 2π/3 the graph is back on the midline, and (π/6, 3) swaps the amplitude with b.",
+      "tip": "Set the inside equal to π/2."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A clock's minute hand is 6 in. long. Write y, the height of its tip above the clock's center, t minutes after noon.",
+     "opts": [
+      "y = 6 cos(60t)",
+      "y = 6 sin(πt/30)",
+      "y = 6 cos(πt/30)",
+      "y = 6 cos(πt/60)"
+     ],
+     "ans": 2,
+     "hint": "Where is the hand at noon, and how long is one full turn?",
+     "steps": [
+      "At noon the hand points straight up: the tip starts at its highest, 6 in. Start at the top → cosine.",
+      "One turn takes 60 minutes, so the period is 60.",
+      "b = 2π/60 = π/30.",
+      "y = 6 cos(πt/30)."
+     ],
+     "ex": {
+      "main": "**y = 6 cos(πt/30).** The tip starts at the top (cosine) and repeats every 60 minutes. A sine would start at the center height, b = 60 confuses the period with b, and π/60 gives a 120-minute cycle.",
+      "tip": "b = 2π ÷ period."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "The table shows five key points of one cycle. Which function is it?",
+     "opts": [
+      "y = −2 sin 2x",
+      "y = 2 sin x",
+      "y = 2 cos 2x",
+      "y = 2 sin 2x"
+     ],
+     "ans": 3,
+     "hint": "Read the start, the direction and the length of the cycle from the table.",
+     "steps": [
+      "At x = 0, y = 0 and it rises to 2: a positive sine.",
+      "The cycle ends at x = π, so the period is π.",
+      "2π/b = π gives b = 2, and the amplitude is 2.",
+      "The function is y = 2 sin 2x."
+     ],
+     "ex": {
+      "main": "**y = 2 sin 2x.** Zero, max, zero, min, zero is the sine pattern, and it finishes at π. y = 2 sin x would take until 2π, 2 cos 2x would start at 2, and −2 sin 2x would dip to −2 first.",
+      "tip": "Zero-max-zero-min-zero is a positive sine."
+     },
+     "graph": {
+      "table": {
+       "title": "Five key points",
+       "head": [
+        "x",
+        "0",
+        "π/4",
+        "π/2",
+        "3π/4",
+        "π"
+       ],
+       "rows": [
+        [
+         "y",
+         "0",
+         "2",
+         "0",
+         "−2",
+         "0"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "How many complete cycles does the function graphed have between x = 0 and x = 2π?",
+     "opts": [
+      "3",
+      "6",
+      "1.5",
+      "2π/3"
+     ],
+     "ans": 0,
+     "hint": "Count from one peak to the next, or compare with the period.",
+     "steps": [
+      "The graph peaks three times between 0 and 2π.",
+      "Each peak belongs to one full cycle.",
+      "Check: the period is 2π/3, and 2π ÷ (2π/3) = 3.",
+      "There are 3 complete cycles."
+     ],
+     "ex": {
+      "main": "**3.** Three full waves fit, which is also 2π divided by a period of 2π/3. 6 counts the humps above AND below the axis separately, 1.5 is half that wrong count, and 2π/3 is the length of one cycle, not the number of them.",
+      "tip": "A cycle has one hump up and one hump down."
+     },
+     "graph": {
+      "w": [
+       -0.3,
+       6.583185307179586,
+       -0.7,
+       0.7
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 0.25,
+      "series": [
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 0.5,
+        "b": 3
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true,
+      "ly": 0.5
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A student says y = 5 cos 6x has a period of 12π. What is the correct period?",
+     "opts": [
+      "12π",
+      "π/3",
+      "3/π",
+      "2π/5"
+     ],
+     "ans": 1,
+     "hint": "Period = 2π / |b|.",
+     "steps": [
+      "b = 6.",
+      "Period = 2π ÷ 6 = π/3.",
+      "The student multiplied 2π by 6 instead of dividing.",
+      "The period is π/3."
+     ],
+     "ex": {
+      "main": "**π/3.** A larger b packs MORE cycles in, so the period shrinks. 12π multiplied, 3/π is the frequency, and 2π/5 divided by the amplitude.",
+      "tip": "Big b, short period."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Water at a dock is 9 ft deep at high tide and 3 ft deep at low tide. Modeled with a cosine, what are the amplitude and the midline?",
+     "opts": [
+      "Amplitude 3 ft, midline y = 0",
+      "Amplitude 6 ft, midline y = 6",
+      "Amplitude 3 ft, midline y = 6",
+      "Amplitude 9 ft, midline y = 3"
+     ],
+     "ans": 2,
+     "hint": "The midline is the average depth; the amplitude is how far the tide swings from it.",
+     "steps": [
+      "Midline = (9 + 3) ÷ 2 = 6.",
+      "Amplitude = high tide − midline = 9 − 6 = 3.",
+      "Check: 6 − 3 = 3, the low tide.",
+      "Amplitude 3 ft, midline y = 6."
+     ],
+     "ex": {
+      "main": "**Amplitude 3 ft, midline y = 6.** The water rises and falls 3 ft around an average of 6 ft. 6 ft is the whole swing from low to high, midline y = 0 would mean an average depth of nothing, and 9 and 3 are just the two given depths.",
+      "tip": "Midline = average of max and min; amplitude = half their difference."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A bicycle wheel has radius 1.5 ft and makes one revolution every 0.5 s. A marker starts level with the axle and moving up. Which function gives the marker's height above the axle after t seconds?",
+     "opts": [
+      "y = 1.5 cos(4πt)",
+      "y = 1.5 sin(0.5t)",
+      "y = 3 sin(4πt)",
+      "y = 1.5 sin(4πt)"
+     ],
+     "ans": 3,
+     "hint": "Starting on the midline and rising means sine; then find b from the period.",
+     "steps": [
+      "Level with the axle and rising: a positive sine.",
+      "The radius is the amplitude: 1.5.",
+      "Period 0.5 s, so b = 2π ÷ 0.5 = 4π.",
+      "y = 1.5 sin(4πt)."
+     ],
+     "ex": {
+      "main": "**y = 1.5 sin(4πt).** Radius gives the amplitude, the period gives b = 4π, and a start on the midline going up gives sine. b = 0.5 uses the period as b, 3 is the diameter, and cosine would start the marker at the top.",
+      "tip": "Amplitude from the radius, b from 2π ÷ period."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A sine function has amplitude 2 and period 3π, passes through the origin and rises to the right of it. What is its equation?",
+     "opts": [
+      "y = 2 sin(2x/3)",
+      "y = 2 sin(3x/2)",
+      "y = 2 sin(3πx)",
+      "y = 2 cos(2x/3)"
+     ],
+     "ans": 0,
+     "hint": "Solve 2π / b = 3π for b.",
+     "steps": [
+      "Through the origin and rising: y = a sin bx with a > 0.",
+      "a = 2.",
+      "2π / b = 3π gives b = 2/3.",
+      "y = 2 sin(2x/3)."
+     ],
+     "ex": {
+      "main": "**y = 2 sin(2x/3).** b = 2π ÷ 3π = 2/3. 3x/2 has b upside down (period 4π/3), 3πx uses the period as b, and cosine would not pass through the origin.",
+      "tip": "b = 2π ÷ period, and a b under 1 means a long period."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which statement about y = 6 sin(x/4) is true?",
+     "opts": [
+      "Compressed horizontally; period π/2",
+      "Stretched horizontally; period 8π",
+      "Compressed horizontally; period 8π",
+      "Stretched horizontally; period π/2"
+     ],
+     "ans": 1,
+     "hint": "Here b = 1/4. Is that bigger or smaller than 1?",
+     "steps": [
+      "b = 1/4, which is less than 1.",
+      "A |b| under 1 stretches the graph sideways.",
+      "Period = 2π ÷ (1/4) = 8π.",
+      "Stretched horizontally; period 8π."
+     ],
+     "ex": {
+      "main": "**Stretched horizontally; period 8π.** Dividing by a fraction under 1 makes the period LONGER than 2π, which is a stretch. π/2 comes from using b = 4, and pairing 8π with \"compressed\" mixes the right number with the wrong direction.",
+      "tip": "Longer period = stretched; shorter period = compressed."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Function f is f(x) = 2 sin(πx/2), and function g is graphed. How do they compare?",
+     "opts": [
+      "g has the greater amplitude and the longer period",
+      "f has the greater amplitude; g has the longer period",
+      "g has the greater amplitude; f has the longer period",
+      "Same period; g has the greater amplitude"
+     ],
+     "ans": 2,
+     "hint": "Find f's amplitude and period from its equation, and g's from the graph.",
+     "steps": [
+      "f: amplitude 2, period 2π ÷ (π/2) = 4.",
+      "g: it peaks at 3, so amplitude 3; peaks are 2 apart, so period 2.",
+      "3 > 2 and 4 > 2.",
+      "g has the greater amplitude; f has the longer period."
+     ],
+     "ex": {
+      "main": "**g has the greater amplitude; f has the longer period.** g swings to 3 but repeats every 2, while f swings to 2 and repeats every 4. Every other option gets one of the two comparisons backward.",
+      "tip": "Compare amplitude with amplitude and period with period, one at a time."
+     },
+     "graph": {
+      "w": [
+       -0.3,
+       4.3,
+       -3.6,
+       3.6
+      ],
+      "gx": 0.5,
+      "gy": 1,
+      "series": [
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 3,
+        "b": 3.141592653589793
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "lx": 1
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which list gives the five key points of one cycle of y = −3 sin 2x, starting at x = 0?",
+     "opts": [
+      "(0, −3), (π/4, 0), (π/2, 3), (3π/4, 0), (π, −3)",
+      "(0, 0), (π/4, 3), (π/2, 0), (3π/4, −3), (π, 0)",
+      "(0, 0), (π, −3), (2π, 0), (3π, 3), (4π, 0)",
+      "(0, 0), (π/4, −3), (π/2, 0), (3π/4, 3), (π, 0)"
+     ],
+     "ans": 3,
+     "hint": "Period first, then quarter it; the minus sign decides whether the second point is a max or a min.",
+     "steps": [
+      "Period = 2π ÷ 2 = π, so the quarter-steps are π/4 apart.",
+      "A sine starts on the midline: (0, 0).",
+      "a = −3 is negative, so it goes DOWN first: zero, min, zero, max, zero.",
+      "(0, 0), (π/4, −3), (π/2, 0), (3π/4, 3), (π, 0)."
+     ],
+     "ex": {
+      "main": "**(0, 0), (π/4, −3), (π/2, 0), (3π/4, 3), (π, 0).** The negative a turns the usual zero-max-zero-min-zero into zero-min-zero-max-zero. The second list ignores the sign, the third uses a period of 4π (b turned upside down), and the fourth is a cosine pattern.",
+      "tip": "For a < 0, the sine pattern starts by going down."
+     }
+    }
+   ],
+   "libv": 1
+  }
+ }
+}
