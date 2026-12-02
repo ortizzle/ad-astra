@@ -1,0 +1,1739 @@
+{
+ "v": 4,
+ "records": {
+  "unit-bio-u7-quiz": {
+   "id": "unit-bio-u7-quiz",
+   "type": "unit",
+   "updatedAt": 1796223431401,
+   "libv": 1,
+   "classId": "bio",
+   "quarter": 2,
+   "book": true,
+   "order": 1,
+   "guide": true,
+   "title": "Biology 8 · Unit 7 Genetics Quiz Review",
+   "srcName": "Genetics Quiz answer key (Biology 8 · Unit 7, Drive)",
+   "source": "Biology 8, the Unit 7 Genetics Quiz, imported as issued",
+   "summary": {
+    "text": "The class's Genetics Quiz, question for question: vocabulary (phenotype, allele, autosome, polygenic), one-gene crosses, blood types, incomplete dominance and codominance, and X-linked crosses for colorblindness and hemophilia.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Every cross on this quiz is the same move: write each parent's two letters, fill the four boxes, and count. Working the paper's own questions again, then a fresh version of each one you missed, makes that move automatic.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Tell a genotype from a phenotype, and an allele from a gene.",
+     "from": "source"
+    },
+    {
+     "text": "Use a Punnett square to find a percentage for a one-gene cross, including blood types.",
+     "from": "source"
+    },
+    {
+     "text": "Work out X-linked crosses for sons and daughters separately.",
+     "from": "source"
+    },
+    {
+     "text": "Name the pattern: dominant, incomplete, codominant or polygenic.",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from her Biology Unit 7 folder: the class's 15-question Genetics Quiz and its key. Like the Unit 1 Quiz Review, this is the paper as issued: the questions and options are in the paper's order, so she can enter the letters she circled on the grid and the app grades them instantly, walks her through any misses, and offers a fresh rescue question for each. The paper's own question 10 is printed '10. 4) Which...'; the stray '4)' is left out. The extra-credit question (a sex-chromosome condition from nondisjunction) is not multiple choice, so it is a card instead.\n\nEvery answer in the key was worked out again by crossing the alleles, and all 15 agree with it. Two small things are worth a word. Question 3's key is 'they can hide the trait of recessives', not 'all of the above', which matches what Unit 7-1 already teaches. Question 14 calls a heterozygote for widow's peak a 'carrier': for a dominant trait that person SHOWS the trait, which is different from how 'carrier' is usually used, so a card spells it out. Question 11 treats dog ear floppiness as codominant, which Unit 7-1's note had queried from the lecture slides; the quiz confirms the class's label, and the question only asks how codominant genotypes are written.\n\nEach cross question carries a blank Punnett square with the parents' letters, like the empty squares on the paper; the boxes are left as '?' so the picture never gives the answer away. The cards teach each cross type with a filled square, using different examples from the quiz's own. This was read for its questions only; nothing here records how anyone did on it.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "If you have the paper, enter what you circled; otherwise work it here. Sketch the square for every cross question before you choose.",
+    "minutes": 20,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Genotype or phenotype?",
+     "def": "**The genotype is the letters; the phenotype is what you can observe.**\n• Two genotypes can share one phenotype: TT and Tt are both tall\n• Words like heterozygous and homozygous describe genotypes",
+     "hint": "Pheno- sounds like \"show\".",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Pea stem height (T = tall)",
+       "head": [
+        "Genotype",
+        "Phenotype"
+       ],
+       "rows": [
+        [
+         "TT",
+         "Tall"
+        ],
+        [
+         "Tt",
+         "Tall"
+        ],
+        [
+         "tt",
+         "Short"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         1,
+         1
+        ]
+       ],
+       "note": "TT and Tt: two genotypes, one look"
+      }
+     }
+    },
+    {
+     "id": "c1",
+     "term": "Allele, gene, chromosome",
+     "def": "**An allele is one version of a gene; a gene sits on a chromosome.**\n• One letter (T) is an allele; two letters (Tt) are a genotype\n• A capital letter is dominant, lowercase is recessive",
+     "hint": "Count the letters: one is an allele, two is a genotype.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "What each symbol means",
+       "head": [
+        "Written",
+        "It is"
+       ],
+       "rows": [
+        [
+         "T",
+         "A dominant allele"
+        ],
+        [
+         "t",
+         "A recessive allele"
+        ],
+        [
+         "Tt",
+         "A genotype"
+        ],
+        [
+         "Tall stem",
+         "A phenotype"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c2",
+     "term": "Two heterozygous parents",
+     "def": "**Tt × Tt gives 1 TT : 2 Tt : 1 tt, so 3 show the dominant trait and 1 in 4 (25%) shows the recessive one.**\n• Only the box with no capital letter shows the recessive trait",
+     "hint": "Hetero × hetero: 3 : 1.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "T",
+        "t"
+       ],
+       "rows": [
+        [
+         "T",
+         "TT",
+         "Tt"
+        ],
+        [
+         "t",
+         "Tt",
+         "tt"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Tt × Tt (T = tall, t = short)",
+       "hl": [
+        [
+         1,
+         2
+        ]
+       ],
+       "note": "3 tall : 1 short (the pink box)"
+      }
+     }
+    },
+    {
+     "id": "c3",
+     "term": "What a dominant allele can do",
+     "def": "**A dominant allele can hide the recessive trait in a heterozygote, and that is all \"dominant\" means.**\n• Not better to have: some disease alleles are dominant\n• Not more common: polydactyly (extra fingers) is dominant and rare",
+     "hint": "Dominant describes Bb, not who wins in nature.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Is it true of every dominant allele?",
+       "head": [
+        "Claim",
+        "True?"
+       ],
+       "rows": [
+        [
+         "It can hide the recessive trait",
+         "Yes"
+        ],
+        [
+         "It is better to have",
+         "No"
+        ],
+        [
+         "It is more common",
+         "No"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "id": "c4",
+     "term": "A blood cross with a type AB parent",
+     "def": "**An AB parent passes on A or B; a homozygous partner passes the same letter every time.**\n• AA × AB gives AA (type A) and AB (type AB), half each\n• Write each parent's two letters first, then cross",
+     "hint": "AB always splits: A to one child, B to another.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "A",
+        "B"
+       ],
+       "rows": [
+        [
+         "A",
+         "AA",
+         "AB"
+        ],
+        [
+         "A",
+         "AA",
+         "AB"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Type A (AA) × type AB",
+       "note": "2 type A : 2 type AB"
+      }
+     }
+    },
+    {
+     "id": "c5",
+     "term": "Blood genotypes and types",
+     "def": "**A and B are codominant and O is recessive, so six genotypes make four blood types.**\n• Type O must be OO; type AB must be AB\n• Type A can be AA or AO, and type B can be BB or BO",
+     "hint": "O only shows when it is alone: OO.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Genotype → blood type",
+       "head": [
+        "Genotype",
+        "Blood type"
+       ],
+       "rows": [
+        [
+         "AA",
+         "A"
+        ],
+        [
+         "AO",
+         "A"
+        ],
+        [
+         "BB",
+         "B"
+        ],
+        [
+         "BO",
+         "B"
+        ],
+        [
+         "AB",
+         "AB"
+        ],
+        [
+         "OO",
+         "O"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c6",
+     "term": "Polygenic trait",
+     "def": "**A trait controlled by many genes, each adding a little, such as height or skin color.**\n• It comes in a smooth range, with most people near the middle\n• One gene with two alleles gives two or three groups; many genes give a curve",
+     "hint": "Poly = many.",
+     "from": "source",
+     "graph": {
+      "w": [
+       0,
+       8,
+       0,
+       22
+      ],
+      "gx": 1,
+      "gy": 5,
+      "xl": "Number of \"tall\" alleles (of 6)",
+      "yl": "Children out of 64",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.6799999999999999,
+          0
+         ],
+         [
+          0.6799999999999999,
+          1
+         ],
+         [
+          1.32,
+          1
+         ],
+         [
+          1.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          1.68,
+          0
+         ],
+         [
+          1.68,
+          6
+         ],
+         [
+          2.32,
+          6
+         ],
+         [
+          2.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          2.68,
+          0
+         ],
+         [
+          2.68,
+          15
+         ],
+         [
+          3.32,
+          15
+         ],
+         [
+          3.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          3.68,
+          0
+         ],
+         [
+          3.68,
+          20
+         ],
+         [
+          4.32,
+          20
+         ],
+         [
+          4.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          4.68,
+          0
+         ],
+         [
+          4.68,
+          15
+         ],
+         [
+          5.32,
+          15
+         ],
+         [
+          5.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          5.68,
+          0
+         ],
+         [
+          5.68,
+          6
+         ],
+         [
+          6.32,
+          6
+         ],
+         [
+          6.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          6.68,
+          0
+         ],
+         [
+          6.68,
+          1
+         ],
+         [
+          7.32,
+          1
+         ],
+         [
+          7.32,
+          0
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 4,
+        "y": 20,
+        "label": "most in the middle"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c7",
+     "term": "Autosomes and sex chromosomes",
+     "def": "**Chromosomes 1 to 22 are autosomes; pair 23, the X and Y, are the sex chromosomes.**\n• Autosomes look the same in males and females\n• Females are XX and males are XY",
+     "hint": "Numbered = autosome; lettered = sex chromosome.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "The 23 pairs",
+       "head": [
+        "Pairs",
+        "Name"
+       ],
+       "rows": [
+        [
+         "1 to 22",
+         "Autosomes"
+        ],
+        [
+         "23",
+         "Sex: XX or XY"
+        ]
+       ],
+       "rowHead": true,
+       "note": "Autosomes match in males and females"
+      }
+     }
+    },
+    {
+     "id": "c8",
+     "term": "X-linked recessive crosses",
+     "def": "**Put the father's X and Y across and the mother's two X's down, then read sons and daughters separately.**\n• A son's only X comes from his mother, so nothing can hide a recessive allele\n• A daughter with one recessive X is a carrier",
+     "hint": "Sons: mother's X decides it. Daughters: both X's count.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "Xᴰ",
+        "Y"
+       ],
+       "rows": [
+        [
+         "Xᴰ",
+         "XᴰXᴰ",
+         "XᴰY"
+        ],
+        [
+         "Xᵈ",
+         "XᴰXᵈ",
+         "XᵈY"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Carrier mother × unaffected father",
+       "hl": [
+        [
+         1,
+         2
+        ]
+       ],
+       "note": "d = a recessive X-linked allele: half the sons affected, no daughters"
+      }
+     }
+    },
+    {
+     "id": "c9",
+     "term": "A grandmother gives the clue",
+     "def": "**If a woman's mother had an X-linked recessive trait, the woman got one recessive X from her.**\n• If she does not show the trait herself, she must be a carrier\n• Her sons then have a 50% chance of the trait",
+     "hint": "An affected mother has only recessive X's to give.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Three generations",
+       "head": [
+        "Who",
+        "Genotype"
+       ],
+       "rows": [
+        [
+         "Grandma, affected",
+         "XʰXʰ"
+        ],
+        [
+         "Mom, unaffected",
+         "XᴴXʰ"
+        ],
+        [
+         "Her sons",
+         "XᴴY or XʰY"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         1,
+         1
+        ]
+       ],
+       "note": "Mom got an Xʰ from Grandma, so she is a carrier"
+      }
+     }
+    },
+    {
+     "id": "c10",
+     "term": "Incomplete dominance",
+     "def": "**The heterozygote is a blend of the two, such as pink from red and white.**\n• Rr is its own in-between look, so count it as its own group\n• Rr × Rr gives 1 red : 2 pink : 1 white",
+     "hint": "In-between = incomplete.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "R",
+        "r"
+       ],
+       "rows": [
+        [
+         "R",
+         "RR",
+         "Rr"
+        ],
+        [
+         "r",
+         "Rr",
+         "rr"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Pink × pink four-o'clocks",
+       "hl": [
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         1
+        ]
+       ],
+       "note": "1 red : 2 pink (pink boxes) : 1 white"
+      }
+     }
+    },
+    {
+     "id": "c11",
+     "term": "Codominance and how it is written",
+     "def": "**Both alleles show in full, so both are written as capital letters, such as R and W.**\n• RR, RW and WW are the three genotypes, each with its own look\n• A lowercase letter would wrongly claim one allele is recessive",
+     "hint": "Two different capitals = codominant.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Codominant flower color",
+       "head": [
+        "Genotype",
+        "Look"
+       ],
+       "rows": [
+        [
+         "RR",
+         "Red"
+        ],
+        [
+         "RW",
+         "Red and white patches"
+        ],
+        [
+         "WW",
+         "White"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         1,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "id": "c12",
+     "term": "Two heterozygous type A parents",
+     "def": "**AO × AO gives 3 type A : 1 type O, so two type A parents can have a type O child.**\n• O is recessive, so it hides behind A until a child gets two O's",
+     "hint": "O can skip a generation.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "A",
+        "O"
+       ],
+       "rows": [
+        [
+         "A",
+         "AA",
+         "AO"
+        ],
+        [
+         "O",
+         "AO",
+         "OO"
+        ]
+       ],
+       "rowHead": true,
+       "title": "AO × AO",
+       "hl": [
+        [
+         1,
+         2
+        ]
+       ],
+       "note": "3 type A : 1 type O (pink box)"
+      }
+     }
+    },
+    {
+     "id": "c13",
+     "term": "A \"carrier\" of a dominant trait",
+     "def": "**For a dominant trait, a carrier is a heterozygote, and it shows the trait.**\n• \"Carrier\" usually means hiding a recessive allele; with a dominant trait, the heterozygote is not hiding anything\n• Heterozygous × homozygous recessive gives 50% with the trait",
+     "hint": "Hetero × recessive: half and half.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "D",
+        "d"
+       ],
+       "rows": [
+        [
+         "d",
+         "Dd",
+         "dd"
+        ],
+        [
+         "d",
+         "Dd",
+         "dd"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Dimples: Dd × dd",
+       "note": "2 with dimples : 2 without"
+      }
+     }
+    },
+    {
+     "id": "c14",
+     "term": "Extra credit: sex-chromosome conditions",
+     "def": "**Nondisjunction in meiosis can leave an egg or sperm with an extra or missing sex chromosome.**\n• Trisomy X (XXX), XYY syndrome (XYY), Klinefelter syndrome (XXY), Turner syndrome (one X)\n• Down syndrome is three copies of chromosome 21, an autosome, so it is not one of these",
+     "hint": "Count the X's and Y's.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Sex chromosomes in each condition",
+       "head": [
+        "Condition",
+        "Sex chromosomes"
+       ],
+       "rows": [
+        [
+         "Trisomy X",
+         "XXX"
+        ],
+        [
+         "XYY syndrome",
+         "XYY"
+        ],
+        [
+         "Klinefelter syndrome",
+         "XXY"
+        ],
+        [
+         "Turner syndrome",
+         "X"
+        ],
+        [
+         "Down syndrome",
+         "XX or XY (extra chromosome 21)"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         4,
+         0
+        ]
+       ]
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q1 — Which of the following words best matches the definition: Observable traits?",
+     "opts": [
+      "Genotype",
+      "Phenotype",
+      "Allele",
+      "Gene"
+     ],
+     "ans": 1,
+     "hint": "Which word is about what you can SEE, not the letters?",
+     "steps": [
+      "\"Observable\" means something you can see or measure about the organism.",
+      "A genotype is the pair of allele letters, which you cannot see.",
+      "An allele and a gene are pieces of DNA, also unseen.",
+      "The observable trait is the phenotype."
+     ],
+     "ex": {
+      "main": "**Phenotype.** It is the trait you can observe: brown hair, pink petals, type O blood. The genotype is the letters behind it.",
+      "tip": "Pheno- sounds like \"show\": the phenotype is what shows."
+     },
+     "variant": {
+      "q": "Which word means the two alleles an organism carries for a gene, such as Tt?",
+      "opts": [
+       "Phenotype",
+       "Genotype",
+       "Karyotype",
+       "Trait"
+      ],
+      "ans": 1,
+      "hint": "The GENotype is the GENes.",
+      "steps": [
+       "The question is about the letters, not the look.",
+       "A phenotype is the look, a karyotype is a picture of all the chromosomes, and a trait is one version of a characteristic.",
+       "The pair of allele letters is the genotype."
+      ],
+      "ex": {
+       "main": "**Genotype.** Tt is the code; the tall stem it gives is the phenotype."
+      }
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q2 — If two heterozygous organisms are crossed, what is the probability of the offspring having the recessive phenotype?",
+     "opts": [
+      "0%",
+      "25%",
+      "50%",
+      "75%"
+     ],
+     "ans": 1,
+     "hint": "Heterozygous means one of each letter, such as Aa. Fill in the four boxes.",
+     "steps": [
+      "Each parent is heterozygous, so each is Aa and can pass on A or a.",
+      "The four boxes are AA, Aa, Aa and aa.",
+      "Only aa has no capital letter, so only aa shows the recessive trait.",
+      "One box of four is 25%."
+     ],
+     "ex": {
+      "main": "**25%.** An Aa × Aa square gives AA, Aa, Aa, aa. Three boxes have a dominant allele to show; only aa shows the recessive trait.",
+      "tip": "1 : 2 : 1 for the genotypes becomes 3 : 1 for the looks."
+     },
+     "variant": {
+      "q": "In tomatoes, red fruit (R) is dominant over yellow fruit (r). Two Rr plants are crossed. What percentage of the offspring are expected to have red fruit?",
+      "opts": [
+       "25%",
+       "50%",
+       "75%",
+       "100%"
+      ],
+      "ans": 2,
+      "hint": "Count every box with at least one capital R.",
+      "steps": [
+       "Each parent is Rr, so each passes on R or r.",
+       "The boxes are RR, Rr, Rr and rr.",
+       "RR and both Rr boxes have an R, so they are red: 3 of 4.",
+       "Three of four boxes is 75%."
+      ],
+      "ex": {
+       "main": "**75%.** Three of the four boxes carry the dominant R; only rr is yellow."
+      },
+      "graph": {
+       "table": {
+        "head": [
+         "",
+         "R",
+         "r"
+        ],
+        "rows": [
+         [
+          "R",
+          "?",
+          "?"
+         ],
+         [
+          "r",
+          "?",
+          "?"
+         ]
+        ],
+        "rowHead": true,
+        "title": "Rr × Rr: fill it in"
+       }
+      }
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "A",
+        "a"
+       ],
+       "rows": [
+        [
+         "A",
+         "?",
+         "?"
+        ],
+        [
+         "a",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Two heterozygous parents: fill it in"
+      }
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q3 — Which of the following is true of a Dominant allele?",
+     "opts": [
+      "They are better to have than recessives.",
+      "They are more common than recessives.",
+      "They can hide the trait of recessives.",
+      "All of the above are true."
+     ],
+     "ans": 2,
+     "hint": "Dominant describes what happens in a heterozygote, nothing more.",
+     "steps": [
+      "\"Dominant\" means one copy is enough for its trait to show.",
+      "It says nothing about being good: some disease alleles are dominant.",
+      "It says nothing about being common: extra fingers (polydactyly) is dominant and rare.",
+      "So the two claims about better and more common fail, and \"all of them\" fails with them.",
+      "The true one: a dominant allele can hide the recessive trait."
+     ],
+     "ex": {
+      "main": "**They can hide the trait of recessives.** In Bb the B trait shows and the b trait is hidden. Dominant does not mean better or more common.",
+      "tip": "Polydactyly is the counterexample worth remembering: dominant and rare."
+     },
+     "variant": {
+      "q": "Extra fingers or toes (polydactyly) are caused by a dominant allele, yet few people have them. What does this show about dominant alleles?",
+      "opts": [
+       "A dominant allele always spreads until most people have it",
+       "A dominant allele can still be rare in a population",
+       "A dominant allele only shows up in boys and men",
+       "A dominant allele needs two copies before it shows"
+      ],
+      "ans": 1,
+      "hint": "Dominant is about one copy being enough, not about how many people have it.",
+      "steps": [
+       "Dominant means one copy is enough for the trait to show.",
+       "How common an allele is depends on how many people carry it, a different question.",
+       "Polydactyly is dominant and uncommon, so dominant does not mean common."
+      ],
+      "ex": {
+       "main": "**A dominant allele can still be rare in a population.** Dominance is about Bb, not about how many people carry the allele."
+      }
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q4 — If a woman with type O blood has children with a man with type AB blood, what blood types are possible for their children?",
+     "opts": [
+      "Type AB",
+      "Types A and B",
+      "Types O and AB",
+      "Any type"
+     ],
+     "ans": 1,
+     "hint": "Type O is OO. Type AB is AB. What can each pass on?",
+     "steps": [
+      "A type O mother must be OO, so she always passes on O.",
+      "A type AB father passes on either A or B.",
+      "The children are AO or BO.",
+      "AO is type A and BO is type B, so the possible types are A and B."
+     ],
+     "ex": {
+      "main": "**Types A and B.** OO × AB gives AO and BO only. No child can be O (no second O from the father) or AB (no second letter from the mother).",
+      "tip": "Write each parent as two letters before you cross."
+     },
+     "variant": {
+      "q": "Two parents both have type AB blood. Which blood types are possible for their children?",
+      "opts": [
+       "Type AB only",
+       "Types A, AB and B",
+       "Types A and B only",
+       "Any type, including O"
+      ],
+      "ans": 1,
+      "hint": "Each parent can pass on A or B.",
+      "steps": [
+       "Each parent is AB, so each passes on A or B.",
+       "The four boxes are AA, AB, AB and BB.",
+       "AA is type A, AB is type AB, BB is type B; there is no O to pass on.",
+       "So the children can be A, AB or B."
+      ],
+      "ex": {
+       "main": "**Types A, AB and B.** In a 1 : 2 : 1 ratio; no child can be O, because neither parent carries O."
+      },
+      "graph": {
+       "table": {
+        "head": [
+         "",
+         "A",
+         "B"
+        ],
+        "rows": [
+         [
+          "A",
+          "?",
+          "?"
+         ],
+         [
+          "B",
+          "?",
+          "?"
+         ]
+        ],
+        "rowHead": true,
+        "title": "AB × AB: fill it in"
+       }
+      }
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "A",
+        "B"
+       ],
+       "rows": [
+        [
+         "O",
+         "?",
+         "?"
+        ],
+        [
+         "O",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Type O mother × type AB father: fill it in"
+      }
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q5 — A trait that is controlled by multiple different genes is said to be",
+     "opts": [
+      "Incompletely dominant",
+      "Codominant",
+      "Dominant",
+      "Polygenic"
+     ],
+     "ans": 3,
+     "hint": "Poly- means many.",
+     "steps": [
+      "The trait depends on several genes, not one gene with two alleles.",
+      "Incomplete dominance, codominance and dominance all describe two alleles of ONE gene.",
+      "Many genes adding up is called polygenic."
+     ],
+     "ex": {
+      "main": "**Polygenic.** Poly = many, genic = genes. Height and skin color are polygenic, which is why they come in a smooth range.",
+      "tip": "One gene: dominant, codominant or incomplete. Many genes: polygenic."
+     },
+     "variant": {
+      "q": "Human eye color comes in many shades because several different genes each add to it. Which term describes a trait like this?",
+      "opts": [
+       "Codominant",
+       "Polygenic",
+       "Sex-linked",
+       "Recessive"
+      ],
+      "ans": 1,
+      "hint": "Count the genes involved.",
+      "steps": [
+       "The trait is shaped by several genes at once.",
+       "Codominant and recessive describe the alleles of one gene; sex-linked means on the X or Y.",
+       "A trait built from many genes is polygenic."
+      ],
+      "ex": {
+       "main": "**Polygenic.** Many genes each nudge the trait, so it varies smoothly instead of falling into two or three neat groups."
+      }
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q6 — Chromosome number 9 is an example of a(n)",
+     "opts": [
+      "Autosome",
+      "Sex chromosome",
+      "Gene",
+      "Allele"
+     ],
+     "ans": 0,
+     "hint": "Which chromosomes are numbered 1 to 22?",
+     "steps": [
+      "A human karyotype has 23 pairs of chromosomes.",
+      "Pairs 1 to 22 are the same in males and females and are called autosomes.",
+      "Pair 23 is the sex chromosomes, X and Y.",
+      "Chromosome 9 is one of the numbered pairs, so it is an autosome."
+     ],
+     "ex": {
+      "main": "**Autosome.** Chromosomes 1 to 22 are autosomes; only the X and Y are sex chromosomes. A gene and an allele are pieces of a chromosome, not whole ones.",
+      "tip": "Numbered means autosome; lettered (X, Y) means sex chromosome."
+     },
+     "variant": {
+      "q": "A human karyotype shows 22 pairs that look the same in males and females, plus one pair that differs. What are the 22 matching pairs called?",
+      "opts": [
+       "Sex chromosomes",
+       "Autosomes",
+       "Alleles",
+       "Genes"
+      ],
+      "ans": 1,
+      "hint": "They are numbered 1 to 22.",
+      "steps": [
+       "The one pair that differs is the X and Y, the sex chromosomes.",
+       "Alleles and genes are much smaller than whole chromosomes.",
+       "The 22 numbered pairs are the autosomes."
+      ],
+      "ex": {
+       "main": "**Autosomes.** Every chromosome that is not an X or a Y is an autosome."
+      }
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q7 — Colorblindness is an X-linked recessive trait. What is the probability of a colorblind female and a normal-vision male having a colorblind child?",
+     "opts": [
+      "0%",
+      "25%",
+      "50%",
+      "100%"
+     ],
+     "ans": 2,
+     "hint": "A colorblind female must be XⁿXⁿ. Which children get her Xⁿ and nothing to hide it?",
+     "steps": [
+      "A colorblind female has two recessive X's: XⁿXⁿ.",
+      "A normal-vision male is XᴺY.",
+      "Every daughter gets Xⁿ from her mother and Xᴺ from her father: XᴺXⁿ, a carrier with normal vision.",
+      "Every son gets Xⁿ from his mother and Y from his father: XⁿY, colorblind.",
+      "Two of the four boxes (both sons) are colorblind: 50%."
+     ],
+     "ex": {
+      "main": "**50%.** XⁿXⁿ × XᴺY gives XᴺXⁿ, XᴺXⁿ, XⁿY, XⁿY. Every son is colorblind and no daughter is, so half of the children are.",
+      "tip": "In an X-linked cross, read the sons and daughters separately, then add them up."
+     },
+     "variant": {
+      "q": "Hemophilia is an X-linked recessive trait. A woman with hemophilia (XʰXʰ) and a man without it (XᴴY) have children. What percentage of their DAUGHTERS are expected to be carriers?",
+      "opts": [
+       "0%",
+       "25%",
+       "50%",
+       "100%"
+      ],
+      "ans": 3,
+      "hint": "Every daughter gets one X from each parent.",
+      "steps": [
+       "Each daughter gets Xʰ from her mother, since that is all the mother has.",
+       "Each daughter gets Xᴴ from her father.",
+       "So every daughter is XᴴXʰ: no hemophilia, but a carrier.",
+       "That is 100% of the daughters."
+      ],
+      "ex": {
+       "main": "**100%.** Every daughter is XᴴXʰ, a carrier. (Every son is XʰY and has hemophilia.)"
+      },
+      "graph": {
+       "table": {
+        "head": [
+         "",
+         "Xᴴ",
+         "Y"
+        ],
+        "rows": [
+         [
+          "Xʰ",
+          "?",
+          "?"
+         ],
+         [
+          "Xʰ",
+          "?",
+          "?"
+         ]
+        ],
+        "rowHead": true,
+        "title": "XʰXʰ mother × XᴴY father: fill it in"
+       }
+      }
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "Xᴺ",
+        "Y"
+       ],
+       "rows": [
+        [
+         "Xⁿ",
+         "?",
+         "?"
+        ],
+        [
+         "Xⁿ",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Colorblind mother × normal father: fill it in",
+       "note": "N = normal vision, n = colorblind"
+      }
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q8 — Hemophilia is a recessive X-linked trait. Which phenotypes are possible for the children of a woman who doesn’t have hemophilia, but whose mother did, and a man without hemophilia?",
+     "opts": [
+      "Females with and without hemophilia, males with and without hemophilia",
+      "Females with hemophilia, males without hemophilia",
+      "Females without hemophilia, males with and without hemophilia",
+      "Females without hemophilia, males with hemophilia"
+     ],
+     "ans": 2,
+     "hint": "Her mother had hemophilia (XʰXʰ). Which X did she have to pass on?",
+     "steps": [
+      "A mother with hemophilia is XʰXʰ, so she gave her daughter an Xʰ.",
+      "That daughter does not have hemophilia, so her other X is Xᴴ: she is XᴴXʰ, a carrier.",
+      "The man without hemophilia is XᴴY, so every daughter gets his Xᴴ and none can have hemophilia.",
+      "Sons get Y from him and either Xᴴ or Xʰ from her, so a son can go either way.",
+      "Females without hemophilia, males with and without it."
+     ],
+     "ex": {
+      "main": "**Females without hemophilia, males with and without hemophilia.** XᴴXʰ × XᴴY gives XᴴXᴴ, XᴴXʰ, XᴴY, XʰY. The father's Xᴴ protects every daughter.",
+      "tip": "The grandmother tells you the mother's genotype; that is the whole trick."
+     },
+     "variant": {
+      "q": "Colorblindness is X-linked recessive. A colorblind man (XⁿY) and a woman with two normal-vision alleles (XᴺXᴺ) have children. Which phenotypes are possible?",
+      "opts": [
+       "Every child has normal vision",
+       "Colorblind daughters and normal sons",
+       "Normal daughters and colorblind sons",
+       "Some colorblind children of each sex"
+      ],
+      "ans": 0,
+      "hint": "Every child gets an Xᴺ from the mother.",
+      "steps": [
+       "The mother can only pass on Xᴺ.",
+       "Daughters are XᴺXⁿ: normal vision, carriers.",
+       "Sons are XᴺY: normal vision, since their only X came from their mother.",
+       "So every child has normal vision."
+      ],
+      "ex": {
+       "main": "**Every child has normal vision.** The daughters carry the father's Xⁿ but have their mother's Xᴺ to hide it; the sons get no X from him at all."
+      },
+      "graph": {
+       "table": {
+        "head": [
+         "",
+         "Xⁿ",
+         "Y"
+        ],
+        "rows": [
+         [
+          "Xᴺ",
+          "?",
+          "?"
+         ],
+         [
+          "Xᴺ",
+          "?",
+          "?"
+         ]
+        ],
+        "rowHead": true,
+        "title": "XᴺXᴺ mother × XⁿY father: fill it in"
+       }
+      }
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "Xᴴ",
+        "Y"
+       ],
+       "rows": [
+        [
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "?",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Mother (work out her alleles) × XᴴY father",
+       "note": "H = no hemophilia, h = hemophilia"
+      }
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q9 — Snapdragons are a species of flower where petal color is an incomplete dominant trait controlled by a single gene. There is an allele for red pigment (R) and an allele for no pigment (r). What percentage of offspring are likely to have pink flowers from a parent with pink flowers and a parent with red flowers?",
+     "opts": [
+      "0%",
+      "25%",
+      "50%",
+      "100%"
+     ],
+     "ans": 2,
+     "hint": "In incomplete dominance, pink is the blend: Rr.",
+     "steps": [
+      "Red is RR, pink is the blend Rr, and white is rr.",
+      "Pink × red is Rr × RR.",
+      "The boxes are RR, RR, Rr, Rr.",
+      "Two of four are Rr, pink: 50%."
+     ],
+     "ex": {
+      "main": "**50%.** Rr × RR gives two RR (red) and two Rr (pink). With incomplete dominance the heterozygote is its own in-between look.",
+      "tip": "Incomplete dominance: write the blend as the heterozygote, then count it like any other genotype."
+     },
+     "variant": {
+      "q": "In four-o'clock flowers, red (R) and no-pigment (r) alleles show incomplete dominance, so Rr is pink. Two pink plants are crossed. What percentage of the offspring are expected to be white?",
+      "opts": [
+       "0%",
+       "25%",
+       "50%",
+       "75%"
+      ],
+      "ans": 1,
+      "hint": "White has no red pigment allele at all.",
+      "steps": [
+       "Pink × pink is Rr × Rr.",
+       "The boxes are RR (red), Rr, Rr (pink) and rr (white).",
+       "One box of four is white: 25%."
+      ],
+      "ex": {
+       "main": "**25%.** Pink × pink gives 1 red : 2 pink : 1 white, so a quarter are white."
+      },
+      "graph": {
+       "table": {
+        "head": [
+         "",
+         "R",
+         "r"
+        ],
+        "rows": [
+         [
+          "R",
+          "?",
+          "?"
+         ],
+         [
+          "r",
+          "?",
+          "?"
+         ]
+        ],
+        "rowHead": true,
+        "title": "Pink × pink: fill it in"
+       }
+      }
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "R",
+        "R"
+       ],
+       "rows": [
+        [
+         "R",
+         "?",
+         "?"
+        ],
+        [
+         "r",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Red parent (across) × pink parent (down): fill it in"
+      }
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q10 — Which of the following is a phenotype?",
+     "opts": [
+      "Rr",
+      "Brown hair",
+      "Homozygous dominant",
+      "R"
+     ],
+     "ans": 1,
+     "hint": "Which option could you see by looking at someone?",
+     "steps": [
+      "Rr is a genotype, the pair of letters.",
+      "Homozygous dominant describes a genotype (RR).",
+      "R is one allele.",
+      "Brown hair is something you can observe, so it is the phenotype."
+     ],
+     "ex": {
+      "main": "**Brown hair.** It is the observable trait. The rest are ways of writing the genes behind it.",
+      "tip": "Letters or \"-zygous\" words describe genotypes; a description of the look is a phenotype."
+     },
+     "variant": {
+      "q": "Which of these describes a phenotype rather than a genotype?",
+      "opts": [
+       "Tt",
+       "Heterozygous",
+       "Curly hair",
+       "t"
+      ],
+      "ans": 2,
+      "hint": "Look for the option you could see.",
+      "steps": [
+       "Tt is a genotype and t is a single allele.",
+       "Heterozygous describes a genotype, two different alleles.",
+       "Curly hair is what you can observe, so it is the phenotype."
+      ],
+      "ex": {
+       "main": "**Curly hair.** The only observable trait in the list."
+      }
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q11 — In dogs, ear floppiness has two co-dominant alleles. Which genotypes are possible?",
+     "opts": [
+      "ff, Ff, FF",
+      "fp, Fp, Pf, PF",
+      "FF, FP, PP",
+      "pp, Pp, PP"
+     ],
+     "ans": 2,
+     "hint": "In codominance, neither allele is recessive, so neither gets a lowercase letter.",
+     "steps": [
+      "Codominant alleles both show in full, so both are written with capital letters.",
+      "Call them F (floppy) and P (pointed).",
+      "The possible pairs are FF, FP and PP; FP and PF are the same genotype.",
+      "So the answer is FF, FP, PP."
+     ],
+     "ex": {
+      "main": "**FF, FP, PP.** Two different capitals mark codominant alleles; a lowercase letter would claim one is recessive.",
+      "tip": "Two different capital letters is the code for codominance."
+     },
+     "variant": {
+      "q": "In a flower, red (R) and white (W) alleles are codominant. Which list gives every possible genotype?",
+      "opts": [
+       "RR, Rr, rr",
+       "RR, RW, WW",
+       "rw, Rw, RW",
+       "RW only"
+      ],
+      "ans": 1,
+      "hint": "Codominant alleles both get capitals.",
+      "steps": [
+       "Both alleles show in full, so neither is written lowercase.",
+       "The pairs are RR, RW and WW (WR is the same as RW).",
+       "So every genotype is RR, RW or WW."
+      ],
+      "ex": {
+       "main": "**RR, RW, WW.** Three genotypes, three looks: red, red-and-white, white."
+      }
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q12 — A type A parent has children with a type B parent. What blood types are possible in their children, and in what ratio if the parents are both assumed to be heterozygous?",
+     "opts": [
+      "25% type A, 50% type AB, 25% type B",
+      "50% type A, 50% type B",
+      "50% type AB, 50% type O",
+      "25% of each type"
+     ],
+     "ans": 3,
+     "hint": "Heterozygous type A is AO; heterozygous type B is BO.",
+     "steps": [
+      "A heterozygous type A parent is AO; a heterozygous type B parent is BO.",
+      "Cross them: AB, AO, BO and OO.",
+      "AB is type AB, AO is type A, BO is type B, OO is type O.",
+      "Each type fills one box of four: 25% of each type."
+     ],
+     "ex": {
+      "main": "**25% of each type.** AO × BO gives AB, AO, BO, OO, one of each blood type.",
+      "tip": "Two heterozygous blood parents can have a child of any type."
+     },
+     "variant": {
+      "q": "A heterozygous type A parent (AO) has children with a type O parent (OO). Which blood types are possible, and in what ratio?",
+      "opts": [
+       "100% type A",
+       "50% type A, 50% type O",
+       "25% of each type",
+       "75% type A, 25% type O"
+      ],
+      "ans": 1,
+      "hint": "The type O parent only passes on O.",
+      "steps": [
+       "The type A parent passes on A or O; the type O parent passes on O.",
+       "The boxes are AO, AO, OO, OO.",
+       "AO is type A and OO is type O, two boxes each.",
+       "50% type A, 50% type O."
+      ],
+      "ex": {
+       "main": "**50% type A, 50% type O.** Half the boxes are AO and half are OO."
+      },
+      "graph": {
+       "table": {
+        "head": [
+         "",
+         "O",
+         "O"
+        ],
+        "rows": [
+         [
+          "A",
+          "?",
+          "?"
+         ],
+         [
+          "O",
+          "?",
+          "?"
+         ]
+        ],
+        "rowHead": true,
+        "title": "AO × OO: fill it in"
+       }
+      }
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "A",
+        "O"
+       ],
+       "rows": [
+        [
+         "B",
+         "?",
+         "?"
+        ],
+        [
+         "O",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Type A (AO) × type B (BO): fill it in"
+      }
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q13 — Which of the following is a dominant allele?",
+     "opts": [
+      "r",
+      "R",
+      "Blue eyes",
+      "Rr"
+     ],
+     "ans": 1,
+     "hint": "One letter is one allele; the capital is dominant.",
+     "steps": [
+      "An allele is written as a single letter.",
+      "Rr is two letters, a genotype; blue eyes is a phenotype.",
+      "Of r and R, the capital R is dominant."
+     ],
+     "ex": {
+      "main": "**R.** A single capital letter is a dominant allele; the lowercase r is recessive.",
+      "tip": "One letter = allele; two letters = genotype."
+     },
+     "variant": {
+      "q": "Which of the following is a recessive allele?",
+      "opts": [
+       "t",
+       "T",
+       "Tt",
+       "Tall stems"
+      ],
+      "ans": 0,
+      "hint": "One lowercase letter.",
+      "steps": [
+       "A single letter is one allele.",
+       "Tt is a genotype and \"tall stems\" is a phenotype.",
+       "The lowercase t is the recessive allele."
+      ],
+      "ex": {
+       "main": "**t.** Lowercase marks the recessive allele; T is dominant."
+      }
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q14 — Having a widow’s peak is a dominant trait. What is the probability that someone with a flat hair line and someone who is a carrier have a child with a widow’s peak?",
+     "opts": [
+      "0%",
+      "25%",
+      "50%",
+      "100%"
+     ],
+     "ans": 2,
+     "hint": "Flat hairline is recessive, so ww. A \"carrier\" here means heterozygous: Ww.",
+     "steps": [
+      "A flat hairline is the recessive trait, so that parent is ww.",
+      "The carrier is heterozygous, Ww (and has a widow's peak, since W is dominant).",
+      "The boxes are Ww, Ww, ww, ww.",
+      "The two Ww boxes have a widow's peak: 50%."
+     ],
+     "ex": {
+      "main": "**50%.** ww × Ww gives two Ww (widow's peak) and two ww (flat). Half the children are expected to have a widow's peak.",
+      "tip": "For a dominant trait, a \"carrier\" is a heterozygote, and it shows the trait."
+     },
+     "variant": {
+      "q": "In mice, black fur (B) is dominant over white fur (b). A white mouse is crossed with a homozygous black mouse. What percentage of the offspring are expected to be black?",
+      "opts": [
+       "0%",
+       "25%",
+       "50%",
+       "100%"
+      ],
+      "ans": 3,
+      "hint": "Homozygous black is BB, so every baby gets a B.",
+      "steps": [
+       "White is recessive, so the white mouse is bb.",
+       "Homozygous black is BB.",
+       "Every box is Bb, which has a B and so is black.",
+       "Four of four boxes: 100%."
+      ],
+      "ex": {
+       "main": "**100%.** bb × BB gives Bb in every box, and every Bb mouse is black."
+      },
+      "graph": {
+       "table": {
+        "head": [
+         "",
+         "B",
+         "B"
+        ],
+        "rows": [
+         [
+          "b",
+          "?",
+          "?"
+         ],
+         [
+          "b",
+          "?",
+          "?"
+         ]
+        ],
+        "rowHead": true,
+        "title": "bb × BB: fill it in"
+       }
+      }
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "W",
+        "w"
+       ],
+       "rows": [
+        [
+         "w",
+         "?",
+         "?"
+        ],
+        [
+         "w",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Carrier (across) × flat hairline (down): fill it in"
+      }
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Q15 — Which word describes a version of a gene?",
+     "opts": [
+      "Allele",
+      "Trait",
+      "Karyotype",
+      "Phenotype"
+     ],
+     "ans": 0,
+     "hint": "You carry two of these for every gene.",
+     "steps": [
+      "A gene is a stretch of DNA for one characteristic.",
+      "Different versions of that gene are its alleles.",
+      "A trait and a phenotype are the look; a karyotype is a picture of all the chromosomes.",
+      "So a version of a gene is an allele."
+     ],
+     "ex": {
+      "main": "**Allele.** B and b are two alleles of the same fur-color gene.",
+      "tip": "Alleles are alternatives."
+     },
+     "variant": {
+      "q": "In a genotype such as Bb, what is each letter called?",
+      "opts": [
+       "A phenotype",
+       "An allele",
+       "A karyotype",
+       "A chromosome"
+      ],
+      "ans": 1,
+      "hint": "Each letter is one version of the gene.",
+      "steps": [
+       "Bb is the genotype: two letters.",
+       "Each letter is one version of the gene, inherited from one parent.",
+       "One version of a gene is an allele."
+      ],
+      "ex": {
+       "main": "**An allele.** Bb is two alleles; together they make the genotype."
+      }
+     }
+    }
+   ]
+  }
+ }
+}

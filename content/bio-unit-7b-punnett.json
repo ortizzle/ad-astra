@@ -1,0 +1,1352 @@
+{
+ "v": 4,
+ "records": {
+  "unit-bio-u7b": {
+   "id": "unit-bio-u7b",
+   "type": "unit",
+   "updatedAt": 1796223431401,
+   "classId": "bio",
+   "quarter": 2,
+   "title": "Biology 8 · Unit 7-2: Punnett Square Practice",
+   "srcName": "Genetics practice worksheet (Biology 8 · Unit 7, Drive)",
+   "source": "source",
+   "summary": {
+    "text": "Punnett squares beyond one gene: averaging when a parent's genotype is uncertain, the test cross, dihybrid crosses and the 9 : 3 : 3 : 1 ratio, the sex-determination square, X-linked carriers, blood-type crosses and blood donation, and the law of segregation.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Once you can fill a four-box square, a 16-box one is the same move done twice. These are the crosses the practice worksheet asks about, worked with fresh examples so the square becomes automatic.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Work a dihybrid cross and find the 9 : 3 : 3 : 1 ratio.",
+     "from": "source"
+    },
+    {
+     "text": "Average two squares when a parent's genotype is uncertain.",
+     "from": "source"
+    },
+    {
+     "text": "Use a test cross to tell BB from Bb.",
+     "from": "added"
+    },
+    {
+     "text": "Show that the father's gamete decides a baby's sex.",
+     "from": "source"
+    },
+    {
+     "text": "Say which blood types can safely be given to which.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from her Biology Unit 7 folder: the class's genetics practice worksheet, which came in the substitute plan for the 11/6 class (the cover sheet for the substitute was not used). The worksheet practises Punnett squares Unit 7-1 does not cover: a parent whose genotype is uncertain, dihybrid crosses (two genes at once, a 16-box square), who decides a baby's sex, blood donation, the law of segregation, and the exception to independent assortment. This unit teaches those.\n\nThe cards use squares and charts throughout; quiz questions use fresh crosses (tomatoes, guinea pigs, mice, a rare X-linked night blindness), and none of the worksheet's own crosses is graded. Every percentage and ratio was worked out by crossing the alleles in the builder. Questions show blank squares only, never the answer.\n\nThree things the worksheet asks but does not answer are tagged as study suggestions: who can give blood to whom, why a mismatched transfusion is dangerous, and linked genes as the exception to independent assortment. One worksheet line reads 'A person with AB blood type can donate blood from someone with B blood type', which mixes donate and receive, so it is not graded; the card on donors covers both directions. The worksheet writes blood genotypes as AO and BO while the lecture deck writes Iᴬi and Iᴮi; a card shows they are the same. This was read for its questions only.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Look at each card's square and say the ratio out loud before you flip. Then sketch every square on paper before you answer.",
+    "minutes": 25,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "The six one-gene crosses",
+     "def": "**Every one-gene cross with complete dominance is one of six, and only Aa × Aa and Aa × aa can give the recessive look.**\n• A cross with an AA parent always gives 100% dominant\n• Count boxes for genotypes, then group them for looks",
+     "hint": "An AA parent hides everything.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Boxes out of 4",
+       "head": [
+        "Cross",
+        "AA : Aa : aa",
+        "Dominant"
+       ],
+       "rows": [
+        [
+         "AA × AA",
+         "4 : 0 : 0",
+         "100%"
+        ],
+        [
+         "AA × Aa",
+         "2 : 2 : 0",
+         "100%"
+        ],
+        [
+         "AA × aa",
+         "0 : 4 : 0",
+         "100%"
+        ],
+        [
+         "Aa × AA",
+         "2 : 2 : 0",
+         "100%"
+        ],
+        [
+         "Aa × Aa",
+         "1 : 2 : 1",
+         "75%"
+        ],
+        [
+         "Aa × aa",
+         "0 : 2 : 2",
+         "50%"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         4,
+         2
+        ],
+        [
+         5,
+         2
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "id": "c1",
+     "term": "You cannot always read a genotype from a look",
+     "def": "**A dominant look can come from two genotypes (BB or Bb), so the look alone does not tell you which.**\n• A recessive look always tells you: it must be bb\n• A test cross with a bb partner can tell them apart",
+     "hint": "Recessive look = certain; dominant look = BB or Bb.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Black fur (B) is dominant",
+       "head": [
+        "Look",
+        "Possible genotypes"
+       ],
+       "rows": [
+        [
+         "Black",
+         "BB or Bb"
+        ],
+        [
+         "White",
+         "bb only"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "id": "c2",
+     "term": "The test cross",
+     "def": "**Cross the unknown dominant-looking parent with a homozygous recessive one: any recessive offspring proves it is heterozygous.**\n• BB × bb: every baby shows the dominant trait\n• Bb × bb: about half show the recessive trait",
+     "hint": "One recessive baby settles it.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "b",
+        "b"
+       ],
+       "rows": [
+        [
+         "B",
+         "Bb",
+         "Bb"
+        ],
+        [
+         "b",
+         "bb",
+         "bb"
+        ]
+       ],
+       "rowHead": true,
+       "title": "If the black parent is Bb (× bb)",
+       "hl": [
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "note": "2 black : 2 white; a BB parent would give 4 black"
+      }
+     }
+    },
+    {
+     "id": "c3",
+     "term": "When a parent could be either genotype",
+     "def": "**Work a square for each possible genotype, then average the answers when both are equally likely.**\n• Tall (TT or Tt) × short (tt): 100% tall if TT, 50% if Tt\n• Equally likely, so the overall chance is (100% + 50%) ÷ 2 = 75%",
+     "hint": "Two squares, then the average.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Tall parent × short parent",
+       "head": [
+        "If the tall parent is",
+        "Chance of a tall child"
+       ],
+       "rows": [
+        [
+         "TT",
+         "100%"
+        ],
+        [
+         "Tt",
+         "50%"
+        ],
+        [
+         "Equally likely: average",
+         "75%"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         2,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "id": "c4",
+     "term": "Dihybrid cross",
+     "def": "**A cross that follows two genes at once, so each parent's gametes carry one allele of EACH gene.**\n• A parent who is heterozygous for both genes makes four kinds of gamete\n• Four gametes across × four down = a 16-box square",
+     "hint": "Di = two genes.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Making gametes for two genes",
+     "def": "**Take one letter from each gene, in every combination: PpCc makes PC, Pc, pC and pc.**\n• Like FOIL: first, outer, inner, last\n• A gamete never carries both letters of one gene",
+     "hint": "One P-letter and one C-letter per gamete.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Gametes from PpCc",
+       "head": [
+        "P allele",
+        "C allele",
+        "Gamete"
+       ],
+       "rows": [
+        [
+         "P",
+         "C",
+         "PC"
+        ],
+        [
+         "P",
+         "c",
+         "Pc"
+        ],
+        [
+         "p",
+         "C",
+         "pC"
+        ],
+        [
+         "p",
+         "c",
+         "pc"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c6",
+     "term": "The 9 : 3 : 3 : 1 ratio",
+     "def": "**Two parents heterozygous for both genes give 9 with both dominant traits, 3 and 3 with one of each, and 1 with both recessive.**\n• In tomatoes, purple stem (P) and cut leaves (C) are dominant\n• Each gene alone is 3 : 1, so multiply: ¾ × ¾ = 9/16, down to ¼ × ¼ = 1/16 for ppcc",
+     "hint": "9 + 3 + 3 + 1 = 16 boxes.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "PpCc × PpCc tomatoes, gene by gene",
+       "head": [
+        "",
+        "Cut (¾)",
+        "Potato (¼)"
+       ],
+       "rows": [
+        [
+         "Purple (¾)",
+         "9/16",
+         "3/16"
+        ],
+        [
+         "Green (¼)",
+         "3/16",
+         "1/16"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         1,
+         2
+        ]
+       ],
+       "note": "Each cell is a share of the 16-box square: 9 : 3 : 3 : 1"
+      }
+     }
+    },
+    {
+     "id": "c7",
+     "term": "A dihybrid ratio as real numbers",
+     "def": "**Multiply each part of 9 : 3 : 3 : 1 by the total ÷ 16 to predict real counts.**\n• Out of 160 seedlings: 90, 30, 30 and 10\n• Real counts wobble around the prediction; bigger samples land closer",
+     "hint": "160 ÷ 16 = 10 per box.",
+     "from": "added",
+     "graph": {
+      "w": [
+       0,
+       5,
+       0,
+       110
+      ],
+      "gx": 1,
+      "gy": 20,
+      "xl": "Expected seedlings out of 160",
+      "yl": "Seedlings",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.6799999999999999,
+          0
+         ],
+         [
+          0.6799999999999999,
+          90
+         ],
+         [
+          1.32,
+          90
+         ],
+         [
+          1.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          1.68,
+          0
+         ],
+         [
+          1.68,
+          30
+         ],
+         [
+          2.32,
+          30
+         ],
+         [
+          2.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          2.68,
+          0
+         ],
+         [
+          2.68,
+          30
+         ],
+         [
+          3.32,
+          30
+         ],
+         [
+          3.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          3.68,
+          0
+         ],
+         [
+          3.68,
+          10
+         ],
+         [
+          4.32,
+          10
+         ],
+         [
+          4.32,
+          0
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 1,
+        "y": 90,
+        "label": "purple, cut 90",
+        "pos": "ne"
+       },
+       {
+        "x": 2,
+        "y": 30,
+        "label": "purple, potato 30",
+        "pos": "ne"
+       },
+       {
+        "x": 3,
+        "y": 30,
+        "label": "green, cut 30",
+        "pos": "ne"
+       },
+       {
+        "x": 4,
+        "y": 10,
+        "label": "green, potato 10",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c8",
+     "term": "A dihybrid example: TTGG × ttgg",
+     "def": "**When each parent is homozygous for both genes, every box is the same: all TtGg.**\n• TTGG can only make TG gametes; ttgg can only make tg\n• So all 16 offspring are tall and green",
+     "hint": "Homozygous parents make one kind of gamete.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "TG"
+       ],
+       "rows": [
+        [
+         "tg",
+         "TtGg"
+        ]
+       ],
+       "rowHead": true,
+       "title": "TTGG × ttgg peas (one kind of gamete each)",
+       "note": "All 16 boxes of the full square read TtGg: 16 tall/green"
+      }
+     }
+    },
+    {
+     "id": "c9",
+     "term": "Independent assortment, and its exception",
+     "def": "**Genes on different chromosomes are inherited independently; genes very close together on the same chromosome are linked and tend to be inherited together.**\n• Independent assortment is why a dihybrid cross gives 9 : 3 : 3 : 1\n• Linked genes break that ratio: the parents' combinations show up more often",
+     "hint": "Neighbors on one chromosome travel together.",
+     "from": "added"
+    },
+    {
+     "id": "c10",
+     "term": "Law of segregation",
+     "def": "**Each parent passes on one copy of each chromosome, so a child has two copies of each in its body (somatic) cells.**\n• The two alleles of a gene separate when gametes form in meiosis",
+     "hint": "One from Mom, one from Dad, two in every body cell.",
+     "from": "source"
+    },
+    {
+     "id": "c11",
+     "term": "Who decides a baby's sex",
+     "def": "**The mother always passes on an X; the father passes on an X or a Y, so the father's sperm decides the sex.**\n• XX × XY gives 2 XX : 2 XY, so every child has a 50% chance of each",
+     "hint": "Only the father has a Y to give.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "X",
+        "Y"
+       ],
+       "rows": [
+        [
+         "X",
+         "XX",
+         "XY"
+        ],
+        [
+         "X",
+         "XX",
+         "XY"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Mother (XX) × father (XY)",
+       "hl": [
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "note": "2 girls (XX) : 2 boys (XY, pink)"
+      }
+     }
+    },
+    {
+     "id": "c12",
+     "term": "Who can give blood to whom",
+     "def": "**A person can receive blood that carries no A or B marker their own blood lacks.**\n• Type O has no markers, so it can go to anyone (the universal donor)\n• Type AB has both, so it can receive from anyone (the universal recipient)",
+     "hint": "O gives to all; AB takes from all.",
+     "from": "added",
+     "graph": {
+      "table": {
+       "title": "Safe donors for each recipient",
+       "head": [
+        "Recipient",
+        "Can receive from"
+       ],
+       "rows": [
+        [
+         "A",
+         "A, O"
+        ],
+        [
+         "B",
+         "B, O"
+        ],
+        [
+         "AB",
+         "A, B, AB, O"
+        ],
+        [
+         "O",
+         "O"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         3,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "id": "c13",
+     "term": "Blood notation two ways",
+     "def": "**AO means the same as Iᴬi: one A allele and one O allele, which is type A.**\n• The practice sheet writes AO and BO; the lecture deck writes Iᴬi and Iᴮi\n• Both say which two alleles a person carries",
+     "hint": "O is the same allele as i.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "The same genotypes, two ways",
+       "head": [
+        "Sheet",
+        "Deck",
+        "Type"
+       ],
+       "rows": [
+        [
+         "AA",
+         "IᴬIᴬ",
+         "A"
+        ],
+        [
+         "AO",
+         "Iᴬi",
+         "A"
+        ],
+        [
+         "BO",
+         "Iᴮi",
+         "B"
+        ],
+        [
+         "AB",
+         "IᴬIᴮ",
+         "AB"
+        ],
+        [
+         "OO",
+         "ii",
+         "O"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In pea plants, round seeds (R) and yellow seeds (Y) are dominant. Which four gametes can a plant with the genotype RrYy make?",
+     "opts": [
+      "RY, Ry, rY, ry",
+      "Rr, Yy, RY, ry",
+      "RR, rr, YY, yy",
+      "RY and ry only"
+     ],
+     "ans": 0,
+     "hint": "Each gamete gets ONE letter for seed shape and ONE for color.",
+     "steps": [
+      "A gamete carries one allele of each gene.",
+      "For shape it gets R or r; for color it gets Y or y.",
+      "Every combination: RY, Ry, rY, ry.",
+      "Rr or YY would be two letters of one gene, which a gamete never has."
+     ],
+     "ex": {
+      "main": "**RY, Ry, rY, ry.** One allele of each gene, in all four combinations.",
+      "tip": "FOIL the two genes."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A guinea pig has black fur, and black (B) is dominant over white (b). What can you say about its genotype from its look alone?",
+     "opts": [
+      "It must be BB, as it looks black",
+      "It could be BB or Bb",
+      "It must be Bb, the commoner one",
+      "It must be bb, the hidden one"
+     ],
+     "ans": 1,
+     "hint": "Which genotypes give black fur?",
+     "steps": [
+      "Black is dominant, so any genotype with a B is black.",
+      "BB and Bb both have a B.",
+      "So the look cannot tell them apart: it could be BB or Bb."
+     ],
+     "ex": {
+      "main": "**It could be BB or Bb.** A dominant look hides whether a recessive allele is underneath.",
+      "tip": "Only a recessive look tells you the genotype for certain."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which statement describes linked genes?",
+     "opts": [
+      "Genes on different chromosomes that sort independently",
+      "Two alleles of one gene that blend to make an in-between look",
+      "Genes close together on one chromosome, often inherited together",
+      "Genes found only on the Y chromosome, passed father to son"
+     ],
+     "ans": 2,
+     "hint": "Linked = travel together.",
+     "steps": [
+      "Independent assortment works because genes on different chromosomes sort separately.",
+      "Genes close together on the same chromosome usually end up in the same gamete.",
+      "They are inherited together, so they are called linked.",
+      "That makes linked genes the exception to independent assortment."
+     ],
+     "ex": {
+      "main": "**Genes close together on one chromosome, often inherited together.** Because they sit side by side, they rarely get separated in meiosis.",
+      "tip": "Linked genes are the exception to independent assortment."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which blood type can be given to a patient of ANY blood type?",
+     "opts": [
+      "Type A",
+      "Type B",
+      "Type AB",
+      "Type O"
+     ],
+     "ans": 3,
+     "hint": "Which type carries no A or B marker?",
+     "steps": [
+      "Blood is safe if it carries no marker the patient's own blood lacks.",
+      "Type O carries neither the A nor the B marker.",
+      "So type O can go to any patient: it is the universal donor."
+     ],
+     "ex": {
+      "main": "**Type O.** With no A or B marker, it gives a patient's body nothing to attack.",
+      "tip": "O gives to all; AB receives from all."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In humans, which parent's gamete decides whether a baby is a boy or a girl?",
+     "opts": [
+      "The father's, since sperm carry an X or a Y",
+      "The mother's, since eggs carry an X or a Y",
+      "Both parents' equally, one sex chromosome each",
+      "Neither: it depends on the autosomes"
+     ],
+     "ans": 0,
+     "hint": "Who has a Y to give?",
+     "steps": [
+      "The mother is XX, so every egg carries an X.",
+      "The father is XY, so half his sperm carry an X and half a Y.",
+      "An X sperm makes a girl (XX) and a Y sperm makes a boy (XY).",
+      "So the father's sperm decides."
+     ],
+     "ex": {
+      "main": "**The father's, since sperm carry an X or a Y.** Every egg carries an X, so the sperm makes the difference.",
+      "tip": "Draw XX × XY: the Y comes from one side only."
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "X",
+        "Y"
+       ],
+       "rows": [
+        [
+         "X",
+         "?",
+         "?"
+        ],
+        [
+         "X",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Mother (XX) × father (XY): fill it in"
+      }
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "In tomatoes, purple stem (P) is dominant over green (p), and cut leaves (C) are dominant over potato leaves (c). Two PpCc plants are crossed. What phenotype ratio is expected?",
+     "opts": [
+      "3 : 1",
+      "9 : 3 : 3 : 1",
+      "1 : 1 : 1 : 1",
+      "1 : 2 : 1"
+     ],
+     "ans": 1,
+     "hint": "Each parent makes four gametes: a 16-box square.",
+     "steps": [
+      "Each PpCc parent makes PC, Pc, pC and pc.",
+      "Fill the 16 boxes and group them by look.",
+      "9 purple/cut, 3 purple/potato, 3 green/cut, 1 green/potato.",
+      "The ratio is 9 : 3 : 3 : 1."
+     ],
+     "ex": {
+      "main": "**9 : 3 : 3 : 1.** Two heterozygous-for-both parents always give this ratio when the genes assort independently.",
+      "tip": "3 : 1 for each gene, multiplied: (3 : 1) × (3 : 1)."
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "PC",
+        "Pc",
+        "pC",
+        "pc"
+       ],
+       "rows": [
+        [
+         "PC",
+         "?",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "Pc",
+         "?",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "pC",
+         "?",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "pc",
+         "?",
+         "?",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "PpCc × PpCc: fill it in"
+      }
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "In tomatoes, purple stem (P) is dominant over green (p), and cut leaves (C) are dominant over potato leaves (c). Two PpCc plants are crossed. What fraction of the offspring are expected to have a green stem AND potato leaves?",
+     "opts": [
+      "9/16",
+      "3/16",
+      "1/16",
+      "1/4"
+     ],
+     "ans": 2,
+     "hint": "Green and potato are both recessive. Which genotype has no capital at all?",
+     "steps": [
+      "A green stem needs pp and potato leaves need cc.",
+      "Only ppcc has both, and it needs a pc gamete from each parent.",
+      "That is one box of the 16.",
+      "So the fraction is 1/16."
+     ],
+     "ex": {
+      "main": "**1/16.** Only ppcc shows both recessive traits: 1/4 chance of pp × 1/4 chance of cc = 1/16.",
+      "tip": "Both recessive: multiply the two 1/4 chances."
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "PC",
+        "Pc",
+        "pC",
+        "pc"
+       ],
+       "rows": [
+        [
+         "PC",
+         "?",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "Pc",
+         "?",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "pC",
+         "?",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "pc",
+         "?",
+         "?",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "PpCc × PpCc: fill it in"
+      }
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "In tomatoes, purple stem (P) and cut leaves (C) are dominant over green stem (p) and potato leaves (c). A PpCc plant is crossed with a ppcc plant. What phenotype ratio is expected?",
+     "opts": [
+      "9 : 3 : 3 : 1",
+      "1 : 2 : 1",
+      "3 : 1",
+      "1 : 1 : 1 : 1"
+     ],
+     "ans": 3,
+     "hint": "The ppcc parent can only make pc gametes.",
+     "steps": [
+      "PpCc makes PC, Pc, pC and pc; ppcc makes only pc.",
+      "Each box is one of PpCc, Ppcc, ppCc, ppcc.",
+      "Those are four different looks, one each.",
+      "The ratio is 1 : 1 : 1 : 1."
+     ],
+     "ex": {
+      "main": "**1 : 1 : 1 : 1.** The recessive parent adds nothing to hide, so each of the heterozygote's four gametes shows as its own look.",
+      "tip": "A dihybrid test cross gives four equal groups."
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "PC",
+        "Pc",
+        "pC",
+        "pc"
+       ],
+       "rows": [
+        [
+         "pc",
+         "?",
+         "?",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "PpCc × ppcc (one row, since ppcc makes only pc)"
+      }
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "In tomatoes, purple stem (P) and cut leaves (C) are dominant over green stem (p) and potato leaves (c). A PPCc plant is crossed with a ppCc plant. What percentage of the offspring are expected to have a purple stem and potato leaves?",
+     "opts": [
+      "25%",
+      "0%",
+      "50%",
+      "75%"
+     ],
+     "ans": 0,
+     "hint": "Handle each gene on its own, then multiply.",
+     "steps": [
+      "Stem: PP × pp gives Pp every time, so 100% purple.",
+      "Leaves: Cc × Cc gives 1 CC : 2 Cc : 1 cc, so 25% potato.",
+      "Purple AND potato: 100% × 25%.",
+      "That is 25%."
+     ],
+     "ex": {
+      "main": "**25%.** Every offspring is purple (Pp), and a quarter of them are cc with potato leaves.",
+      "tip": "One gene at a time, then multiply the chances."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Black fur (B) is dominant over white (b). To find a black guinea pig's genotype, it is crossed with a white guinea pig, and one of the babies is white. What was the black parent's genotype?",
+     "opts": [
+      "BB",
+      "Bb",
+      "bb",
+      "It cannot be told"
+     ],
+     "ans": 1,
+     "hint": "A white baby is bb. Where did each b come from?",
+     "steps": [
+      "A white baby must be bb, one b from each parent.",
+      "The white parent (bb) gave one b.",
+      "So the black parent also had a b to give: it is Bb.",
+      "A BB parent could never have a white baby."
+     ],
+     "ex": {
+      "main": "**Bb.** One white baby proves the black parent carried a hidden b. That is the point of a test cross.",
+      "tip": "One recessive offspring settles a test cross."
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "b",
+        "b"
+       ],
+       "rows": [
+        [
+         "B",
+         "?",
+         "?"
+        ],
+        [
+         "?",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Black parent (down) × white parent (across)"
+      }
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "In pea plants, tall (T) is dominant over short (t). A tall plant is equally likely to be TT or Tt, and it is crossed with a Tt plant. What is the overall chance that an offspring is tall?",
+     "opts": [
+      "75%",
+      "100%",
+      "87.5%",
+      "62.5%"
+     ],
+     "ans": 2,
+     "hint": "Make one square for TT × Tt and one for Tt × Tt, then average.",
+     "steps": [
+      "If the tall plant is TT: TT × Tt gives 100% tall.",
+      "If it is Tt: Tt × Tt gives 75% tall.",
+      "Both are equally likely, so average: (100% + 75%) ÷ 2.",
+      "The overall chance is 87.5%."
+     ],
+     "ex": {
+      "main": "**87.5%.** Averaging the two equally likely squares, 100% and 75%, gives 87.5%.",
+      "tip": "Uncertain parent: one square per possibility, then average."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A rare form of night blindness is caused by a recessive allele on the X chromosome (Xᵈ). A carrier mother (XᴰXᵈ) and an unaffected father (XᴰY) have children. What percentage of their DAUGHTERS are expected to be carriers?",
+     "opts": [
+      "0%",
+      "25%",
+      "100%",
+      "50%"
+     ],
+     "ans": 3,
+     "hint": "Every daughter gets Xᴰ from her father. What does she get from her mother?",
+     "steps": [
+      "Each daughter gets her father's Xᴰ.",
+      "From her mother she gets Xᴰ or Xᵈ, equally likely.",
+      "Daughters are XᴰXᴰ or XᴰXᵈ: half are carriers.",
+      "So 50% of the daughters are carriers."
+     ],
+     "ex": {
+      "main": "**50%.** Half the daughters get their mother's Xᵈ and become carriers; none shows the trait, because the father's Xᴰ hides it.",
+      "tip": "In X-linked crosses, count among daughters only when the question says daughters."
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "Xᴰ",
+        "Y"
+       ],
+       "rows": [
+        [
+         "Xᴰ",
+         "?",
+         "?"
+        ],
+        [
+         "Xᵈ",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "XᴰXᵈ × XᴰY: fill it in"
+      }
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A recessive allele on the X chromosome (Xᵈ) causes a rare form of night blindness. An affected father (XᵈY) and a mother with two normal alleles (XᴰXᴰ) have a son. What is the chance the son is affected?",
+     "opts": [
+      "0%",
+      "25%",
+      "50%",
+      "100%"
+     ],
+     "ans": 0,
+     "hint": "Which parent gives a son his X?",
+     "steps": [
+      "A son gets his Y from his father, not his X.",
+      "His X comes from his mother, who only has Xᴰ.",
+      "So every son is XᴰY and unaffected.",
+      "The chance is 0%."
+     ],
+     "ex": {
+      "main": "**0%.** A father never passes his X to a son, so the father's Xᵈ goes only to daughters.",
+      "tip": "Fathers pass X-linked alleles to daughters, never to sons."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A parent with type AB blood has children with a parent whose genotype is BO. What blood types are possible, and in what ratio?",
+     "opts": [
+      "50% type AB, 25% type B, 25% type O",
+      "25% type A, 25% type AB, 50% type B",
+      "25% each of types A, AB, B and O",
+      "50% type A, 25% type AB, 25% type B"
+     ],
+     "ans": 1,
+     "hint": "AB passes on A or B; BO passes on B or O.",
+     "steps": [
+      "The four boxes are AB, AO, BB and BO.",
+      "AB is type AB, AO is type A, and BB and BO are both type B.",
+      "So one box A, one box AB, two boxes B.",
+      "25% type A, 25% type AB, 50% type B."
+     ],
+     "ex": {
+      "main": "**25% type A, 25% type AB, 50% type B.** No O child is possible, because the AB parent has no O to give.",
+      "tip": "Write each box's genotype, then translate it to a type."
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "B",
+        "O"
+       ],
+       "rows": [
+        [
+         "A",
+         "?",
+         "?"
+        ],
+        [
+         "B",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "AB (down) × BO (across): fill it in"
+      }
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "A patient with type B blood needs a transfusion. Which donor blood types are safe?",
+     "opts": [
+      "Type AB or type B",
+      "Type B only",
+      "Type B or type O",
+      "Any type"
+     ],
+     "ans": 2,
+     "hint": "Which donors carry no A marker?",
+     "steps": [
+      "Type B blood has the B marker but not the A marker.",
+      "Donor blood must not carry a marker the patient lacks, so no A marker.",
+      "Type B (B marker only) and type O (no marker) are safe.",
+      "So type B or type O."
+     ],
+     "ex": {
+      "main": "**Type B or type O.** Type A and type AB blood carry the A marker, which a type B body would attack.",
+      "tip": "A recipient can take its own type, plus O."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "A patient with type A blood is given type B blood by mistake. Why is this dangerous?",
+     "opts": [
+      "Any two different blood types always attack each other",
+      "Type B blood has fewer red blood cells than type A blood",
+      "Type B blood is recessive, so it cannot carry oxygen",
+      "Type B blood carries the B marker, which a type A body attacks"
+     ],
+     "ans": 3,
+     "hint": "What does type B blood carry that type A blood does not?",
+     "steps": [
+      "Type A blood has the A marker; type B blood has the B marker.",
+      "A body attacks a marker it does not have itself.",
+      "The type A patient lacks the B marker, so the donated cells are attacked.",
+      "That is why type B is unsafe for a type A patient."
+     ],
+     "ex": {
+      "main": "**Type B blood carries the B marker, which a type A body attacks.** Not every mismatch is dangerous: type O can go to a type A patient because it carries no marker at all.",
+      "tip": "The danger is a marker the patient lacks."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Two parents both have type A blood, and their child has type O. What are the parents' genotypes?",
+     "opts": [
+      "Both AO",
+      "Both AA",
+      "One AA and one AO",
+      "Both OO"
+     ],
+     "ans": 0,
+     "hint": "A type O child is OO. Where did each O come from?",
+     "steps": [
+      "A type O child must be OO, one O from each parent.",
+      "So each type A parent carried an O: each is AO.",
+      "AA could not give an O, and OO would make the parent type O.",
+      "Both parents are AO."
+     ],
+     "ex": {
+      "main": "**Both AO.** Two type A parents can have a type O child only if both carry a hidden O; AO × AO gives a 1 in 4 chance.",
+      "tip": "A recessive child reveals that both parents carry the recessive allele."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "In tomatoes, purple stem (P) is dominant over green (p). A cross gave 152 purple-stemmed and 48 green-stemmed seedlings, as the chart shows. Which cross most likely produced them?",
+     "opts": [
+      "PP × pp",
+      "Pp × Pp",
+      "Pp × pp",
+      "PP × Pp"
+     ],
+     "ans": 1,
+     "hint": "Divide: about how many purple for each green?",
+     "steps": [
+      "152 ÷ 48 is about 3, so the ratio is about 3 purple : 1 green.",
+      "A 3 : 1 ratio comes from two heterozygous parents.",
+      "Pp × pp would give 1 : 1, and PP × anything would give no green at all.",
+      "So the cross was most likely Pp × Pp."
+     ],
+     "ex": {
+      "main": "**Pp × Pp.** 152 : 48 is close to 3 : 1, the ratio two heterozygous parents give. Real counts are never exactly 150 : 50.",
+      "tip": "Turn the counts into a ratio first, then match it to a cross."
+     },
+     "graph": {
+      "w": [
+       0,
+       3,
+       0,
+       180
+      ],
+      "gx": 1,
+      "gy": 30,
+      "xl": "Seedlings, by stem color",
+      "yl": "Number of seedlings",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.6799999999999999,
+          0
+         ],
+         [
+          0.6799999999999999,
+          152
+         ],
+         [
+          1.32,
+          152
+         ],
+         [
+          1.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          1.68,
+          0
+         ],
+         [
+          1.68,
+          48
+         ],
+         [
+          2.32,
+          48
+         ],
+         [
+          2.32,
+          0
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 1,
+        "y": 152,
+        "label": "purple 152",
+        "pos": "ne"
+       },
+       {
+        "x": 2,
+        "y": 48,
+        "label": "green 48",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Under the law of segregation, how many copies of each chromosome does a child get from each parent?",
+     "opts": [
+      "Both from the mother",
+      "Two from each parent",
+      "One from each parent",
+      "Both from the father"
+     ],
+     "ans": 2,
+     "hint": "Body cells have two copies in total.",
+     "steps": [
+      "Each gamete carries one copy of each chromosome.",
+      "An egg and a sperm join to make the first cell.",
+      "So the child gets one copy from each parent, two in all."
+     ],
+     "ex": {
+      "main": "**One from each parent.** That is why body (somatic) cells carry two copies of each chromosome.",
+      "tip": "One plus one makes the pair."
+     }
+    }
+   ],
+   "libv": 1
+  }
+ }
+}
