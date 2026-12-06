@@ -1,0 +1,943 @@
+{
+ "v": 4,
+ "records": {
+  "unit-phys-pc-t2": {
+   "id": "unit-phys-pc-t2",
+   "type": "unit",
+   "updatedAt": 1796589343758,
+   "classId": "physics",
+   "quarter": 2,
+   "prep": true,
+   "precomp": true,
+   "libv": 1,
+   "title": "Pre-Comp Review · Practice Test 2",
+   "srcName": "PreComp Objectives, PreComp Breakdown and the Pre-Comprehensive Review (Physics 8, Drive)",
+   "source": "Physics 8 Pre-Comp review materials",
+   "summary": {
+    "text": "A full practice Pre-Comp across the semester. It follows the school's Pre-Comp breakdown: lab skills, 1D motion (basics, equations, graphs), 2D motion (trig, vectors, projectiles) and dynamics (types of forces, gravity, the three laws, N2L in one and two dimensions), with projectiles and Newton's second law weighted most. ",
+    "from": "source"
+   },
+   "why": {
+    "text": "A test-length set of fresh problems is the closest thing to the real exam: it makes you decide which idea each question wants, not just apply the one you studied last.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Read slope and area off position, velocity and acceleration graphs.",
+     "from": "source"
+    },
+    {
+     "text": "Choose and use the right kinematic equation.",
+     "from": "source"
+    },
+    {
+     "text": "Resolve vectors with trig and solve horizontal and angled projectiles.",
+     "from": "source"
+    },
+    {
+     "text": "Apply Newton's three laws, gravity and Hooke's law, in one and two dimensions.",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Fresh practice built for the Pre-Comp (Physics, Wed 12/16) from the school's PreComp Breakdown (the topic weights) and PreComp Objectives (the recap cards follow its sections). Every number is new: none of the review packet's or the study guide's own problems is reused, every answer was computed and checked, and every wrong option is a named slip. g = 9.8 m/s². Momentum and impulse are on the study guide but not on the breakdown, so no practice item asks about them (a card on the Review Packet unit covers them). Force diagrams are described in words or given as component tables, because the app's graphs cannot draw arrowheads. This test's recap cards cover vectors, projectiles and forces.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Treat it like the real test: one sitting, a calculator in degrees mode, and the formula sheet. Then flip the cards for anything you missed.",
+    "minutes": 35,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "SOH CAH TOA",
+     "def": "**sin θ = opposite ÷ hypotenuse; cos θ = adjacent ÷ hypotenuse; tan θ = opposite ÷ adjacent.**\n• Pick the one that links the side you know and the side you want.",
+     "eq": "sin θ = opp/hyp   cos θ = adj/hyp   tan θ = opp/adj",
+     "hint": "Some Old Hippie Caught Another Hippie Tripping On Acid.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Naming the sides",
+     "def": "**The hypotenuse is opposite the right angle; the opposite side faces θ; the adjacent side touches θ.**\n• Opposite and adjacent swap if you switch to the other acute angle.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Calculator check",
+     "def": "**Your calculator must be in degrees: cos 60° should give 0.5.**\n• A radian-mode answer looks like a real number, which is why it is easy to miss.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Vectors and scalars",
+     "def": "**A vector has a size and a direction; a scalar has only a size.**\n• Vectors: displacement, velocity, acceleration, force.\n• Scalars: distance, speed, time, mass.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Components",
+     "def": "**A component is the part of a vector along one direction.**\n• x = A cos θ and y = A sin θ, when θ is measured from the x-axis.",
+     "eq": "A_x = A cos θ   A_y = A sin θ",
+     "from": "source",
+     "graph": {
+      "w": [
+       0,
+       10,
+       0,
+       7
+      ],
+      "gx": 2,
+      "gy": 1,
+      "square": true,
+      "xl": "x",
+      "yl": "y",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          6
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          8,
+          6
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 8,
+        "y": 6,
+        "label": "A"
+       },
+       {
+        "x": 4,
+        "y": 0,
+        "label": "A_x",
+        "pos": "se"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c5",
+     "term": "Resultant from components",
+     "def": "**Magnitude = √(x² + y²); direction = tan⁻¹(y ÷ x), measured from the x-axis.**\n• Always say which axis the angle is measured from.",
+     "eq": "R = √(R_x² + R_y²)   θ = tan⁻¹(R_y / R_x)",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Independent components",
+     "def": "**Horizontal and vertical motions happen at the same time but do not affect each other.**\n• A sideways push does not change how fast something falls.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Ideal projectile motion",
+     "def": "**After launch, only gravity acts (no air resistance), so the path is a parabola.**\n• Horizontal: constant velocity, no acceleration.\n• Vertical: acceleration 9.8 m/s² downward the whole time.",
+     "from": "source",
+     "graph": {
+      "w": [
+       0,
+       40,
+       0,
+       12
+      ],
+      "gx": 5,
+      "gy": 2,
+      "xl": "Horizontal distance (m)",
+      "yl": "Height (m)",
+      "series": [
+       {
+        "type": "parabola",
+        "a": -0.04,
+        "h": 20,
+        "k": 10,
+        "dom": [
+         4.19,
+         35.81
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "c8",
+     "term": "At the top of the path",
+     "def": "**At the peak the vertical velocity is zero, but the horizontal velocity is unchanged.**\n• The acceleration at the top is still 9.8 m/s² downward, not zero.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Symmetric flight",
+     "def": "**Landing at launch height: time up equals time down, and it lands at the launch speed, angled below the horizontal.**\n• Time to the top is half the time in the air.",
+     "from": "source"
+    },
+    {
+     "id": "c10",
+     "term": "Horizontal launch recipe",
+     "def": "**Use the height to find the time, then use the time for the range.**\n• Δy = ½gt² (it starts with zero vertical velocity)\n• range = v_x t\n• landing speed = √(v_x² + v_y²), with v_y = gt",
+     "eq": "Δy = ½gt²   ·   Δx = v_x t",
+     "from": "source"
+    },
+    {
+     "id": "c11",
+     "term": "Angled launch recipe",
+     "def": "**Split the launch velocity first: v_x = v cos θ, v_y = v sin θ.**\n• time in air = 2v_y ÷ g\n• maximum height = v_y² ÷ 2g\n• range = v_x × time in air",
+     "eq": "t = 2v sin θ / g   ·   h = (v sin θ)² / 2g   ·   R = v cos θ · t",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "A student times a ball dropped from a balcony once with a stopwatch. Which change would most improve the reliability of her result?",
+     "opts": [
+      "Repeat the drop several times and average the times",
+      "Use a heavier ball",
+      "Drop it from a lower balcony",
+      "Write the single time to more decimal places"
+     ],
+     "ans": 0,
+     "hint": "Reliability means one odd run cannot decide the answer.",
+     "steps": [
+      "A single stopwatch time includes her reaction time.",
+      "Repeating and averaging lets errors in different directions cancel.",
+      "More decimal places on one time does not make it more trustworthy."
+     ],
+     "ex": {
+      "main": "**Repeat and average.** A heavier ball or a lower balcony changes the experiment rather than the reliability, and more decimal places on one reading only pretends to be precise.",
+      "tip": "More trials, then average."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which of these is an SI base (fundamental) unit?",
+     "opts": [
+      "newton",
+      "kilogram",
+      "joule",
+      "watt"
+     ],
+     "ans": 1,
+     "hint": "Base units are not built from other units.",
+     "steps": [
+      "A newton is kg·m/s².",
+      "A joule is kg·m²/s², a watt is kg·m²/s³.",
+      "The kilogram stands alone."
+     ],
+     "ex": {
+      "main": "**The kilogram.** Newtons, joules and watts are derived units: each is built from kilograms, meters and seconds.",
+      "tip": "If it can be written in kg, m and s, it is derived."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which of these is a velocity?",
+     "opts": [
+      "25 m north",
+      "25 m/s",
+      "25 m/s north",
+      "25 m/s²"
+     ],
+     "ans": 2,
+     "hint": "A velocity is a speed with a direction.",
+     "steps": [
+      "Velocity has units of m/s.",
+      "It is a vector, so it needs a direction.",
+      "Only one option has both."
+     ],
+     "ex": {
+      "main": "**25 m/s north.** \"25 m/s\" is a speed with no direction, \"25 m north\" is a displacement, and m/s² is an acceleration.",
+      "tip": "Speed + direction = velocity."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "The table shows the positions of four objects, measured once a second. Which object moves at constant velocity?",
+     "opts": [
+      "Object D",
+      "Object B",
+      "Object C",
+      "Object A"
+     ],
+     "ans": 3,
+     "hint": "Constant velocity means the same change in position every second.",
+     "steps": [
+      "A gains 3 m every second.",
+      "B gains 1, 3, 5, 7 m: speeding up.",
+      "C gains less and less: slowing. D stops and starts."
+     ],
+     "ex": {
+      "main": "**Object A: it moves 3 m every second.** B is speeding up, C is slowing down, and D keeps stopping, so none of those has a constant velocity.",
+      "tip": "Check the CHANGE between columns, not the positions themselves."
+     },
+     "graph": {
+      "table": {
+       "title": "Position (m) at each time",
+       "head": [
+        "Object",
+        "0 s",
+        "1 s",
+        "2 s",
+        "3 s",
+        "4 s"
+       ],
+       "rows": [
+        [
+         "A",
+         "0",
+         "3",
+         "6",
+         "9",
+         "12"
+        ],
+        [
+         "B",
+         "0",
+         "1",
+         "4",
+         "9",
+         "16"
+        ],
+        [
+         "C",
+         "0",
+         "4",
+         "6",
+         "7",
+         "7.5"
+        ],
+        [
+         "D",
+         "0",
+         "2",
+         "2",
+         "6",
+         "6"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A bus slows from 22 m/s to 6 m/s, slowing at a steady 2.5 m/s². How long does this take?",
+     "opts": [
+      "6.4 s",
+      "11.2 s",
+      "40.0 s",
+      "8.8 s"
+     ],
+     "ans": 0,
+     "hint": "Rearrange v_f = v_i + at for t.",
+     "steps": [
+      "a = −2.5 m/s² because it is slowing.",
+      "t = (v_f − v_i) ÷ a = (6 − 22) ÷ (−2.5)",
+      "t = 6.4 s"
+     ],
+     "ex": {
+      "main": "**6.4 s.** 11.2 s adds the speeds, 40.0 multiplies instead of dividing, and 8.8 s is the time to stop completely from 22 m/s.",
+      "tip": "Rearrange first, then substitute."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A stone is dropped from rest off a bridge and hits the water 2.4 s later. How high is the bridge? (Ignore air resistance.)",
+     "opts": [
+      "23.5 m",
+      "28.2 m",
+      "56.4 m",
+      "11.8 m"
+     ],
+     "ans": 1,
+     "hint": "From rest: Δy = ½gt².",
+     "steps": [
+      "v_i = 0, a = 9.8 m/s², t = 2.4 s.",
+      "Δy = ½(9.8)(2.4)²",
+      "Δy ≈ 28.2 m"
+     ],
+     "ex": {
+      "main": "**About 28.2 m.** 23.5 is the landing SPEED in m/s, 56.4 m forgets the ½, and 11.8 m forgets to square the time.",
+      "tip": "Square the time before you halve."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which description matches the velocity–time graph shown?",
+     "opts": [
+      "It speeds up, then stops suddenly",
+      "It stands still, then moves backward",
+      "It moves forward at a steady 8 m/s, then slows to a stop",
+      "It moves forward, then turns and moves backward"
+     ],
+     "ans": 2,
+     "hint": "This is a VELOCITY graph: a flat line means constant velocity, not rest.",
+     "steps": [
+      "0–6 s: v stays at 8 m/s, steady motion forward.",
+      "6–10 s: v falls to 0, slowing down.",
+      "v never goes below zero, so it never reverses."
+     ],
+     "ex": {
+      "main": "**Forward at a steady 8 m/s, then slowing to a stop.** \"Stands still, then backward\" reads it as a position graph, and \"turns around\" would need the line to cross below zero.",
+      "tip": "Before you read a motion graph, read its y-axis."
+     },
+     "graph": {
+      "w": [
+       0,
+       10,
+       0,
+       10
+      ],
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          8
+         ],
+         [
+          6,
+          8
+         ],
+         [
+          10,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "Time (s)",
+      "yl": "Velocity (m/s)",
+      "gx": 2,
+      "gy": 2
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Using the velocity–time graph shown, what is the object's displacement from 0 s to 8 s?",
+     "opts": [
+      "−12 m",
+      "32 m",
+      "20 m",
+      "8 m"
+     ],
+     "ans": 3,
+     "hint": "Area below the time axis counts as negative.",
+     "steps": [
+      "0–4 s: 5 × 4 = +20 m.",
+      "4–8 s: −3 × 4 = −12 m.",
+      "Displacement = 20 − 12 = 8 m."
+     ],
+     "ex": {
+      "main": "**8 m.** 32 m adds both areas as positive (that is the distance traveled), 20 m stops at 4 s, and −12 m keeps only the backward part.",
+      "tip": "Above the axis: forward. Below: backward. Add with signs."
+     },
+     "graph": {
+      "w": [
+       0,
+       8,
+       -4,
+       6
+      ],
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          5
+         ],
+         [
+          4,
+          5
+         ],
+         [
+          4,
+          -3
+         ],
+         [
+          8,
+          -3
+         ]
+        ]
+       }
+      ],
+      "xl": "Time (s)",
+      "yl": "Velocity (m/s)",
+      "gx": 1,
+      "gy": 2
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "An acceleration–time graph shows 2 m/s² from 0 s to 5 s and 0 m/s² from 5 s to 8 s. What is the change in velocity from 0 s to 8 s?",
+     "opts": [
+      "10.0 m/s",
+      "16.0 m/s",
+      "25.0 m/s",
+      "0.4 m/s"
+     ],
+     "ans": 0,
+     "hint": "Area under an a–t graph is the change in velocity.",
+     "steps": [
+      "0–5 s: 2 × 5 = 10 m/s.",
+      "5–8 s: 0 × 3 = 0 m/s.",
+      "Total change: 10 m/s."
+     ],
+     "ex": {
+      "main": "**10.0 m/s.** 16.0 keeps the 2 m/s² running all 8 s, 25.0 is a displacement formula, and 0.4 divides instead of multiplying.",
+      "tip": "a–t area: (m/s²) × s = m/s."
+     },
+     "graph": {
+      "w": [
+       0,
+       8,
+       0,
+       3
+      ],
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          2
+         ],
+         [
+          5,
+          2
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          8,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "Time (s)",
+      "yl": "Acceleration (m/s²)",
+      "gx": 1,
+      "gy": 1
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ladder leans against a wall and reaches 4.5 m up it. The ladder makes a 70° angle with the ground. How long is the ladder?",
+     "opts": [
+      "4.2 m",
+      "4.8 m",
+      "13.2 m",
+      "12.4 m"
+     ],
+     "ans": 1,
+     "hint": "The wall height is opposite the 70° angle; the ladder is the hypotenuse.",
+     "steps": [
+      "sin 70° = 4.5 ÷ L",
+      "L = 4.5 ÷ sin 70°",
+      "L ≈ 4.8 m"
+     ],
+     "ex": {
+      "main": "**About 4.8 m.** 4.2 m multiplies by sin 70° (the unknown is on the bottom, so divide), 13.2 m uses cosine, and 12.4 m uses tangent.",
+      "tip": "Unknown in the denominator: divide."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A plane flies at 240 km/h on a heading 28° north of east. What is the east component of its velocity?",
+     "opts": [
+      "240 km/h",
+      "113 km/h",
+      "212 km/h",
+      "272 km/h"
+     ],
+     "ans": 2,
+     "hint": "The east component is adjacent to the 28° angle.",
+     "steps": [
+      "Adjacent = hypotenuse × cos θ.",
+      "v_east = 240 × cos 28°",
+      "v_east ≈ 212 km/h"
+     ],
+     "ex": {
+      "main": "**About 212 km/h.** 113 km/h is the north component (sine), 240 km/h is the whole speed, and 272 km/h divides by the cosine.",
+      "tip": "Angle measured from east: cosine gives east."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A boat heads straight across a river at 4 m/s while the current carries it downstream at 3 m/s. How does the current affect the time it takes to cross?",
+     "opts": [
+      "It stops the boat from reaching the other side",
+      "It makes the crossing take longer",
+      "It makes the crossing quicker",
+      "It does not change the crossing time"
+     ],
+     "ans": 3,
+     "hint": "Across and downstream are perpendicular directions.",
+     "steps": [
+      "The crossing time depends only on the across speed and the river width.",
+      "The current is perpendicular to that direction.",
+      "Perpendicular components are independent."
+     ],
+     "ex": {
+      "main": "**No change.** The current moves the boat downstream (it lands farther down the bank), but it does nothing to its speed across.",
+      "tip": "Perpendicular motions do not affect each other."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ball is thrown horizontally off a cliff at 9.0 m/s and is in the air for 1.5 s. How fast is it moving just before it lands? (Ignore air resistance.)",
+     "opts": [
+      "17.2 m/s",
+      "23.7 m/s",
+      "14.7 m/s",
+      "9.0 m/s"
+     ],
+     "ans": 0,
+     "hint": "Find the vertical velocity, then combine with Pythagoras.",
+     "steps": [
+      "v_x stays 9.0 m/s.",
+      "v_y = gt = 9.8 × 1.5 = 14.7 m/s downward.",
+      "v = √(9.0² + 14.7²) ≈ 17.2 m/s."
+     ],
+     "ex": {
+      "main": "**About 17.2 m/s.** 23.7 adds the components as if they were in line, 14.7 is only the vertical part, and 9.0 assumes it never sped up.",
+      "tip": "Perpendicular components combine by Pythagoras."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ball is thrown upward at an angle. Ignoring air resistance, what is its acceleration at the highest point?",
+     "opts": [
+      "Zero",
+      "9.8 m/s² downward",
+      "9.8 m/s² upward",
+      "9.8 m/s² horizontally"
+     ],
+     "ans": 1,
+     "hint": "Gravity does not switch off at the top.",
+     "steps": [
+      "Only gravity acts during the flight.",
+      "Gravity points down, with g = 9.8 m/s².",
+      "That stays true at the top, where only v_y is zero."
+     ],
+     "ex": {
+      "main": "**9.8 m/s² downward.** \"Zero\" mixes up velocity and acceleration: the vertical VELOCITY is zero at the top, but it is still changing.",
+      "tip": "Zero velocity is not zero acceleration."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ball is launched at 30 m/s, 55° above the horizontal, and lands at launch height. What is its maximum height above the launch point?",
+     "opts": [
+      "15.1 m",
+      "45.9 m",
+      "30.8 m",
+      "61.6 m"
+     ],
+     "ans": 2,
+     "hint": "Only the vertical component decides the height.",
+     "steps": [
+      "v_y = 30 sin 55° ≈ 24.6 m/s.",
+      "At the top v_y = 0, so h = v_y² ÷ 2g.",
+      "h = 24.6² ÷ 19.6 ≈ 30.8 m."
+     ],
+     "ex": {
+      "main": "**About 30.8 m.** 45.9 m uses the full 30 m/s, 15.1 m uses the horizontal component, and 61.6 m drops the 2 in 2g.",
+      "tip": "Height comes from v_y alone."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 2,
+     "from": "source",
+     "kind": "order",
+     "q": "A ball rolls off a table. Put the steps for finding how far from the table it lands in order.",
+     "opts": [
+      "Note that it starts with zero vertical velocity and falls the table's height",
+      "Solve Δy = ½gt² for the time in the air",
+      "Use that same time for the horizontal motion",
+      "Multiply the horizontal speed by the time to get the range"
+     ],
+     "ans": 0,
+     "hint": "The time links the two directions, so it must be found first.",
+     "steps": [
+      "Vertical facts first: v_y starts at 0, Δy is the height.",
+      "The vertical equation gives the time.",
+      "The time is shared, so the horizontal distance is v_x times it."
+     ],
+     "ex": {
+      "main": "**Vertical facts, time, share the time, range.** The range needs the time, and only the vertical motion can give it.",
+      "tip": "Time is the bridge between vertical and horizontal."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A 6.0 kg box sits on a table while a hand presses straight down on it with 15.5 N. What is the normal force from the table?",
+     "opts": [
+      "15.5 N",
+      "58.8 N",
+      "43.3 N",
+      "74.3 N"
+     ],
+     "ans": 3,
+     "hint": "The table must hold up the weight AND the push.",
+     "steps": [
+      "Weight = 6.0 × 9.8 = 58.8 N down.",
+      "Push = 15.5 N down.",
+      "At rest: Fn = 58.8 + 15.5 = 74.3 N up."
+     ],
+     "ex": {
+      "main": "**74.3 N.** 58.8 N ignores the hand, 43.3 N subtracts the push as if it were upward, and 15.5 N is only the push.",
+      "tip": "The normal force balances everything pressing the box down."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A 2.5 kg lamp hangs at rest from a single chain. What is the tension in the chain?",
+     "opts": [
+      "24.5 N",
+      "2.5 N",
+      "12.2 N",
+      "0.26 N"
+     ],
+     "ans": 0,
+     "hint": "At rest, the tension balances the weight.",
+     "steps": [
+      "Weight = mg = 2.5 × 9.8.",
+      "Weight = 24.5 N down.",
+      "The lamp is in equilibrium, so T = 24.5 N up."
+     ],
+     "ex": {
+      "main": "**24.5 N.** 2.5 N uses the mass as a force, 12.3 N halves it as if two chains shared it, and 0.26 N divides by g.",
+      "tip": "Hanging still: tension = weight."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A 15 kg rock weighs 55.5 N on another world. What is the gravitational field strength there?",
+     "opts": [
+      "832.5 N/kg",
+      "3.7 N/kg",
+      "0.27 N/kg",
+      "9.8 N/kg"
+     ],
+     "ans": 1,
+     "hint": "g = weight ÷ mass.",
+     "steps": [
+      "Fg = mg, so g = Fg ÷ m.",
+      "g = 55.5 ÷ 15",
+      "g = 3.7 N/kg (the same as 3.7 m/s²)"
+     ],
+     "ex": {
+      "main": "**3.7 N/kg.** 832.5 multiplies, 0.27 divides the wrong way, and 9.8 is Earth's value, which does not apply there.",
+      "tip": "Field strength = force per kilogram."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A 2 kg rock and a 10 kg rock are dropped together with no air resistance. Why do they hit the ground at the same time?",
+     "opts": [
+      "Mass has no effect at all on the pull of gravity",
+      "Gravity pulls on both rocks with exactly the same force",
+      "More pull on the heavier rock, but matching extra inertia",
+      "The heavier rock falls faster, though only very slightly"
+     ],
+     "ans": 2,
+     "hint": "Think about force ÷ mass for each rock.",
+     "steps": [
+      "The 10 kg rock feels five times the force (Fg = mg).",
+      "It also has five times the mass to accelerate.",
+      "Force ÷ mass = 9.8 m/s² for both."
+     ],
+     "ex": {
+      "main": "**More pull, but exactly as much more inertia.** The forces are NOT equal (98 N against 19.6 N), and mass does affect the pull; it just cancels when you divide by mass to get the acceleration.",
+      "tip": "a = F ÷ m: both grow together, so a stays at g."
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which has more inertia: a 1,200 kg car parked at the curb, or a 60 kg cyclist riding at 10 m/s?",
+     "opts": [
+      "Neither: inertia only exists when an object is moving",
+      "The cyclist, because she is moving",
+      "They have the same inertia",
+      "The car, because it has more mass"
+     ],
+     "ans": 3,
+     "hint": "Inertia depends on one thing only.",
+     "steps": [
+      "Inertia is resistance to a change in motion.",
+      "It is measured by mass, not speed.",
+      "1,200 kg is far more than 60 kg."
+     ],
+     "ex": {
+      "main": "**The car.** Inertia is mass, so it does not matter that the car is still. A parked car is much harder to get moving than a cyclist is to stop.",
+      "tip": "More mass, more inertia. Speed has nothing to do with it."
+     }
+    },
+    {
+     "id": "q21",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A book rests on a table. The Earth pulls the book down with its weight. What is the reaction force to that pull?",
+     "opts": [
+      "The book pulls the Earth up",
+      "The table pushes the book up",
+      "The book pushes down on the table",
+      "The table pulls the Earth up"
+     ],
+     "ans": 0,
+     "hint": "Swap the two objects in \"Earth pulls book\".",
+     "steps": [
+      "Action: the Earth pulls the book down.",
+      "Reaction: swap the objects and reverse the direction.",
+      "The book pulls the Earth up, with the same size force."
+     ],
+     "ex": {
+      "main": "**The book pulls the Earth up.** The table's push on the book is equal and opposite to the weight, but it acts on the SAME object, so it is a balancing force, not a third-law pair.",
+      "tip": "A third-law pair always acts on two different objects."
+     }
+    },
+    {
+     "id": "q22",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A car drives at constant velocity. The engine pushes it forward with 2,400 N, air drag pushes back with 1,500 N, and road friction also pushes back. How large is the road friction?",
+     "opts": [
+      "3,900 N",
+      "900 N",
+      "2,400 N",
+      "0 N"
+     ],
+     "ans": 1,
+     "hint": "Constant velocity: the forces balance.",
+     "steps": [
+      "Constant velocity → F_net = 0.",
+      "Forward = backward: 2,400 = 1,500 + friction.",
+      "Friction = 900 N."
+     ],
+     "ex": {
+      "main": "**900 N.** 3,900 N adds the forces, 2,400 N forgets the drag, and 0 N assumes nothing else pushes back.",
+      "tip": "Dynamic equilibrium: forward forces = backward forces."
+     }
+    },
+    {
+     "id": "q23",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "An 8.0 kg cart on a frictionless floor is pulled by a rope with 50 N of tension at 25° above the horizontal. What is its horizontal acceleration?",
+     "opts": [
+      "2.6 m/s²",
+      "6.2 m/s²",
+      "5.7 m/s²",
+      "45.3 m/s²"
+     ],
+     "ans": 2,
+     "hint": "Only the horizontal component of the pull accelerates it sideways.",
+     "steps": [
+      "F_x = 50 cos 25° ≈ 45.3 N.",
+      "No friction, so F_net = 45.3 N.",
+      "a = 45.3 ÷ 8.0 ≈ 5.7 m/s²."
+     ],
+     "ex": {
+      "main": "**About 5.7 m/s².** 6.3 uses the whole 50 N, 2.6 uses the vertical component, and 45.3 is the horizontal force itself.",
+      "tip": "Resolve the angled force, then use F = ma along the motion."
+     }
+    }
+   ],
+   "round": 24
+  }
+ }
+}

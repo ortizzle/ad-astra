@@ -1,0 +1,812 @@
+{
+ "v": 4,
+ "records": {
+  "unit-eng-pc2": {
+   "id": "unit-eng-pc2",
+   "type": "unit",
+   "updatedAt": 1796589141178,
+   "classId": "english",
+   "quarter": 2,
+   "title": "Pre-Comp Review · Practice Test 2: Grammar",
+   "srcName": "Pre comps review 2026 study guide and answer key (Drive, English 8 Pre Comp Review folder)",
+   "source": "Pre comps review 2026 study guide and answer key (Drive, English 8 Pre Comp Review folder)",
+   "summary": {
+    "text": "The grammar half of the class Pre-Comp study guide: collective nouns, pronoun case, verbals, the nine comma rules, misplaced and dangling modifiers, and verb tense.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Grammar corrections are a full section of the English Pre-Comp on Tuesday 12/15.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Choose a singular verb for a collective noun and a plural one for a plain plural",
+     "from": "source"
+    },
+    {
+     "text": "Choose subjective or objective pronouns by asking who does the action",
+     "from": "source"
+    },
+    {
+     "text": "Name a gerund, participle or infinitive, and an infinitive’s job",
+     "from": "source"
+    },
+    {
+     "text": "Place commas by the nine rules on the guide",
+     "from": "source"
+    },
+    {
+     "text": "Repair misplaced and dangling modifiers and tense shifts",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the class study guide \"Pre comps review 2026\" and its answer key (Drive, English 8 Pre Comp Review folder). Pages 4-7 are images and were read as rendered pages. The key’s answers are on the cards as class material; every graded question is a fresh scenario written for this app, not a copy of the guide. The guide has no vocabulary section, so Wordly Wise is not part of this review. Several model answers on the key’s grammar pages read wrong, so each is taught on a card and graded nowhere: \"The teachers (has / have)\" is keyed \"has\", but teachers is a plain plural and takes \"have\"; misplaced-modifier #1 is rewritten as \"honey bees, who moved\" (one bee became several, and \"who\" for a bee); #4 is rewritten as \"A pillow fell ... while driving\", which still has the pillow driving; comma #1 misses the commas in \"huge, colorful, and ugly\"; and comma #4 misses the comma before the appositive \"Charm, another fashion journal\". \"The jury (has / have)\" is left unmarked on the key; it is \"has\".",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Flip the deck once, then take the test. Fix each wrong answer out loud.",
+    "minutes": 20,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Collective nouns",
+     "def": "**A collective noun acting as one unit takes a singular verb.**\n• The team is winning. The committee decides. The jury has reached a verdict.\n• A plain plural is not collective: the musicians play; the teachers HAVE a meeting.",
+     "hint": "One group, one verb: is, has, decides.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Subjective and objective pronouns",
+     "def": "**Subjective pronouns do the action; objective pronouns receive it.**",
+     "hint": "Is the pronoun doing it or getting it?",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Pronoun cases",
+       "head": [
+        "Case",
+        "Job",
+        "Pronouns"
+       ],
+       "rows": [
+        [
+         "Subjective",
+         "performs the action",
+         "I, he, she, we, they, who"
+        ],
+        [
+         "Objective",
+         "receives the action",
+         "me, him, her, us, them, whom"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c2",
+     "term": "The cover-up test",
+     "def": "**Cover the other person and say the sentence with the pronoun alone.**\n• “Coach drove Ana and (I / me)” → “Coach drove me.”\n• “(Me / I) and Ana won” → “I won.”",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Gerund",
+     "def": "**A verb + -ing that works only as a noun: a subject or an object.**\n• Watching the hedgehog curl up in a ball is always a delight.\n• The gerund phrase is the whole subject.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Participle",
+     "def": "**A verb form that works only as an adjective.**\n• Past participles end in -ed, -en, -d, -t or -n: the frozen water.\n• Present participles end in -ing: the freezing water.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Infinitive",
+     "def": "**To + a base verb, working as a noun, an adjective or an adverb.**",
+     "hint": "Ask what the to-phrase is doing in the sentence.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "An infinitive’s three jobs (class guide)",
+       "head": [
+        "Job",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Noun",
+         "To play the piano is my next goal."
+        ],
+        [
+         "Adjective",
+         "I have a plan to play piano for my friends."
+        ],
+        [
+         "Adverb",
+         "I will practice daily to play better."
+        ]
+       ],
+       "rowHead": true,
+       "note": "An adjective infinitive describes a noun; an adverb infinitive often tells why."
+      }
+     }
+    },
+    {
+     "id": "c6",
+     "term": "Verbal or verb?",
+     "def": "**An -ing word after a helping verb is the main verb, not a verbal.**\n• “She is sketching”: sketching is the verb.\n• “She loves sketching”: sketching is a gerund.",
+     "from": "added"
+    },
+    {
+     "id": "c7",
+     "term": "Nine comma rules",
+     "def": "**Commas separate a series, follow an introduction, set off quotes, appositives and names, and more.**",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Comma rules (class guide)",
+       "head": [
+        "Rule",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Items in a series",
+         "eggs, flour, and milk"
+        ],
+        [
+         "After an introductory phrase or clause",
+         "After lunch, we left."
+        ],
+        [
+         "To set off a quotation",
+         "She said, \"Wait here.\""
+        ],
+        [
+         "Before a coordinating conjunction",
+         "It rained, but we played."
+        ],
+        [
+         "To set off an appositive",
+         "Max, my cousin, swims."
+        ],
+        [
+         "Between coordinate adjectives",
+         "a long, dusty road"
+        ],
+        [
+         "Direct address",
+         "Kim, come here."
+        ],
+        [
+         "After a transition word",
+         "However, we stayed."
+        ],
+        [
+         "In dates and addresses",
+         "May 7, 1955, in Mesa, Arizona"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c8",
+     "term": "Misplaced modifier",
+     "def": "**A describing phrase parked next to the wrong word.**\n• “I petted my cat reading a book” makes the cat the reader.\n• Fix it by moving the phrase next to the word it describes: “Reading a book, I petted my cat.”",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Dangling modifier",
+     "def": "**An opening phrase whose doer is missing from the sentence.**\n• “Hammering the final nail, the house was completed”: houses do not hammer.\n• Fix it by naming the doer right after the comma.",
+     "from": "source"
+    },
+    {
+     "id": "c10",
+     "term": "Two model answers to fix",
+     "def": "**Moving a dangling phrase to the end does not fix it; naming the doer does.**\n• “A pillow fell from the car while driving” still has the pillow driving. Better: “While he was driving, a pillow fell from his car.”\n• For one bee: “I watched the honey bee moving from flower to flower.”",
+     "from": "added"
+    },
+    {
+     "id": "c11",
+     "term": "Verb tense consistency",
+     "def": "**Keep every verb in one time frame unless the time really changes.**\n• The sky darkened, a breeze sprang up, and a rumble announced the storm.\n• Not “…and the crowd goes wild” after a string of past-tense verbs.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which verb is correct? “The orchestra ___ tuning before the concert.”",
+     "opts": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "ans": 1,
+     "hint": "Is the orchestra acting as one group?",
+     "steps": [
+      "The orchestra is one group acting together.",
+      "A collective noun acting as one unit is singular.",
+      "Singular, present: is."
+     ],
+     "ex": {
+      "main": "**is.** One orchestra, one singular verb.",
+      "tip": "Swap in \"it\": it is tuning."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which verb is correct? “The committee ___ its decision every Friday.”",
+     "opts": [
+      "announce",
+      "announces",
+      "are announcing",
+      "have announced"
+     ],
+     "ans": 1,
+     "hint": "Look at the pronoun later in the sentence.",
+     "steps": [
+      "\"Its decision\" shows the committee is treated as one unit.",
+      "One unit takes a singular verb.",
+      "Singular present: announces."
+     ],
+     "ex": {
+      "main": "**announces.** The committee acts as one, and \"its\" confirms it.",
+      "tip": "Keep the verb and the pronoun matching: announces... its."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which verb is correct? “The band ___ its new song at every show this month.”",
+     "opts": [
+      "are playing",
+      "play",
+      "plays",
+      "have played"
+     ],
+     "ans": 2,
+     "hint": "One band or many players?",
+     "steps": [
+      "\"Its new song\" treats the band as one unit.",
+      "A singular unit takes a singular verb.",
+      "Singular present: plays."
+     ],
+     "ex": {
+      "main": "**plays.** The band is one unit here, so the verb is singular.",
+      "tip": "\"The musicians play\" is plural because musicians is not a collective noun."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does “The flock ___ south every fall” take “flies” while “The geese ___ south every fall” takes “fly”?",
+     "opts": [
+      "The season decides which verb is correct",
+      "Flock is a plain plural; geese is one unit",
+      "Either verb works with either subject",
+      "Flock is one unit; geese is a plain plural"
+     ],
+     "ans": 3,
+     "hint": "Which word names one group, and which names many birds?",
+     "steps": [
+      "\"Flock\" names one group: a collective noun.",
+      "One group acting together takes \"flies\".",
+      "\"Geese\" is just the plural of goose.",
+      "A plural subject takes \"fly\"."
+     ],
+     "ex": {
+      "main": "**Flock is one unit; geese is a plain plural.** Same birds, different subjects.",
+      "tip": "Only a word that names a group is collective."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which pronoun is correct? “Coach drove Ana and ___ to the tournament.”",
+     "opts": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+     ],
+     "ans": 0,
+     "hint": "Cover \"Ana and\" and say it again.",
+     "steps": [
+      "Cover the other person: \"Coach drove ___.\"",
+      "The pronoun receives the action of \"drove\".",
+      "A receiver takes the objective case: me."
+     ],
+     "ex": {
+      "main": "**me.** \"Coach drove me\" sounds right, so \"Ana and me\" is right.",
+      "tip": "The cover-up test settles almost every pair."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which pronoun is correct? “Ana and ___ finished the relay first.”",
+     "opts": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+     ],
+     "ans": 1,
+     "hint": "Cover \"Ana and\" and say it again.",
+     "steps": [
+      "Cover the other person: \"___ finished the relay first.\"",
+      "The pronoun does the finishing.",
+      "A doer takes the subjective case: I."
+     ],
+     "ex": {
+      "main": "**I.** \"I finished the relay first,\" so \"Ana and I finished\".",
+      "tip": "Subject = I, he, she, we, they."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “She handed him the map,” which pronoun is objective, and why?",
+     "opts": [
+      "him, because he does the action",
+      "She, because she does the action",
+      "him, because he receives the action",
+      "She, because she receives the action"
+     ],
+     "ans": 2,
+     "hint": "Who hands, and who is handed to?",
+     "steps": [
+      "\"She\" does the handing: subjective.",
+      "\"Him\" gets the map: he receives the action.",
+      "A receiver is objective."
+     ],
+     "ex": {
+      "main": "**him, because he receives the action.** \"She\" performs it; \"him\" receives it.",
+      "tip": "Doer = subjective, receiver = objective."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Kayla loves sketching old bridges,” what kind of verbal is “sketching”?",
+     "opts": [
+      "Verb",
+      "Participle",
+      "Infinitive",
+      "Gerund"
+     ],
+     "ans": 3,
+     "hint": "What does Kayla love? Is that a thing or a description?",
+     "steps": [
+      "\"Sketching old bridges\" is what Kayla loves.",
+      "It names a thing: it works as a noun (the object).",
+      "An -ing word working as a noun is a gerund."
+     ],
+     "ex": {
+      "main": "**Gerund.** \"Sketching\" names the activity she loves, so it works as a noun.",
+      "tip": "If you can swap in \"it\" (Kayla loves it), the -ing word is a gerund."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “The howling wind kept us awake,” what kind of verbal is “howling”?",
+     "opts": [
+      "Participle",
+      "Gerund",
+      "Infinitive",
+      "Verb"
+     ],
+     "ans": 0,
+     "hint": "Does \"howling\" name something or describe something?",
+     "steps": [
+      "\"Howling\" tells which wind.",
+      "It describes a noun, so it works as an adjective.",
+      "A verb form used as an adjective is a participle."
+     ],
+     "ex": {
+      "main": "**Participle.** \"Howling\" describes the wind, so it is a present participle.",
+      "tip": "Gerund = noun; participle = adjective."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Her plan was to paint the fence by noon,” what kind of verbal is “to paint”?",
+     "opts": [
+      "Gerund",
+      "Infinitive",
+      "Participle",
+      "Verb"
+     ],
+     "ans": 1,
+     "hint": "Look at the first word of the phrase.",
+     "steps": [
+      "\"To\" + the base verb \"paint\".",
+      "It renames \"plan\", so it works as a noun.",
+      "To + a base verb is an infinitive."
+     ],
+     "ex": {
+      "main": "**Infinitive.** \"To paint\" is to + a base verb, here working as a noun.",
+      "tip": "\"To\" before a noun (\"to the store\") is a preposition, not an infinitive."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “The repaired bike leaned against the fence,” what is “repaired”?",
+     "opts": [
+      "Gerund",
+      "Present participle",
+      "Past participle",
+      "Infinitive"
+     ],
+     "ans": 2,
+     "hint": "Check the ending, then check the job.",
+     "steps": [
+      "\"Repaired\" describes the bike: an adjective job.",
+      "It ends in -ed.",
+      "An -ed verb form used as an adjective is a past participle."
+     ],
+     "ex": {
+      "main": "**Past participle.** It ends in -ed and describes the bike.",
+      "tip": "Past participles end in -ed, -en, -d, -t or -n."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “Leo practiced every night to win the regional final,” what part of speech is the infinitive “to win” acting as?",
+     "opts": [
+      "Verb",
+      "Noun",
+      "Adjective",
+      "Adverb"
+     ],
+     "ans": 3,
+     "hint": "Does it name a thing, describe a noun, or tell why?",
+     "steps": [
+      "\"To win the regional final\" tells WHY Leo practiced.",
+      "It modifies the verb \"practiced\".",
+      "A word that modifies a verb is an adverb."
+     ],
+     "ex": {
+      "main": "**Adverb.** The infinitive explains why he practiced, so it modifies the verb.",
+      "tip": "An infinitive that answers \"why?\" is usually an adverb."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence punctuates the date correctly?",
+     "opts": [
+      "The bridge opened on June 4, 1998, and closed in 2019.",
+      "The bridge opened on June 4 1998, and closed in 2019.",
+      "The bridge opened on June, 4 1998 and closed in 2019.",
+      "The bridge opened, on June 4 1998 and closed in 2019."
+     ],
+     "ans": 0,
+     "hint": "A full date in the middle of a sentence needs two commas.",
+     "steps": [
+      "The year is set off from the day: June 4, 1998.",
+      "Mid-sentence, a comma also follows the year.",
+      "No comma belongs between the month and the day."
+     ],
+     "ex": {
+      "main": "**The bridge opened on June 4, 1998, and closed in 2019.** The year is set off on both sides.",
+      "tip": "Day, then comma, then year, then comma if the sentence goes on."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does “Pepper, our neighbor’s beagle, howls at every siren” need two commas?",
+     "opts": [
+      "They separate the items in a series",
+      "They set off an appositive renaming Pepper",
+      "They mark a direct address to Pepper",
+      "They follow an introductory phrase"
+     ],
+     "ans": 1,
+     "hint": "What does \"our neighbor’s beagle\" do for \"Pepper\"?",
+     "steps": [
+      "\"Our neighbor’s beagle\" renames Pepper.",
+      "A phrase that renames a noun is an appositive.",
+      "Nobody is speaking TO Pepper, so it is not direct address.",
+      "An appositive is set off by commas on both sides."
+     ],
+     "ex": {
+      "main": "**They set off an appositive renaming Pepper.** The phrase renames the dog.",
+      "tip": "Direct address is someone being spoken to; an appositive just renames."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which comma rule explains the comma in “Malik, please pass the salt”?",
+     "opts": [
+      "Introductory phrase",
+      "Appositive",
+      "Direct address",
+      "Coordinate adjectives"
+     ],
+     "ans": 2,
+     "hint": "Is someone being spoken to?",
+     "steps": [
+      "The speaker is talking TO Malik.",
+      "A name of someone spoken to is set off with a comma.",
+      "That is the direct-address rule."
+     ],
+     "ex": {
+      "main": "**Direct address.** Malik is the person being spoken to.",
+      "tip": "The name can sit at the start, middle or end; it always gets a comma."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence punctuates the transition word correctly?",
+     "opts": [
+      "However the museum was, closed on Monday.",
+      "However the museum, was closed on Monday.",
+      "However the museum was closed, on Monday.",
+      "However, the museum was closed on Monday."
+     ],
+     "ans": 3,
+     "hint": "Where does the transition end?",
+     "steps": [
+      "\"However\" is a transition word.",
+      "A transition at the start is set off with a comma.",
+      "No other comma is needed."
+     ],
+     "ex": {
+      "main": "**However, the museum was closed on Monday.** The transition is separated from the sentence.",
+      "tip": "Therefore, however, meanwhile and finally all take the comma."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Where do commas belong in “The tired hungry hikers reached camp at dusk”?",
+     "opts": [
+      "Only between tired and hungry",
+      "Between hungry and hikers too",
+      "After hikers and after camp",
+      "Nowhere in the whole sentence"
+     ],
+     "ans": 0,
+     "hint": "Can you swap the two adjectives, or put \"and\" between them?",
+     "steps": [
+      "\"Tired and hungry hikers\" makes sense, and so does \"hungry, tired hikers\".",
+      "So tired and hungry are coordinate adjectives: a comma goes between them.",
+      "Never put a comma between the last adjective and its noun."
+     ],
+     "ex": {
+      "main": "**Only between tired and hungry.** Coordinate adjectives take a comma; the noun does not.",
+      "tip": "The \"and\" test: if \"and\" fits, so does the comma."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence fixes the misplaced modifier in “I found a gold ring walking along the beach”?",
+     "opts": [
+      "I found a gold ring, walking along the beach.",
+      "Walking along the beach, I found a gold ring.",
+      "A gold ring walking along the beach was found.",
+      "I walking along the beach found a gold ring."
+     ],
+     "ans": 1,
+     "hint": "Who was walking? Put that word right next to the phrase.",
+     "steps": [
+      "As written, the ring seems to be walking.",
+      "The person walking is \"I\".",
+      "Move the phrase so it sits right beside \"I\"."
+     ],
+     "ex": {
+      "main": "**Walking along the beach, I found a gold ring.** The phrase now sits next to the walker.",
+      "tip": "A modifier describes the nearest word, so park it next to the right one."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What is wrong with “The waiter served cake to the guests covered in sprinkles”?",
+     "opts": [
+      "The waiter seems covered in sprinkles",
+      "The cake seems to serve the guests",
+      "The guests seem covered in sprinkles",
+      "It is missing a main verb entirely"
+     ],
+     "ans": 2,
+     "hint": "Which noun does \"covered in sprinkles\" sit beside?",
+     "steps": [
+      "The phrase sits right after \"guests\".",
+      "So it seems to describe the guests.",
+      "It should describe the cake: \"served sprinkle-covered cake to the guests\"."
+     ],
+     "ex": {
+      "main": "**The guests seem covered in sprinkles.** The modifier is parked next to the wrong noun.",
+      "tip": "Read the sentence literally; the silly picture finds the error."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which revision fixes the dangling modifier in “Climbing the stairs, the backpack felt heavier with every step”?",
+     "opts": [
+      "Climbing the stairs the backpack felt heavier and heavier.",
+      "Climbing the stairs, the backpack grew heavier for Rosa.",
+      "The backpack, climbing the stairs, felt much heavier.",
+      "Climbing the stairs, Rosa felt her backpack grow heavier."
+     ],
+     "ans": 3,
+     "hint": "A backpack cannot climb. Who can?",
+     "steps": [
+      "The opening phrase needs a doer right after the comma.",
+      "Only a person can climb stairs.",
+      "Name the climber: Rosa."
+     ],
+     "ex": {
+      "main": "**Climbing the stairs, Rosa felt her backpack grow heavier.** The climber now follows the comma.",
+      "tip": "Fix a dangling modifier by naming who did the action."
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "What makes “After finishing the test, the room felt quieter” a dangling modifier?",
+     "opts": [
+      "Nobody in the sentence could have finished the test",
+      "The room sits too far from the opening phrase",
+      "It needs another comma after the word test",
+      "The verb felt is in the wrong tense here"
+     ],
+     "ans": 0,
+     "hint": "Who finished the test?",
+     "steps": [
+      "The opening phrase describes someone finishing a test.",
+      "The word after the comma is \"room\".",
+      "A room cannot finish a test, and no person is named.",
+      "The doer is missing: it dangles."
+     ],
+     "ex": {
+      "main": "**Nobody in the sentence could have finished the test.** The doer is missing.",
+      "tip": "Fix: \"After finishing the test, I noticed the room felt quieter.\""
+     }
+    },
+    {
+     "id": "q21",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which verb keeps the tense consistent? “The bell rang, the doors opened, and the students ___ into the hall.”",
+     "opts": [
+      "pour",
+      "poured",
+      "pours",
+      "will pour"
+     ],
+     "ans": 1,
+     "hint": "What tense are \"rang\" and \"opened\"?",
+     "steps": [
+      "\"Rang\" and \"opened\" are past tense.",
+      "The last verb should match.",
+      "Past tense: poured."
+     ],
+     "ex": {
+      "main": "**poured.** All three actions happen in the past.",
+      "tip": "Match the tense the sentence starts in."
+     }
+    },
+    {
+     "id": "q22",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which sentence keeps its verbs in one tense?",
+     "opts": [
+      "She opens the oven and pulled out the bread.",
+      "She opened the oven and pulls out the bread.",
+      "She opened the oven and pulled out the bread.",
+      "She will open the oven and pulled out the bread."
+     ],
+     "ans": 2,
+     "hint": "Check both verbs in each sentence.",
+     "steps": [
+      "\"Opened ... pulled\" are both past.",
+      "Every other choice mixes two tenses.",
+      "One time frame, one tense."
+     ],
+     "ex": {
+      "main": "**She opened the oven and pulled out the bread.** Both verbs are past tense.",
+      "tip": "Underline every verb and check they agree in time."
+     }
+    },
+    {
+     "id": "q23",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "In “The goalie dove, the ball hits the post, and the crowd groaned,” which verb breaks the tense, and what should it be?",
+     "opts": [
+      "hits; it should be hitting",
+      "dove; it should be dives",
+      "groaned; it should be groans",
+      "hits; it should be hit"
+     ],
+     "ans": 3,
+     "hint": "Two verbs agree. Which one is the odd one out?",
+     "steps": [
+      "\"Dove\" and \"groaned\" are past tense.",
+      "\"Hits\" is present: the odd one out.",
+      "The past tense of hit is hit."
+     ],
+     "ex": {
+      "main": "**hits; it should be hit.** \"The goalie dove, the ball hit the post, and the crowd groaned.\"",
+      "tip": "Change the odd verb, not the two that agree."
+     }
+    }
+   ],
+   "round": 24,
+   "prep": true,
+   "libv": 1,
+   "precomp": true
+  }
+ }
+}

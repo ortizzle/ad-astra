@@ -1,0 +1,1154 @@
+{
+ "v": 4,
+ "records": {
+  "unit-pc-alg-1": {
+   "id": "unit-pc-alg-1",
+   "type": "unit",
+   "updatedAt": 1796589269398,
+   "classId": "algeo",
+   "quarter": 2,
+   "title": "Pre-Comp Review · Practice Test 1",
+   "srcName": "AG2 enVision Review, All Pre-Comp Topics (Drive)",
+   "source": "Algebra & Geometry II Pre-Comp study guide (enVision Topic Reviews) and the Test 6 study guide",
+   "summary": {
+    "text": "A full mixed practice test in the proportions of the Pre-Comp study guide: Algebra 2 Topic 1 (domain and range, transformations, piecewise functions, arithmetic series, solving by graphing, linear systems), the Geometry proof lessons (vertical angles, indirect proof), similarity, the Pythagorean Theorem and trig ratios, radians and the unit circle, sinusoid graphs, an inverse-trig equation, and polynomials. The cards recap Algebra 2 Topic 1 and the two proof lessons.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Pre-Comp asks every topic since August in one sitting; practising them mixed is the honest rehearsal, because the first step on the real paper is recognising which skill a question wants.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Find domain, range, zeros and intervals of a function from its equation or graph",
+     "from": "source"
+    },
+    {
+     "text": "Write and interpret transformations y = a·f(x − h) + k",
+     "from": "source"
+    },
+    {
+     "text": "Evaluate piecewise functions and sum arithmetic series",
+     "from": "source"
+    },
+    {
+     "text": "Solve equations, inequalities and systems, including by graphing",
+     "from": "source"
+    },
+    {
+     "text": "Use vertical angles and indirect proof in short geometry arguments",
+     "from": "source"
+    },
+    {
+     "text": "Apply similarity, the Pythagorean Theorem, trig ratios and polynomial theorems",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the class Pre-Comp study guide (the enVision Topic Reviews packet) and the Test 6 study guide, both read page by page as images because the packet is a scan. Its contents page says Pre-Comp assesses Algebra 2 Topic 1, Geometry Topic 1 (lessons 1-7 and 1-8 only), Geometry Topic 7, Geometry Topic 8 (8-1 and 8-2), Algebra 2 Topic 7 (7-1 to 7-3), Algebra 2 Topic 8 (8-1) and Algebra 2 Topic 3; Topic 2 is marked \"not assessed on PC\" and Topic 4 is not listed, so neither is tested here. Every question is new: fresh numbers and scenarios, none copied from the packet. Three things worth a grown-up's eye. (1) The contents page lists \"A2 Topic 7 Review (7-1 through 7-3)\", but the pages printed under it are an Algebra 1 Topic 7 review (\"Polynomials and Factoring\": adding, multiplying and special products), not the Algebra 2 trigonometry Topic 7 she has just studied. These tests cover both: trig questions from her Topic 7, and the polynomial operations, which Algebra 2 Topic 3 assesses anyway. Worth asking the teacher which Topic 7 is meant. (2) Algebra 2 Topic 8-1 (inverse trig and solving trig equations) is on the list but no lesson material for it is in Drive and the app has no unit for it; one question per test and a recap card cover the packet's own quick review. (3) The geometry topics have no units in the app at all, so these tests are her first geometry practice here; the Test 6 study guide's key was re-derived and all 30 answers match. The ExamView Test 1b study guide in the same folder is the paper already on her shelf as the Topic 1 Test 1 Study Guide. Practice Test 1 cards recap Algebra 2 Topic 1 and Geometry lessons 1-7 and 1-8.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "One sitting, untimed, like the real thing; then read the walkthrough on every miss.",
+    "minutes": 45,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Domain, range and zeros",
+     "def": "**Domain is every x the function uses; range is every y it reaches; a zero is an x where y = 0.**\n• Read a restricted graph from its endpoints AND its turning point.\n• Between zeros the function keeps one sign: positive above the x-axis, negative below.",
+     "hint": "Domain runs left to right, range bottom to top.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -4,
+       6,
+       -2,
+       4
+      ],
+      "square": true,
+      "gx": 1,
+      "gy": 1,
+      "lx": 2,
+      "ly": 2,
+      "series": [
+       {
+        "type": "abs",
+        "a": -1,
+        "h": 1,
+        "k": 2,
+        "dom": [
+         -3,
+         5
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": -3,
+        "y": -2,
+        "label": "(−3, −2)",
+        "pos": "nw"
+       },
+       {
+        "x": 5,
+        "y": -2,
+        "label": "(5, −2)",
+        "pos": "ne"
+       },
+       {
+        "x": 1,
+        "y": 2,
+        "label": "(1, 2)",
+        "pos": "ne"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c1",
+     "term": "Average rate of change",
+     "def": "**The slope between two points of the graph: [f(b) − f(a)] ÷ (b − a).**\n• A line has the same rate on every interval; a curve does not.\n• Different rates on different intervals is the sign of a nonlinear function.",
+     "eq": "[f(b) − f(a)] / (b − a)",
+     "hint": "Rise over run, between the two ends of the interval.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Transformations of f",
+     "def": "**y = a·f(x − h) + k moves f right h, up k, stretches it by |a|, and flips it if a < 0.**\n• Inside the brackets moves sideways and runs opposite to its sign: f(x + 4) moves LEFT 4.\n• Outside moves up or down with its sign.",
+     "eq": "y = a·f(x − h) + k",
+     "hint": "Inside lies, outside tells the truth.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "What each number does",
+       "head": [
+        "Change",
+        "Effect on the graph"
+       ],
+       "rows": [
+        [
+         "f(x) + k",
+         "up k (down if k < 0)"
+        ],
+        [
+         "f(x − h)",
+         "right h (left if h < 0)"
+        ],
+        [
+         "a·f(x), |a| > 1",
+         "vertical stretch"
+        ],
+        [
+         "a·f(x), 0 < |a| < 1",
+         "vertical compression"
+        ],
+        [
+         "−f(x)",
+         "reflect across the x-axis"
+        ],
+        [
+         "f(−x)",
+         "reflect across the y-axis"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c3",
+     "term": "Piecewise-defined function",
+     "def": "**A function made of different rules on different intervals of x.**\n• To evaluate, find the interval the x belongs to FIRST, then use only that rule.\n• Watch the boundary: ≤ or < decides which piece owns the endpoint.",
+     "hint": "Which interval is x in? That picks the rule.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -5,
+       5,
+       -3,
+       6
+      ],
+      "square": true,
+      "gx": 1,
+      "gy": 1,
+      "lx": 2,
+      "ly": 2,
+      "series": [
+       {
+        "type": "line",
+        "m": 1,
+        "b": 4,
+        "dom": [
+         -5,
+         -1
+        ]
+       },
+       {
+        "type": "line",
+        "m": 0,
+        "b": 1,
+        "dom": [
+         -1,
+         4.8
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "c4",
+     "term": "Step function",
+     "def": "**A piecewise function that is constant on each interval, so its graph looks like stairs.**\n• Charges by the hour, or part of an hour, are step functions: 2 h 5 min is billed as 3 hours.\n• Each step has one closed end and one open end.",
+     "hint": "Every part of an interval costs the whole step.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Arithmetic sequence",
+     "def": "**Each term adds the same common difference d: aₙ = a₁ + (n − 1)d.**\n• Recursive form: a₁ given, aₙ = aₙ₋₁ + d.\n• The first term gets ZERO d's added, which is why it is n − 1, not n.",
+     "eq": "aₙ = a₁ + (n − 1)d",
+     "hint": "Start, then add d one time fewer than the term number.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Arithmetic series",
+     "def": "**The sum of n terms is n times the average of the first and last: Sₙ = n(a₁ + aₙ)/2.**\n• Find aₙ first with the explicit formula.\n• Forgetting to halve doubles the answer.",
+     "eq": "Sₙ = n(a₁ + aₙ) / 2",
+     "hint": "Number of terms × average of the ends.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Solving by graphing",
+     "def": "**Graph each side as its own function; the x-values where the graphs cross solve the equation.**\n• For an inequality, read where one graph sits above (or below) the other.\n• Check every crossing by substituting it back.",
+     "hint": "Two sides, two graphs, read the crossings.",
+     "from": "source",
+     "graph": {
+      "w": [
+       -2,
+       6,
+       -1,
+       5
+      ],
+      "square": true,
+      "gx": 1,
+      "gy": 1,
+      "series": [
+       {
+        "type": "abs",
+        "a": 1,
+        "h": 2,
+        "k": 0
+       },
+       {
+        "type": "line",
+        "m": 0,
+        "b": 2
+       }
+      ],
+      "pts": [
+       {
+        "x": 0,
+        "y": 2,
+        "label": "x = 0",
+        "pos": "nw"
+       },
+       {
+        "x": 4,
+        "y": 2,
+        "label": "x = 4",
+        "pos": "ne"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c8",
+     "term": "Linear systems",
+     "def": "**The solution is the point that makes BOTH equations true: where the lines cross.**\n• Substitution or elimination gets it exactly; check it in both equations.\n• Same slope, different intercept: no solution. Same line: infinitely many.",
+     "hint": "One point, both equations.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Vertical angles",
+     "def": "**Vertical angles are congruent: the opposite angles where two lines cross have equal measures.**\n• Set the two expressions EQUAL, solve, then substitute to get the angle.\n• Adjacent angles at the crossing are a linear pair instead, and add to 180°.",
+     "hint": "Across from each other: equal. Next to each other: add to 180°.",
+     "from": "source"
+    },
+    {
+     "id": "c10",
+     "term": "Linear pair and supplements",
+     "def": "**Two angles forming a straight line add to 180°; angles supplementary to the same angle are congruent.**\n• Complementary angles add to 90°.\n• The Congruent Supplements Theorem is the reason in many short proofs.",
+     "hint": "Straight line, 180°.",
+     "from": "source"
+    },
+    {
+     "id": "c11",
+     "term": "Angle Addition Postulate",
+     "def": "**If point W is inside ∠TUV, then m∠TUW + m∠WUV = m∠TUV.**\n• Segment Addition is the same idea for lengths: GH + HJ = GJ.\n• It is how a right angle split in two turns into an equation.",
+     "hint": "The parts add up to the whole.",
+     "from": "source"
+    },
+    {
+     "id": "c12",
+     "term": "Two-column proof",
+     "def": "**Each line is a statement with a reason: a given, a definition, a postulate or a theorem.**\n• Start from the givens; end on exactly what you were asked to prove.\n• Algebra steps take algebra reasons (Subtraction Property, Division Property).",
+     "hint": "Every statement needs a because.",
+     "from": "source"
+    },
+    {
+     "id": "c13",
+     "term": "Indirect proof",
+     "def": "**Assume the opposite of what you want to prove, reason until you contradict a given or a known fact, then conclude the opposite of the assumption.**\n• Proving the contrapositive (if not q, then not p) is the same idea.\n• The assumption negates the CONCLUSION, never a given.",
+     "hint": "Suppose it is false and watch it break.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "The function f(x) = −|x − 1| + 3 is graphed for −3 ≤ x ≤ 5 only. What is its range?",
+     "opts": [
+      "−1 ≤ y ≤ 3",
+      "−3 ≤ y ≤ 5",
+      "y ≤ 3",
+      "1 ≤ y ≤ 3"
+     ],
+     "ans": 0,
+     "hint": "Find the highest point, then the lowest point on the piece that is drawn.",
+     "steps": [
+      "The vertex (1, 3) is the highest point.",
+      "f(−3) = −4 + 3 = −1 and f(5) = −4 + 3 = −1.",
+      "Nothing drawn goes below −1 or above 3.",
+      "Range: −1 ≤ y ≤ 3."
+     ],
+     "ex": {
+      "main": "**−1 ≤ y ≤ 3.** The top is the vertex and the bottom is where the drawn piece stops. −3 ≤ y ≤ 5 is the domain read as the range, y ≤ 3 ignores that the graph stops at its endpoints, and 1 ≤ y ≤ 3 uses the vertex's x as a y.",
+      "tip": "Range comes from heights, so look up and down, not left and right."
+     },
+     "graph": {
+      "w": [
+       -4,
+       6,
+       -2,
+       4
+      ],
+      "square": true,
+      "gx": 1,
+      "gy": 1,
+      "lx": 2,
+      "ly": 2,
+      "series": [
+       {
+        "type": "abs",
+        "a": -1,
+        "h": 1,
+        "k": 3,
+        "dom": [
+         -3,
+         5
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": -3,
+        "y": -1
+       },
+       {
+        "x": 5,
+        "y": -1
+       }
+      ]
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "f(x) = x². Function g is f reflected across the x-axis, compressed vertically by a factor of ½, then translated 3 units right and 4 units up. Which is g?",
+     "opts": [
+      "g(x) = −½(x + 3)² + 4",
+      "g(x) = −½(x − 3)² + 4",
+      "g(x) = −2(x − 3)² + 4",
+      "g(x) = ½(x − 3)² + 4"
+     ],
+     "ans": 1,
+     "hint": "Write it as a·f(x − h) + k and decide each of a, h and k.",
+     "steps": [
+      "Reflection across the x-axis makes a negative.",
+      "Compression by ½ makes |a| = ½, so a = −½.",
+      "Right 3 means h = 3, so the bracket is (x − 3).",
+      "Up 4 means k = 4: g(x) = −½(x − 3)² + 4."
+     ],
+     "ex": {
+      "main": "**g(x) = −½(x − 3)² + 4.** (x + 3) moves left, not right; −2 is a stretch, not a compression; and ½ without the minus forgets the reflection.",
+      "tip": "Right h shows up as x − h inside the bracket."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "f(x) = 2x + 5 when x < −1; f(x) = x² − 3 when −1 ≤ x ≤ 2; f(x) = 7 − x when x > 2. What is f(−1) + f(3)?",
+     "opts": [
+      "4",
+      "7",
+      "2",
+      "12"
+     ],
+     "ans": 2,
+     "hint": "Decide which piece owns x = −1 and which owns x = 3 before you substitute.",
+     "steps": [
+      "x = −1 satisfies −1 ≤ x ≤ 2, so use x² − 3: f(−1) = 1 − 3 = −2.",
+      "x = 3 satisfies x > 2, so use 7 − x: f(3) = 4.",
+      "Add: −2 + 4 = 2."
+     ],
+     "ex": {
+      "main": "**2.** The boundary −1 belongs to the middle piece because of its ≤. 7 comes from putting −1 into the first piece, 4 from putting 3 into the middle piece, and 12 from using 7 − x for both.",
+      "tip": "The inequality sign at a boundary decides which piece owns it."
+     },
+     "graph": {
+      "w": [
+       -4,
+       6,
+       -4,
+       7
+      ],
+      "square": true,
+      "gx": 1,
+      "gy": 1,
+      "lx": 2,
+      "ly": 2,
+      "series": [
+       {
+        "type": "line",
+        "m": 2,
+        "b": 5,
+        "dom": [
+         -4,
+         -1
+        ]
+       },
+       {
+        "type": "parabola",
+        "a": 1,
+        "h": 0,
+        "k": -3,
+        "dom": [
+         -1,
+         2
+        ]
+       },
+       {
+        "type": "line",
+        "m": -1,
+        "b": 7,
+        "dom": [
+         2,
+         6
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "An arithmetic sequence starts −4, −1, 2, 5, … What is the sum of its first 20 terms?",
+     "opts": [
+      "980",
+      "53",
+      "520",
+      "490"
+     ],
+     "ans": 3,
+     "hint": "Find the 20th term, then use Sₙ = n(a₁ + aₙ)/2.",
+     "steps": [
+      "d = −1 − (−4) = 3.",
+      "a₂₀ = −4 + 19·3 = 53.",
+      "S₂₀ = 20(−4 + 53)/2 = 10·49 = 490."
+     ],
+     "ex": {
+      "main": "**490.** 53 is only the 20th term; 520 adds 20 differences instead of 19; 980 forgets to divide by 2.",
+      "tip": "There are n − 1 gaps between the first and the nth term."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "For which x is |x − 2| > ½x + 1? The two sides are graphed.",
+     "opts": [
+      "x < 2/3 or x > 6",
+      "2/3 < x < 6",
+      "x > 6 only",
+      "x < −2/3 or x > 6"
+     ],
+     "ans": 0,
+     "hint": "Find where the V crosses the line, then where the V is ABOVE it.",
+     "steps": [
+      "Right branch: x − 2 = ½x + 1 gives x = 6.",
+      "Left branch: 2 − x = ½x + 1 gives 1 = 1.5x, so x = 2/3.",
+      "The V is above the line outside the two crossings.",
+      "x < 2/3 or x > 6."
+     ],
+     "ex": {
+      "main": "**x < 2/3 or x > 6.** Between the crossings the line is on top, so 2/3 < x < 6 solves the reverse inequality. \"x > 6 only\" forgets the left branch, and −2/3 is a sign slip on that branch.",
+      "tip": "For >, keep the x-values where the first graph sits above the second."
+     },
+     "graph": {
+      "w": [
+       -2,
+       8,
+       -1,
+       6
+      ],
+      "square": true,
+      "gx": 1,
+      "gy": 1,
+      "lx": 2,
+      "ly": 2,
+      "series": [
+       {
+        "type": "abs",
+        "a": 1,
+        "h": 2,
+        "k": 0
+       },
+       {
+        "type": "line",
+        "m": 0.5,
+        "b": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Solve the system 3x − 2y = 16 and x + 4y = −4.",
+     "opts": [
+      "(−2, 4)",
+      "(4, −2)",
+      "(4, 2)",
+      "(6, 1)"
+     ],
+     "ans": 1,
+     "hint": "Solve the second equation for x and substitute.",
+     "steps": [
+      "x = −4 − 4y.",
+      "3(−4 − 4y) − 2y = 16, so −12 − 14y = 16.",
+      "y = −2, then x = −4 + 8 = 4.",
+      "Check: 3(4) − 2(−2) = 16 and 4 + 4(−2) = −4."
+     ],
+     "ex": {
+      "main": "**(4, −2).** (−2, 4) swaps the coordinates, (4, 2) drops the sign of y, and (6, 1) works in the first equation only, which is why both must be checked.",
+      "tip": "A solution has to satisfy every equation, not just one."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Two lines cross. A pair of vertical angles measure (5x − 18)° and (3x + 22)°. What is the measure of each of those two angles?",
+     "opts": [
+      "98°",
+      "20°",
+      "82°",
+      "92°"
+     ],
+     "ans": 2,
+     "hint": "Vertical angles are congruent, so set the expressions equal.",
+     "steps": [
+      "5x − 18 = 3x + 22.",
+      "2x = 40, so x = 20.",
+      "5(20) − 18 = 82, and 3(20) + 22 = 82."
+     ],
+     "ex": {
+      "main": "**82°.** 20 is x, not the angle; 98° is the supplement, the angle next to it; 92° comes from treating the vertical angles as a linear pair (adding to 180).",
+      "tip": "Solve for x, then substitute — the question asks for the angle."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Given: m∠1 + m∠2 = 180 and m∠1 = 115. You want to prove indirectly that ∠2 is not a right angle. What does the proof assume first?",
+     "opts": [
+      "m∠1 + m∠2 ≠ 180",
+      "∠2 is not a right angle",
+      "∠1 is a right angle",
+      "∠2 is a right angle"
+     ],
+     "ans": 3,
+     "hint": "An indirect proof starts by assuming the conclusion is false.",
+     "steps": [
+      "The conclusion is \"∠2 is not a right angle\".",
+      "Its opposite is \"∠2 is a right angle\".",
+      "Then m∠2 = 90, so m∠1 = 90, contradicting m∠1 = 115.",
+      "So the assumption fails: ∠2 is not a right angle."
+     ],
+     "ex": {
+      "main": "**Assume ∠2 is a right angle.** Assuming \"not a right angle\" is assuming what you are trying to prove; ∠1 is not the angle in question; and a given is never negated.",
+      "tip": "Negate the conclusion, never the givens."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Point A(−2, 6) is dilated by a scale factor of 3 with center C(1, 2). Where is A′?",
+     "opts": [
+      "(−8, 14)",
+      "(−6, 18)",
+      "(−5, 20)",
+      "(7, −6)"
+     ],
+     "ans": 0,
+     "hint": "Measure from the center to A, triple that, and measure it again from the center.",
+     "steps": [
+      "From C to A: x changes by −3, y by +4.",
+      "Triple it: −9 and +12.",
+      "Add to the center: (1 − 9, 2 + 12) = (−8, 14)."
+     ],
+     "ex": {
+      "main": "**(−8, 14).** (−6, 18) dilates about the origin instead of C; (−5, 20) triples A and then adds the center; (7, −6) measures from A toward the center, the wrong direction.",
+      "tip": "Away from a center that is not the origin: subtract the center, scale, add it back."
+     },
+     "graph": {
+      "w": [
+       -3,
+       3,
+       0,
+       8
+      ],
+      "square": true,
+      "gx": 1,
+      "gy": 1,
+      "lx": 2,
+      "ly": 2,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          1,
+          2
+         ],
+         [
+          -2,
+          6
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": -2,
+        "y": 6,
+        "label": "A",
+        "pos": "nw"
+       },
+       {
+        "x": 1,
+        "y": 2,
+        "label": "C",
+        "pos": "se"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "One triangle has angles of 48° and 71°. Another has angles of 71° and 61°. Are the triangles similar?",
+     "opts": [
+      "No, only one pair of angles matches",
+      "Yes, by AA: both have 48°, 61° and 71°",
+      "Yes, by SAS similarity",
+      "No, the angles are listed in a different order"
+     ],
+     "ans": 1,
+     "hint": "Find the missing angle in the first triangle.",
+     "steps": [
+      "The first triangle's third angle is 180 − 48 − 71 = 61°.",
+      "Both triangles have a 71° angle and a 61° angle.",
+      "Two pairs of congruent angles is enough: AA similarity."
+     ],
+     "ex": {
+      "main": "**Yes, by AA.** The third angle shows the triangles share all three angles. \"Only one pair\" stops before finding it, SAS needs side lengths that were never given, and the order angles are listed in does not matter.",
+      "tip": "Two angles fix the third, so two matching angles are enough."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "In right △ABC the right angle is at C, and the altitude CD splits hypotenuse AB into AD = 4 and DB = 16. How long is CD?",
+     "opts": [
+      "64",
+      "10",
+      "8",
+      "2√5"
+     ],
+     "ans": 2,
+     "hint": "The altitude is the geometric mean of the two pieces of the hypotenuse.",
+     "steps": [
+      "CD² = AD · DB.",
+      "CD² = 4 · 16 = 64.",
+      "CD = 8."
+     ],
+     "ex": {
+      "main": "**8.** The geometric mean of 4 and 16 is √64. 10 is their ordinary average, 64 forgets the square root, and 2√5 = √20 adds the pieces instead of multiplying them.",
+      "tip": "Altitude to the hypotenuse: altitude² = piece × piece."
+     },
+     "graph": {
+      "w": [
+       -1,
+       21,
+       -2,
+       10
+      ],
+      "square": true,
+      "gx": 2,
+      "gy": 2,
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          20,
+          0
+         ],
+         [
+          4,
+          8
+         ],
+         [
+          0,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          4,
+          8
+         ],
+         [
+          4,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "pts": [
+       {
+        "x": 0,
+        "y": 0,
+        "label": "A",
+        "pos": "sw"
+       },
+       {
+        "x": 20,
+        "y": 0,
+        "label": "B",
+        "pos": "se"
+       },
+       {
+        "x": 4,
+        "y": 8,
+        "label": "C",
+        "pos": "ne"
+       },
+       {
+        "x": 4,
+        "y": 0,
+        "label": "D",
+        "pos": "se"
+       }
+      ],
+      "lx": 4,
+      "ly": 4
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A student 1.6 m tall stands 9 m from a flagpole, exactly where the tip of her shadow meets the tip of the pole's shadow. Her shadow is 3 m long. How tall is the pole?",
+     "opts": [
+      "22.5 m",
+      "4.8 m",
+      "0.4 m",
+      "6.4 m"
+     ],
+     "ans": 3,
+     "hint": "Two similar right triangles share the shadow tip. Use whole shadows.",
+     "steps": [
+      "Her triangle: height 1.6, shadow 3.",
+      "The pole's shadow is 9 + 3 = 12 m.",
+      "h/12 = 1.6/3.",
+      "h = 12 × 1.6 ÷ 3 = 6.4 m."
+     ],
+     "ex": {
+      "main": "**6.4 m.** 4.8 m uses the 9 m gap instead of the pole's whole 12 m shadow; 0.4 m turns the ratio upside down; 22.5 m pairs a height with a shadow across the proportion.",
+      "tip": "Match height to height and shadow to shadow."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A right triangle has legs 9 cm and 40 cm. How long is its hypotenuse?",
+     "opts": [
+      "41 cm",
+      "49 cm",
+      "about 39.0 cm",
+      "1,681 cm"
+     ],
+     "ans": 0,
+     "hint": "a² + b² = c².",
+     "steps": [
+      "9² + 40² = 81 + 1,600 = 1,681.",
+      "c = √1,681 = 41.",
+      "9, 40, 41 is a Pythagorean triple."
+     ],
+     "ex": {
+      "main": "**41 cm.** 49 adds the legs without squaring; about 39.0 subtracts the squares, which finds a leg; 1,681 is c², not c.",
+      "tip": "Square, add, then take the square root."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "From a point on level ground 60 m from the base of a building, the angle of elevation to the top is 35°. About how tall is the building?",
+     "opts": [
+      "34 m",
+      "42 m",
+      "49 m",
+      "86 m"
+     ],
+     "ans": 1,
+     "hint": "The height is opposite the 35° angle and the 60 m is adjacent.",
+     "steps": [
+      "Opposite and adjacent: use tangent.",
+      "tan 35° = h / 60.",
+      "h = 60 tan 35° ≈ 42.0.",
+      "About 42 m."
+     ],
+     "ex": {
+      "main": "**42 m.** 34 m uses sine, which needs the hypotenuse; 49 m uses cosine; 86 m divides by tan 35° instead of multiplying.",
+      "tip": "Label opposite, adjacent and hypotenuse before choosing the ratio."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 225° in radians?",
+     "opts": [
+      "5π/8",
+      "4π/5",
+      "5π/4",
+      "5π/2"
+     ],
+     "ans": 2,
+     "hint": "Multiply by π/180 and simplify.",
+     "steps": [
+      "225 · π/180 = 225π/180.",
+      "Divide top and bottom by 45: 5π/4.",
+      "Check: 5π/4 is π plus a quarter of π, so 180° + 45° = 225°."
+     ],
+     "ex": {
+      "main": "**5π/4.** 4π/5 is the fraction upside down, 5π/8 divides by 360 instead of 180, and 5π/2 divides by 90.",
+      "tip": "180° is π radians."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the exact value of cos(5π/6)?",
+     "opts": [
+      "1/2",
+      "√3/2",
+      "−1/2",
+      "−√3/2"
+     ],
+     "ans": 3,
+     "hint": "Reference angle first, then the sign from the quadrant.",
+     "steps": [
+      "5π/6 is in Quadrant II.",
+      "Its reference angle is π − 5π/6 = π/6.",
+      "cos(π/6) = √3/2, and cosine is negative in Quadrant II.",
+      "cos(5π/6) = −√3/2."
+     ],
+     "ex": {
+      "main": "**−√3/2.** √3/2 forgets the Quadrant II sign; −1/2 is the value of sine's size at π/6, mixing up sine and cosine; 1/2 makes both mistakes.",
+      "tip": "Size from the reference angle, sign from the quadrant."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "What are the amplitude, period and midline of the function graphed, y = 3 cos 2x − 1?",
+     "opts": [
+      "Amplitude 3, period π, midline y = −1",
+      "Amplitude 3, period 4π, midline y = −1",
+      "Amplitude 4, period π, midline y = 0",
+      "Amplitude 6, period π, midline y = −1"
+     ],
+     "ans": 0,
+     "hint": "Amplitude is |a|, period is 2π ÷ b, and the midline is y = k.",
+     "steps": [
+      "The graph tops out at 2 and bottoms out at −4.",
+      "Midline: halfway, (2 + (−4))/2 = −1, which is k.",
+      "Amplitude: from the midline to a peak, 2 − (−1) = 3.",
+      "Period: 2π ÷ 2 = π."
+     ],
+     "ex": {
+      "main": "**Amplitude 3, period π, midline y = −1.** 4π multiplies by b instead of dividing; amplitude 4 measures from the x-axis to the top instead of from the midline; 6 is the whole height from bottom to top, which is twice the amplitude.",
+      "tip": "With a vertical shift, measure amplitude from the midline, not the x-axis."
+     },
+     "graph": {
+      "w": [
+       -0.3,
+       6.583185307179586,
+       -4.6,
+       2.6
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 1,
+      "series": [
+       {
+        "type": "trig",
+        "f": "cos",
+        "a": 3,
+        "b": 2,
+        "k": -1
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true,
+      "lx": 3.141592653589793,
+      "ly": 2
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Solve 4 sin x + 1 = 2 sin x + 2 for 0 ≤ x < 2π.",
+     "opts": [
+      "x = π/6 only",
+      "x = π/6 and x = 5π/6",
+      "x = π/6 and x = 7π/6",
+      "x = π/3 and x = 2π/3"
+     ],
+     "ans": 1,
+     "hint": "Get sin x alone, then find EVERY angle in one turn with that sine.",
+     "steps": [
+      "2 sin x = 1, so sin x = 1/2.",
+      "sin⁻¹(1/2) = π/6.",
+      "Sine is also positive in Quadrant II: π − π/6 = 5π/6.",
+      "x = π/6 and 5π/6."
+     ],
+     "ex": {
+      "main": "**π/6 and 5π/6.** The inverse key gives only π/6; 7π/6 is in Quadrant III, where sine is negative; π/3 and 2π/3 are where sin x = √3/2.",
+      "tip": "The inverse gives one angle; the unit circle gives the rest."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the end behavior of f(x) = −2x⁵ + 3x² − 7?",
+     "opts": [
+      "As x → −∞, y → −∞; as x → +∞, y → −∞",
+      "As x → −∞, y → −∞; as x → +∞, y → +∞",
+      "As x → −∞, y → +∞; as x → +∞, y → −∞",
+      "As x → −∞, y → +∞; as x → +∞, y → +∞"
+     ],
+     "ans": 2,
+     "hint": "Only the leading term −2x⁵ decides the ends.",
+     "steps": [
+      "Degree 5 is odd: the ends point opposite ways.",
+      "The leading coefficient −2 is negative: the right end falls.",
+      "So the left end rises."
+     ],
+     "ex": {
+      "main": "**Up on the left, down on the right.** Up-right would need a positive leading coefficient; both ends the same way would need an even degree.",
+      "tip": "Odd degree: opposite ends. Negative leading coefficient: falls to the right."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the remainder when x⁴ − 3x³ + 2x − 5 is divided by x + 2?",
+     "opts": [
+      "−1",
+      "−9",
+      "−29",
+      "31"
+     ],
+     "ans": 3,
+     "hint": "Remainder Theorem: the remainder is f(−2).",
+     "steps": [
+      "Dividing by x + 2 means evaluating at x = −2.",
+      "f(−2) = 16 − 3(−8) + 2(−2) − 5.",
+      "= 16 + 24 − 4 − 5 = 31."
+     ],
+     "ex": {
+      "main": "**31.** −9 is f(2), the sign of the divisor flipped; −29 leaves out the 0 placeholder for the missing x² term in synthetic division; −1 treats (−2)⁴ as −16.",
+      "tip": "Divide by x − c, evaluate at c. Here c = −2."
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the coefficient of x² in the expansion of (2x − 3)⁴?",
+     "opts": [
+      "216",
+      "−216",
+      "108",
+      "36"
+     ],
+     "ans": 0,
+     "hint": "The x² term is C(4, 2)(2x)²(−3)².",
+     "steps": [
+      "Row 4 of Pascal's Triangle is 1, 4, 6, 4, 1: the x² term uses 6.",
+      "(2x)² = 4x² and (−3)² = 9.",
+      "6 · 4 · 9 = 216."
+     ],
+     "ex": {
+      "main": "**216.** The minus disappears because −3 is squared; 108 uses 3 from the wrong row of Pascal's Triangle; 36 forgets the 6 entirely.",
+      "tip": "Raise BOTH parts of each term to their powers, signs included."
+     }
+    },
+    {
+     "id": "q21",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "f(x) = x³ − 2x² − 5x + 6 has a zero at x = 1. What are its other zeros?",
+     "opts": [
+      "2 and −3",
+      "−2 and 3",
+      "−1 and 6",
+      "1 and 6"
+     ],
+     "ans": 1,
+     "hint": "Divide by x − 1, then factor the quadratic that is left.",
+     "steps": [
+      "Synthetic division by 1: coefficients 1, −1, −6, remainder 0.",
+      "The quotient is x² − x − 6.",
+      "x² − x − 6 = (x + 2)(x − 3).",
+      "The other zeros are −2 and 3."
+     ],
+     "ex": {
+      "main": "**−2 and 3.** 2 and −3 read the factors' signs as the zeros; −1 and 6 factors the quotient as (x + 1)(x − 6), which multiplies to x² − 5x − 6; 1 and 6 just reuse numbers from the problem.",
+      "tip": "A factor (x + 2) means the zero x = −2."
+     }
+    },
+    {
+     "id": "q22",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A polynomial with rational coefficients has zeros 2 − √3 and 4i. Which numbers must also be zeros?",
+     "opts": [
+      "2 + √3 only",
+      "−2 + √3 and −4i",
+      "2 + √3 and −4i",
+      "−2 − √3 and 4"
+     ],
+     "ans": 2,
+     "hint": "Irrational and imaginary zeros come in conjugate pairs.",
+     "steps": [
+      "The conjugate of 2 − √3 flips only the radical's sign: 2 + √3.",
+      "The conjugate of 4i (that is, 0 + 4i) is −4i.",
+      "So 2 + √3 and −4i must be zeros too."
+     ],
+     "ex": {
+      "main": "**2 + √3 and −4i.** −2 + √3 negates the whole number, which a conjugate never does; \"2 + √3 only\" forgets that imaginary zeros pair up too; −2 − √3 and 4 are not conjugates of anything given.",
+      "tip": "A conjugate changes the sign of the radical or the i part only."
+     }
+    },
+    {
+     "id": "q23",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which is the factored form of 27x³ + 8?",
+     "opts": [
+      "(3x − 2)(9x² + 6x + 4)",
+      "(3x + 2)(9x² + 6x + 4)",
+      "(3x + 2)(9x² − 12x + 4)",
+      "(3x + 2)(9x² − 6x + 4)"
+     ],
+     "ans": 3,
+     "hint": "Sum of cubes: a³ + b³ = (a + b)(a² − ab + b²).",
+     "steps": [
+      "27x³ = (3x)³ and 8 = 2³, so a = 3x and b = 2.",
+      "a + b = 3x + 2.",
+      "a² − ab + b² = 9x² − 6x + 4."
+     ],
+     "ex": {
+      "main": "**(3x + 2)(9x² − 6x + 4).** The middle sign is minus for a sum; −12x is the middle of a squared binomial, which has a 2 the cubes pattern does not; (3x − 2)(9x² + 6x + 4) is the difference-of-cubes pattern, which multiplies to 27x³ − 8.",
+      "tip": "Same sign, opposite sign, always plus: SOAP."
+     }
+    }
+   ],
+   "prep": true,
+   "precomp": true,
+   "libv": 1,
+   "round": 24
+  }
+ }
+}

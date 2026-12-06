@@ -1,0 +1,902 @@
+{
+ "v": 4,
+ "records": {
+  "unit-eng-pc1": {
+   "id": "unit-eng-pc1",
+   "type": "unit",
+   "updatedAt": 1796589141172,
+   "classId": "english",
+   "quarter": 2,
+   "title": "Pre-Comp Review · Practice Test 1: Literary Elements and Devices",
+   "srcName": "Pre comps review 2026 study guide and answer key (Drive, English 8 Pre Comp Review folder)",
+   "source": "Pre comps review 2026 study guide and answer key (Drive, English 8 Pre Comp Review folder)",
+   "summary": {
+    "text": "The literary half of the class Pre-Comp study guide: character types, point of view, characterization, author and narrator, six literary devices, irony and foreshadowing.",
+    "from": "source"
+   },
+   "why": {
+    "text": "This is a whole section of the English Pre-Comp on Tuesday 12/15.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Tell protagonist, antagonist and foil apart, and judge round/flat and dynamic/static separately",
+     "from": "source"
+    },
+    {
+     "text": "Name any of the five points of view from a short passage",
+     "from": "source"
+    },
+    {
+     "text": "Tell direct from indirect characterization, and both from character dynamics",
+     "from": "source"
+    },
+    {
+     "text": "Match theme, tone, mood, diction, motif and imagery to what they do",
+     "from": "source"
+    },
+    {
+     "text": "Identify dramatic, verbal, situational and cosmic irony in a new example",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "She got 20 out of 25. Built from the class study guide \"Pre comps review 2026\" and its answer key (Drive, English 8 Pre Comp Review folder). Pages 4-7 are images and were read as rendered pages. The key’s answers are on the cards as class material; every graded question is a fresh scenario written for this app, not a copy of the guide. The guide has no vocabulary section, so Wordly Wise is not part of this review. Two answers on the key disagree with the guide’s own side notes, and both are on cards and graded nowhere: the second characterization true/false is keyed FALSE, but by the guide’s definition of indirect characterization it is TRUE; and for \"It was a dark, stormy night\" the key gives Suspense for the writer and Foreshadowing for the reader, while the side note says the writer foreshadows and the reader predicts. Worth asking her teacher which the real test expects. The irony definitions are numbered 1, 2, 2, 3 on the guide, so the key’s 3 and 4 mean the third and fourth. The To Kill a Mockingbird items stay within chapters 1 to 13.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Flip the deck once, saying each answer aloud, then take the test in one sitting.",
+    "minutes": 20,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Character types",
+     "def": "**Protagonist leads, antagonist opposes, and a foil sharpens another character by contrast.**\n• Round = depth; flat = little depth.\n• Dynamic = changes; static = stays the same.",
+     "hint": "Two separate questions: how deep, and does it change.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Seven character types (class key)",
+       "head": [
+        "Type",
+        "What it means"
+       ],
+       "rows": [
+        [
+         "Protagonist",
+         "the leading or a major character"
+        ],
+        [
+         "Antagonist",
+         "the character or force that opposes the protagonist"
+        ],
+        [
+         "Foil",
+         "enhances another character through contrast"
+        ],
+        [
+         "Round",
+         "depth, a complex personality"
+        ],
+        [
+         "Flat",
+         "little complex emotion, goals or personality"
+        ],
+        [
+         "Dynamic",
+         "changes and evolves through the story"
+        ],
+        [
+         "Static",
+         "does not change from start to end"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c1",
+     "term": "Round vs. dynamic",
+     "def": "**Round is about depth; dynamic is about change.**\n• A character can be round and static, or flat and dynamic.\n• Ask the two questions separately.",
+     "hint": "Depth is a measurement; change is a journey.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "Point of view",
+     "def": "**Who tells the story, and how much of the characters’ minds the teller can see.**\n• Narrative voice is different: the style and tone of the telling.\n• Related, but not the same thing.",
+     "hint": "Look for the pronouns, then for whose thoughts you get.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Five points of view (class key)",
+       "head": [
+        "Point of view",
+        "Clue"
+       ],
+       "rows": [
+        [
+         "First person",
+         "a character tells it with \"I\" and \"we\""
+        ],
+        [
+         "Second person",
+         "the reader is addressed as \"you\""
+        ],
+        [
+         "Third person omniscient",
+         "all-knowing: every character’s thoughts"
+        ],
+        [
+         "Third person limited",
+         "outside narrator, ONE character’s thoughts"
+        ],
+        [
+         "Third person objective",
+         "a spectator: actions only, no thoughts"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c3",
+     "term": "Direct characterization",
+     "def": "**The narrator tells you outright what a character is like.**\n• “She was the bravest girl in the class.”",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Indirect characterization",
+     "def": "**You work out what a character is like from the character’s own speech, actions and appearance.**\n• Show, don’t tell.\n• By the guide’s own definition, the statement on the key’s second true/false item is TRUE.",
+     "hint": "Indirect = you do the detective work.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Character dynamics",
+     "def": "**The interactions between characters that create tension and move the plot forward.**\n• Characterization builds ONE character.\n• Dynamics is what happens BETWEEN them.",
+     "hint": "Dynamics needs at least two people in the room.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Author and narrator",
+     "def": "**The author writes the story; the narrator tells it from inside.**\n• To Kill a Mockingbird: Harper Lee is the author, Scout Finch the narrator.\n• A narrator can be reliable or unreliable.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Six literary devices",
+     "def": "**Theme, tone, mood, diction, motif and imagery each answer a different question.**",
+     "hint": "Tone is the writer’s attitude; mood is the reader’s feeling.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Match the device (class key)",
+       "head": [
+        "Device",
+        "What it is"
+       ],
+       "rows": [
+        [
+         "Theme",
+         "the overall message about life or human nature"
+        ],
+        [
+         "Tone",
+         "the writer’s attitude toward the story"
+        ],
+        [
+         "Mood",
+         "the feeling the writer evokes in the reader"
+        ],
+        [
+         "Diction",
+         "the author’s word choice"
+        ],
+        [
+         "Motif",
+         "a feature or idea that recurs across a story"
+        ],
+        [
+         "Imagery",
+         "words that appeal to the five senses"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c8",
+     "term": "Dialogue, tone and mood",
+     "def": "**True: a character’s dialogue can set the tone of a scene, and tone shapes the mood.**\n• Tone is created through word choice, dialogue included.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Four kinds of irony",
+     "def": "**Irony is a gap between what is said, expected or known and what is real.**\n• Sarcasm is a mocking kind of verbal irony.\n• Cosmic irony is a kind of situational irony.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Four kinds of irony (class key)",
+       "head": [
+        "Irony",
+        "What happens"
+       ],
+       "rows": [
+        [
+         "Dramatic",
+         "the audience knows something the characters do not"
+        ],
+        [
+         "Verbal",
+         "a character says the opposite of what they mean"
+        ],
+        [
+         "Situational",
+         "the opposite of what you expect happens"
+        ],
+        [
+         "Cosmic",
+         "fate or the universe seems to play a cruel joke"
+        ]
+       ],
+       "rowHead": true,
+       "note": "The guide numbers its definitions 1, 2, 2, 3; the key’s 3 and 4 mean the third and fourth."
+      }
+     }
+    },
+    {
+     "id": "c10",
+     "term": "Sarcasm and cosmic irony",
+     "def": "**Sarcasm is mocking verbal irony; cosmic irony is fate playing a cruel joke.**\n• Both are sub-types the guide says some now treat as their own kinds.\n• Sarcasm needs a mocking tone; cosmic irony needs no speaker at all.",
+     "from": "source"
+    },
+    {
+     "id": "c11",
+     "term": "Foreshadowing and prediction",
+     "def": "**The writer foreshadows; the reader predicts.**\n• A hint planted by the writer is foreshadowing.\n• A reader’s guess about what comes next is a prediction.\n• The guide’s side note says this; the key’s two storm answers do not match it.",
+     "hint": "Writer plants, reader guesses.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which character type exists mainly to make another character stand out by contrast?",
+     "opts": [
+      "Foil",
+      "Antagonist",
+      "Static character",
+      "Flat character"
+     ],
+     "ans": 0,
+     "hint": "Think about what the character is FOR, not what it does in the plot.",
+     "steps": [
+      "An antagonist opposes the protagonist.",
+      "A static character simply does not change.",
+      "A flat character has little depth.",
+      "A character built to contrast with another is a foil."
+     ],
+     "ex": {
+      "main": "**Foil.** A foil sharpens another character by contrast, the way a plain frame makes a painting pop.",
+      "tip": "A foil does not have to be an enemy; best friends are often foils."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Lena is the main character of this story. What role does Marcus play?",
+     "opts": [
+      "Foil",
+      "Antagonist",
+      "Protagonist",
+      "Narrator"
+     ],
+     "ans": 1,
+     "hint": "Who is working against whom?",
+     "steps": [
+      "Lena is the protagonist.",
+      "Marcus works against her goal, day after day.",
+      "Nothing says he is there to contrast with her.",
+      "The one who opposes the protagonist is the antagonist."
+     ],
+     "ex": {
+      "main": "**Antagonist.** Marcus opposes Lena’s goal, which is the antagonist’s job.",
+      "tip": "A foil contrasts; an antagonist blocks."
+     },
+     "passage": "Every afternoon Marcus tore down the posters Lena hung for the science club, and every morning she hung new ones. By Friday he had started hiding her tape."
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which term fits Tessa?",
+     "opts": [
+      "Flat character",
+      "Static character",
+      "Dynamic character",
+      "Foil"
+     ],
+     "ans": 2,
+     "hint": "Compare Tessa in chapter one with Tessa at the end.",
+     "steps": [
+      "In chapter one she shuts the new girl out.",
+      "By the end she saves her a seat and defends her.",
+      "She has changed.",
+      "A character who changes is dynamic."
+     ],
+     "ex": {
+      "main": "**Dynamic character.** Tessa changes from cold to loyal across the story.",
+      "tip": "Change = dynamic. No change = static."
+     },
+     "passage": "In chapter one, Tessa refuses to speak to the new girl. By the last chapter she is the one saving her a seat and defending her to the whole lunch table."
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "A grumpy shopkeeper appears in three scenes, says the same two lines each time, and never reveals a thought or a goal. Which pair of labels fits him best?",
+     "opts": [
+      "Round and static",
+      "Round and dynamic",
+      "Flat and dynamic",
+      "Flat and static"
+     ],
+     "ans": 3,
+     "hint": "Answer two questions: how deep is he, and does he change?",
+     "steps": [
+      "No thoughts or goals means little depth: flat.",
+      "The same two lines every time means no change: static.",
+      "Put the two answers together."
+     ],
+     "ex": {
+      "main": "**Flat and static.** He has no depth (flat) and never changes (static).",
+      "tip": "Depth and change are separate scales; check both."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "A heroine starts out cruel and ends kind, but readers learn almost nothing about her thoughts or past. A classmate calls her round because she changes. What has the classmate mixed up?",
+     "opts": [
+      "Changing makes her dynamic; round is about depth",
+      "Changing makes her round; dynamic is about depth",
+      "Changing makes her a foil to everyone around her",
+      "Changing makes her the antagonist of the story"
+     ],
+     "ans": 0,
+     "hint": "Which label is about change, and which is about depth?",
+     "steps": [
+      "She changes, so she is dynamic.",
+      "We learn almost nothing about her, so she is not deep: flat.",
+      "The classmate used the depth word for change."
+     ],
+     "ex": {
+      "main": "**Changing makes her dynamic; round is about depth.** She is flat and dynamic.",
+      "tip": "A character can change a lot and still be thin on the page."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which point of view is this passage told from?",
+     "opts": [
+      "Second person",
+      "First person",
+      "Third person limited",
+      "Third person objective"
+     ],
+     "ans": 1,
+     "hint": "Find the pronouns, then ask whose thoughts you can see.",
+     "steps": [
+      "The narrator says \"I\" and \"my\".",
+      "The narrator is a character inside the story.",
+      "A character telling the story with \"I\" is first person."
+     ],
+     "ex": {
+      "main": "**First person.** A character inside the story tells it with \"I\".",
+      "tip": "Watch for \"I\" outside of quotation marks."
+     },
+     "passage": "I pressed my ear to the door. Whatever my brothers were planning, they were whispering, and I was sure it involved my bike."
+    },
+    {
+     "id": "q6",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which point of view is this passage told from?",
+     "opts": [
+      "Third person limited",
+      "First person",
+      "Second person",
+      "Third person omniscient"
+     ],
+     "ans": 2,
+     "hint": "Find the pronouns, then ask whose thoughts you can see.",
+     "steps": [
+      "The passage talks to \"you\".",
+      "The reader is put into the scene.",
+      "Addressing the reader as \"you\" is second person."
+     ],
+     "ex": {
+      "main": "**Second person.** The narration addresses the reader as \"you\".",
+      "tip": "Second person is rare in novels and common in instructions."
+     },
+     "passage": "You step off the bus into the cold. You count the windows of the school and wonder which one will be yours."
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which point of view is this passage told from?",
+     "opts": [
+      "First person",
+      "Third person limited",
+      "Third person objective",
+      "Third person omniscient"
+     ],
+     "ans": 3,
+     "hint": "Find the pronouns, then ask whose thoughts you can see.",
+     "steps": [
+      "The narrator uses \"he\", \"his\" and \"her\": outside the story.",
+      "We get Ravi’s hope, his sister’s plotting AND the coach’s silent counting.",
+      "Three minds at once means the narrator knows everything."
+     ],
+     "ex": {
+      "main": "**Third person omniscient.** An outside narrator reads several characters’ thoughts.",
+      "tip": "One mind = limited. Many minds = omniscient. No minds = objective."
+     },
+     "passage": "Ravi hoped no one noticed his shaking hands. Across the room, his sister was already plotting her escape, and the coach was silently counting the minutes until lunch."
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which point of view is this passage told from?",
+     "opts": [
+      "Third person objective",
+      "Third person omniscient",
+      "Third person limited",
+      "Second person"
+     ],
+     "ans": 0,
+     "hint": "Find the pronouns, then ask whose thoughts you can see.",
+     "steps": [
+      "An outside narrator uses \"her\" and \"it\".",
+      "We see actions only: setting, turning, putting down.",
+      "Nobody’s thoughts are given.",
+      "Actions with no thoughts is objective."
+     ],
+     "ex": {
+      "main": "**Third person objective.** The narrator is a spectator who reports actions and no thoughts.",
+      "tip": "Objective narration works like a camera."
+     },
+     "passage": "Nora set the envelope on the table. Her father picked it up, turned it over twice, and put it down without a word. The clock ticked."
+    },
+    {
+     "id": "q9",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which point of view is this passage told from?",
+     "opts": [
+      "Third person omniscient",
+      "Third person limited",
+      "Third person objective",
+      "First person"
+     ],
+     "ans": 1,
+     "hint": "Find the pronouns, then ask whose thoughts you can see.",
+     "steps": [
+      "The narrator is outside the story: \"Dev\", \"him\".",
+      "We get Dev’s thoughts: he wondered.",
+      "We do NOT get the dog’s; Dev cannot tell what it wants.",
+      "One character’s mind is limited."
+     ],
+     "ex": {
+      "main": "**Third person limited.** An outside narrator shows only Dev’s thoughts.",
+      "tip": "If the narrator could see the dog’s mind too, it would be omniscient."
+     },
+     "passage": "Dev wondered whether the dog would ever trust him. The dog only stared, its ears flat, and Dev could not tell what it wanted."
+    },
+    {
+     "id": "q10",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "How is this writer building the character?",
+     "opts": [
+      "Character dynamics",
+      "Indirect characterization",
+      "Direct characterization",
+      "Foreshadowing"
+     ],
+     "ans": 2,
+     "hint": "Does the narrator tell you, or make you work it out?",
+     "steps": [
+      "The narrator states the trait: \"the most generous man\".",
+      "You are told, not shown.",
+      "Telling outright is direct characterization."
+     ],
+     "ex": {
+      "main": "**Direct characterization.** The narrator says outright that he is generous.",
+      "tip": "A trait word in the narrator’s voice is the sign of direct characterization."
+     },
+     "passage": "Grandpa Leo was the most generous man on Elm Street, and everyone knew it."
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "How is this writer building the character?",
+     "opts": [
+      "Point of view",
+      "Direct characterization",
+      "Character dynamics",
+      "Indirect characterization"
+     ],
+     "ans": 3,
+     "hint": "Is any trait named, or only actions?",
+     "steps": [
+      "No trait word appears.",
+      "Jada counts her coins, gives them away, and walks home in the rain.",
+      "You work out that she is generous from what she does.",
+      "That is indirect characterization."
+     ],
+     "ex": {
+      "main": "**Indirect characterization.** Her actions show her generosity without naming it.",
+      "tip": "Indirect = shown through speech, actions and appearance."
+     },
+     "passage": "Jada counted her coins twice, then slid the whole pile across the counter for the stranger’s bus fare and walked home in the rain."
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Two rivals are forced to share a lab table, and every scene between them crackles with tension that pushes the story toward a showdown. Which term names what the writer is using?",
+     "opts": [
+      "Character dynamics",
+      "Direct characterization",
+      "Indirect characterization",
+      "Point of view"
+     ],
+     "ans": 0,
+     "hint": "Is this about one character, or about what happens between two?",
+     "steps": [
+      "The tension lives between the two rivals.",
+      "It drives the plot toward a showdown.",
+      "Interactions that create tension and move the plot are character dynamics."
+     ],
+     "ex": {
+      "main": "**Character dynamics.** The rivals’ interactions create tension and push the plot forward.",
+      "tip": "Characterization builds a person; dynamics is the spark between people."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which device is the writer’s attitude toward the subject?",
+     "opts": [
+      "Mood",
+      "Tone",
+      "Theme",
+      "Diction"
+     ],
+     "ans": 1,
+     "hint": "Whose attitude: the writer’s or the reader’s?",
+     "steps": [
+      "Mood is the reader’s feeling.",
+      "Theme is the message.",
+      "Diction is word choice.",
+      "The writer’s attitude is tone."
+     ],
+     "ex": {
+      "main": "**Tone.** Tone is the writer’s attitude; mood is what the reader feels.",
+      "tip": "Tone = the writer. Mood = the reader."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which device does this passage lean on most?",
+     "opts": [
+      "Motif",
+      "Theme",
+      "Imagery",
+      "Dramatic irony"
+     ],
+     "ans": 2,
+     "hint": "Which senses does it reach?",
+     "steps": [
+      "Fog swallowing the pier: sight.",
+      "Water slapping, a lamp buzzing: sound.",
+      "Words that appeal to the senses are imagery."
+     ],
+     "ex": {
+      "main": "**Imagery.** Sight and sound details put you on the pier.",
+      "tip": "Name the senses a passage reaches and you have found its imagery."
+     },
+     "passage": "Fog swallowed the pier. Somewhere below, water slapped the pilings, and the one working lamp buzzed and flickered."
+    },
+    {
+     "id": "q15",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "A story’s ending leaves readers with the idea that people are worth more than their worst mistakes. Which device is that idea?",
+     "opts": [
+      "Imagery",
+      "Motif",
+      "Mood",
+      "Theme"
+     ],
+     "ans": 3,
+     "hint": "Is it a recurring object, a feeling, or a message about life?",
+     "steps": [
+      "It is a lesson about human nature.",
+      "It is not an object that recurs (motif).",
+      "It is not a feeling (mood) or a sense detail (imagery).",
+      "A message about life is a theme."
+     ],
+     "ex": {
+      "main": "**Theme.** The overall message about life or human nature is the theme.",
+      "tip": "State a theme as a full sentence about life, not one word."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "A writer calls the same old car a \"rattletrap\" in one draft and a \"classic\" in another. Which device changed, and what changed along with it?",
+     "opts": [
+      "Diction, and with it the tone",
+      "Imagery, and with it the theme",
+      "Motif, and with it the mood",
+      "Theme, and with it the plot"
+     ],
+     "ans": 0,
+     "hint": "What exactly did the writer swap out?",
+     "steps": [
+      "Only one word changed: word choice is diction.",
+      "\"Rattletrap\" sounds mocking; \"classic\" sounds admiring.",
+      "The writer’s attitude, the tone, changed with the word."
+     ],
+     "ex": {
+      "main": "**Diction, and with it the tone.** Word choice carries the writer’s attitude.",
+      "tip": "Tone is created through the author’s word choice."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What kind of irony is this?",
+     "opts": [
+      "Verbal irony",
+      "Dramatic irony",
+      "Situational irony",
+      "Cosmic irony"
+     ],
+     "ans": 1,
+     "hint": "Who knows what?",
+     "steps": [
+      "The audience can see the burglar.",
+      "The homeowner cannot.",
+      "The audience knowing what a character does not is dramatic irony."
+     ],
+     "ex": {
+      "main": "**Dramatic irony.** You know about the burglar; the homeowner does not.",
+      "tip": "Dramatic irony lives in the gap between audience and character."
+     },
+     "passage": "In a movie, the audience watches a burglar slip into the hall closet while the homeowner tells a friend on the phone how safe the neighborhood is."
+    },
+    {
+     "id": "q18",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What kind of irony is this?",
+     "opts": [
+      "Situational irony",
+      "Dramatic irony",
+      "Verbal irony",
+      "Cosmic irony"
+     ],
+     "ans": 2,
+     "hint": "Does Omar mean what he says?",
+     "steps": [
+      "Omar has just tripped in front of everyone.",
+      "He calls himself graceful: the opposite of what happened.",
+      "Saying the opposite of what you mean is verbal irony."
+     ],
+     "ex": {
+      "main": "**Verbal irony.** He says the opposite of what he means (a mocking kind, sarcasm).",
+      "tip": "Verbal irony is always something SAID."
+     },
+     "passage": "After tripping over his own shoelace in front of the whole class, Omar bows and says, \"Graceful as always.\""
+    },
+    {
+     "id": "q19",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What kind of irony is this?",
+     "opts": [
+      "Sarcasm",
+      "Dramatic irony",
+      "Verbal irony",
+      "Situational irony"
+     ],
+     "ans": 3,
+     "hint": "Is anything said, or did events turn out backwards?",
+     "steps": [
+      "Nobody says anything ironic.",
+      "A traffic-safety teacher is the last person you expect to speed.",
+      "An outcome opposite to what you expect is situational irony."
+     ],
+     "ex": {
+      "main": "**Situational irony.** The result is the opposite of what you would expect.",
+      "tip": "Situational irony is in events, not in words."
+     },
+     "passage": "A driving instructor who teaches traffic safety gets a speeding ticket on the way to teach the class."
+    },
+    {
+     "id": "q20",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "What kind of irony is this?",
+     "opts": [
+      "Cosmic irony",
+      "Verbal irony",
+      "Dramatic irony",
+      "Sarcasm"
+     ],
+     "ans": 0,
+     "hint": "Who seems to be behind the twist?",
+     "steps": [
+      "Nobody says anything ironic, so it is not verbal or sarcasm.",
+      "The reader knows nothing the sailor does not.",
+      "Fate seems to play a cruel joke on him.",
+      "That is cosmic irony, a kind of situational irony."
+     ],
+     "ex": {
+      "main": "**Cosmic irony.** The universe seems to save him only to strike him down.",
+      "tip": "Cosmic irony feels like fate is laughing."
+     },
+     "passage": "A sailor survives a shipwreck, swims for two days, finally reaches the shore, and is struck by lightning the moment he stands up on the sand."
+    },
+    {
+     "id": "q21",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "What separates sarcasm from other verbal irony?",
+     "opts": [
+      "Saying the opposite of what you mean",
+      "A mocking tone meant to sting",
+      "The audience knowing more than the speaker",
+      "Fate seeming to play a cruel joke"
+     ],
+     "ans": 1,
+     "hint": "All verbal irony says the opposite. What does sarcasm add?",
+     "steps": [
+      "Every kind of verbal irony says the opposite of what is meant.",
+      "Sarcasm adds a \"mean\" or mocking tone.",
+      "The other two options describe dramatic and cosmic irony."
+     ],
+     "ex": {
+      "main": "**A mocking tone meant to sting.** Sarcasm is verbal irony said with a mocking edge.",
+      "tip": "All sarcasm is verbal irony; not all verbal irony is sarcasm."
+     }
+    },
+    {
+     "id": "q22",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What is the writer doing with the extra flashlight?",
+     "opts": [
+      "Flashback",
+      "Prediction",
+      "Foreshadowing",
+      "Verbal irony"
+     ],
+     "ans": 2,
+     "hint": "Who plants the hint: the writer or the reader?",
+     "steps": [
+      "The flashlight and the gray sky hint that the hike may run late.",
+      "The writer planted the hint.",
+      "A hint the writer plants about what comes later is foreshadowing."
+     ],
+     "ex": {
+      "main": "**Foreshadowing.** The writer plants a hint of trouble ahead.",
+      "tip": "The writer foreshadows; the reader predicts."
+     },
+     "passage": "Before the hike, Grandma tucked an extra flashlight into Ben’s pack. \"Just in case,\" she said, glancing at the gray sky."
+    },
+    {
+     "id": "q23",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Who narrates To Kill a Mockingbird, and who wrote it?",
+     "opts": [
+      "Jem Finch narrates; Harper Lee wrote it",
+      "Harper Lee narrates; Scout Finch wrote it",
+      "Atticus Finch narrates; Harper Lee wrote it",
+      "Scout Finch narrates; Harper Lee wrote it"
+     ],
+     "ans": 3,
+     "hint": "The narrator is inside the story; the author is not.",
+     "steps": [
+      "The author is the real person who wrote the novel: Harper Lee.",
+      "The narrator is the character telling it: Scout.",
+      "Scout is the \"I\" of the novel."
+     ],
+     "ex": {
+      "main": "**Scout Finch narrates; Harper Lee wrote it.** The author creates the story; the narrator tells it.",
+      "tip": "An author is a real person; a narrator is a voice inside the book."
+     }
+    },
+    {
+     "id": "q24",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which point of view is To Kill a Mockingbird told in?",
+     "opts": [
+      "First person",
+      "Third person omniscient",
+      "Third person limited",
+      "Second person"
+     ],
+     "ans": 0,
+     "hint": "Who tells the story, and with which pronoun?",
+     "steps": [
+      "Scout, a character in the story, tells it.",
+      "She uses \"I\" and \"we\".",
+      "A character telling her own story is first person."
+     ],
+     "ex": {
+      "main": "**First person.** Scout narrates her own story, looking back as a grown-up.",
+      "tip": "First person limits you to what Scout knew and noticed."
+     }
+    }
+   ],
+   "round": 25,
+   "prep": true,
+   "libv": 1,
+   "precomp": true
+  }
+ }
+}

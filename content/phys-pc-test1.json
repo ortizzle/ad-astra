@@ -1,0 +1,1085 @@
+{
+ "v": 4,
+ "records": {
+  "unit-phys-pc-t1": {
+   "id": "unit-phys-pc-t1",
+   "type": "unit",
+   "updatedAt": 1796589343758,
+   "classId": "physics",
+   "quarter": 2,
+   "prep": true,
+   "precomp": true,
+   "libv": 1,
+   "title": "Pre-Comp Review · Practice Test 1",
+   "srcName": "PreComp Objectives, PreComp Breakdown and the Pre-Comprehensive Review (Physics 8, Drive)",
+   "source": "Physics 8 Pre-Comp review materials",
+   "summary": {
+    "text": "A full practice Pre-Comp across the semester. It follows the school's Pre-Comp breakdown: lab skills, 1D motion (basics, equations, graphs), 2D motion (trig, vectors, projectiles) and dynamics (types of forces, gravity, the three laws, N2L in one and two dimensions), with projectiles and Newton's second law weighted most. ",
+    "from": "source"
+   },
+   "why": {
+    "text": "A test-length set of fresh problems is the closest thing to the real exam: it makes you decide which idea each question wants, not just apply the one you studied last.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Read slope and area off position, velocity and acceleration graphs.",
+     "from": "source"
+    },
+    {
+     "text": "Choose and use the right kinematic equation.",
+     "from": "source"
+    },
+    {
+     "text": "Resolve vectors with trig and solve horizontal and angled projectiles.",
+     "from": "source"
+    },
+    {
+     "text": "Apply Newton's three laws, gravity and Hooke's law, in one and two dimensions.",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Fresh practice built for the Pre-Comp (Physics, Wed 12/16) from the school's PreComp Breakdown (the topic weights) and PreComp Objectives (the recap cards follow its sections). Every number is new: none of the review packet's or the study guide's own problems is reused, every answer was computed and checked, and every wrong option is a named slip. g = 9.8 m/s². Momentum and impulse are on the study guide but not on the breakdown, so no practice item asks about them (a card on the Review Packet unit covers them). Force diagrams are described in words or given as component tables, because the app's graphs cannot draw arrowheads. This test's recap cards cover motion, units and the lab.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Treat it like the real test: one sitting, a calculator in degrees mode, and the formula sheet. Then flip the cards for anything you missed.",
+    "minutes": 35,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Independent, dependent and controlled variables",
+     "def": "**The independent variable is what you change on purpose; the dependent variable is what you measure.**\n• Controlled variables are kept the same so only one thing changes at a time.\n• In \"How does X affect Y?\", X is independent and Y is dependent.",
+     "hint": "I change it, then the Data responds.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "A testable hypothesis",
+     "def": "**A prediction you can check with a measurement: \"If I change X, then Y will …\"**\n• It names both variables and a direction.\n• Opinions (\"best\", \"fun\") cannot be measured, so they are not hypotheses.",
+     "hint": "If you cannot measure it, you cannot test it.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Trials, error and reliability",
+     "def": "**Repeat each trial several times and average, so one bad run cannot decide the result.**\n• Name a real source of error (reaction time, friction, reading a scale) and a fix for it.\n• Measured quantities come from an instrument; calculated ones come from a formula.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Fundamental and derived SI units",
+     "def": "**Base units stand alone (kg, m, s, A, K, mol, cd); derived units are built from them.**\n• newton: N = kg·m/s²\n• joule: J = N·m = kg·m²/s²\n• watt: W = J/s = kg·m²/s³",
+     "eq": "1 N = 1 kg·m/s²",
+     "hint": "Build each from its defining equation: F = ma, W = Fd, P = W/t.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Distance and displacement",
+     "def": "**Distance is the total path (a scalar); displacement is the straight-line change in position, with a direction (a vector).**\n• Walk 5 m east then 5 m west: distance 10 m, displacement 0 m.",
+     "eq": "Δx = x_f − x_i",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Speed and velocity",
+     "def": "**Speed is distance ÷ time; velocity is displacement ÷ time, with a direction.**\n• A full lap has a large average speed but zero average velocity.",
+     "eq": "v_avg = Δx / Δt",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Acceleration and its direction",
+     "def": "**Acceleration is the rate of change of velocity: a = Δv / Δt.**\n• Same direction as the velocity → speeding up.\n• Opposite direction to the velocity → slowing down.\n• Negative acceleration does not mean \"moving backward\".",
+     "eq": "a = (v_f − v_i) / t",
+     "hint": "Same signs speed up; opposite signs slow down.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Constant velocity or accelerating?",
+     "def": "**Constant velocity means equal displacements in equal times, in a straight line.**\n• Data: the position changes by the same amount every second.\n• Speeding up, slowing down or turning are all acceleration.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "The three kinematic equations",
+     "def": "**Pick the equation that leaves out the one quantity the problem never mentions.**\n• v_f = v_i + at (no Δx)\n• Δx = v_i t + ½at² (no v_f)\n• v_f² = v_i² + 2aΔx (no t)",
+     "eq": "v_f = v_i + at   ·   Δx = v_i t + ½at²   ·   v_f² = v_i² + 2aΔx",
+     "hint": "List v_i, v_f, a, t, Δx. Cross out the missing one.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Slope on a motion graph",
+     "def": "**Slope of a position–time graph is velocity; slope of a velocity–time graph is acceleration.**\n• Positive slope, negative slope or zero slope each mean something: forward, backward, at rest (p–t).\n• Slope = rise ÷ run, with the units of the y-axis over the x-axis.",
+     "from": "source"
+    },
+    {
+     "id": "c10",
+     "term": "Area under a motion graph",
+     "def": "**Area under a velocity–time graph is displacement; area under an acceleration–time graph is change in velocity.**\n• Split the shape into rectangles and triangles and add.\n• Area below the time axis counts as negative.",
+     "from": "source",
+     "graph": {
+      "w": [
+       0,
+       10,
+       0,
+       8
+      ],
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          8
+         ],
+         [
+          10,
+          8
+         ]
+        ]
+       }
+      ],
+      "xl": "Time (s)",
+      "yl": "Velocity (m/s)",
+      "gx": 2,
+      "gy": 2,
+      "pts": [
+       {
+        "x": 2,
+        "y": 4,
+        "label": "triangle"
+       },
+       {
+        "x": 7,
+        "y": 4,
+        "label": "rectangle"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c11",
+     "term": "Units of slope and area",
+     "def": "**Units of slope = y-units ÷ x-units; units of area = y-units × x-units.**\n• v–t slope: (m/s) ÷ s = m/s²\n• v–t area: (m/s) × s = m\n• a–t area: (m/s²) × s = m/s",
+     "from": "source"
+    },
+    {
+     "id": "c12",
+     "term": "Reading a position–time graph",
+     "def": "**Flat means at rest; a straight slope means constant velocity; a curve means the velocity is changing.**\n• Steeper = faster. Sloping down = moving in the negative direction.",
+     "from": "source",
+     "graph": {
+      "w": [
+       0,
+       9,
+       0,
+       9
+      ],
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          9
+         ],
+         [
+          6,
+          9
+         ],
+         [
+          9,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "Time (s)",
+      "yl": "Position (m)",
+      "gx": 1,
+      "gy": 3
+     }
+    },
+    {
+     "id": "c13",
+     "term": "Free fall near Earth",
+     "def": "**A falling object speeds up by 9.8 m/s every second, downward (g = 9.8 m/s²).**\n• From rest: v = gt and Δy = ½gt².\n• Ignoring air, every mass falls with the same acceleration.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "A student tests whether raising a ramp higher changes how long a cart takes to reach the bottom. She times five runs at each height. What is the dependent variable?",
+     "opts": [
+      "The time the cart takes to reach the bottom",
+      "The height of the ramp",
+      "The mass of the cart",
+      "The number of runs at each height"
+     ],
+     "ans": 0,
+     "hint": "Which quantity does she read off the stopwatch?",
+     "steps": [
+      "The question is \"Does ramp height change the time?\"",
+      "She chooses the height, so height is independent.",
+      "She measures the time, so time is dependent."
+     ],
+     "ex": {
+      "main": "**The time is dependent: it is what she measures.** The height is what she changes, the cart's mass is kept the same (controlled), and the number of runs is part of the procedure.",
+      "tip": "In \"Does X change Y?\", Y is the dependent variable."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which combination of SI base units equals one newton?",
+     "opts": [
+      "kg·m/s",
+      "kg·m/s²",
+      "kg·m²/s²",
+      "kg/s²"
+     ],
+     "ans": 1,
+     "hint": "Start from F = ma.",
+     "steps": [
+      "F = ma, so a newton is a kilogram times an acceleration.",
+      "Acceleration is in m/s².",
+      "So 1 N = 1 kg·m/s²."
+     ],
+     "ex": {
+      "main": "**1 N = 1 kg·m/s², straight from F = ma.** kg·m/s is momentum, kg·m²/s² is a joule (force × distance), and kg/s² has lost the meter.",
+      "tip": "Build a derived unit from its defining equation."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A runner jogs 120 m east, then turns and jogs 50 m west. The whole run takes 34 s. What is her average velocity?",
+     "opts": [
+      "3.5 m/s east",
+      "5.0 m/s east",
+      "2.1 m/s east",
+      "2.1 m/s west"
+     ],
+     "ans": 2,
+     "hint": "Velocity uses displacement, not distance.",
+     "steps": [
+      "Displacement = 120 m east − 50 m west = 70 m east.",
+      "Average velocity = 70 m ÷ 34 s ≈ 2.1 m/s.",
+      "She ends up east of the start, so the direction is east."
+     ],
+     "ex": {
+      "main": "**2.1 m/s east: 70 m of displacement in 34 s.** 5.0 m/s uses the 170 m distance (that is average speed), 3.5 m/s ignores the trip back, and \"west\" has the direction backwards.",
+      "tip": "Distance → speed. Displacement → velocity."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A cart moves in the negative direction and its speed is increasing. What is the sign of its acceleration?",
+     "opts": [
+      "It cannot be known without numbers",
+      "Positive",
+      "Zero",
+      "Negative"
+     ],
+     "ans": 3,
+     "hint": "Speeding up means the acceleration points the same way as the velocity.",
+     "steps": [
+      "The velocity is negative.",
+      "Speeding up means acceleration and velocity point the same way.",
+      "So the acceleration is negative too."
+     ],
+     "ex": {
+      "main": "**Negative: speeding up means the acceleration has the same sign as the velocity.** \"Positive because it is speeding up\" is the common slip. A negative acceleration only means \"slowing down\" when the velocity is positive.",
+      "tip": "Same signs: speeding up. Opposite signs: slowing down."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A sled starts at 3.0 m/s, accelerates at 0.80 m/s² and slides 25 m. Which equation finds its final speed in one step?",
+     "opts": [
+      "v_f² = v_i² + 2aΔx",
+      "v_f = v_i + at",
+      "Δx = v_i t + ½at²",
+      "a = Δv / Δt"
+     ],
+     "ans": 0,
+     "hint": "Which quantity is never mentioned?",
+     "steps": [
+      "Given: v_i, a and Δx. Wanted: v_f.",
+      "The time t is never mentioned.",
+      "The equation without t is v_f² = v_i² + 2aΔx."
+     ],
+     "ex": {
+      "main": "**v_f² = v_i² + 2aΔx is the only one without time.** Each of the others needs t, which the problem never gives.",
+      "tip": "Cross out the missing quantity, then pick the equation that does not use it."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A skateboarder moving at 2.0 m/s accelerates at 1.5 m/s² over 18 m. What is her final speed?",
+     "opts": [
+      "7.3 m/s",
+      "7.6 m/s",
+      "58.0 m/s",
+      "5.6 m/s"
+     ],
+     "ans": 1,
+     "hint": "No time is given: use v_f² = v_i² + 2aΔx.",
+     "steps": [
+      "v_f² = (2.0)² + 2(1.5)(18) = 4 + 54 = 58",
+      "v_f = √58",
+      "v_f ≈ 7.6 m/s"
+     ],
+     "ex": {
+      "main": "**About 7.6 m/s.** 7.3 m/s forgets her starting speed, 58.0 forgets the square root, and 5.6 m/s drops the 2 in 2aΔx.",
+      "tip": "Square root last: the equation gives v_f², not v_f."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Using the position–time graph shown, what is the object's velocity from 0 s to 4 s?",
+     "opts": [
+      "12.0 m/s",
+      "3.5 m/s",
+      "3.0 m/s",
+      "0.33 m/s"
+     ],
+     "ans": 2,
+     "hint": "Slope = change in position ÷ change in time.",
+     "steps": [
+      "At 0 s the position is 2 m; at 4 s it is 14 m.",
+      "Δx = 14 − 2 = 12 m over Δt = 4 s.",
+      "v = 12 ÷ 4 = 3.0 m/s."
+     ],
+     "ex": {
+      "main": "**3.0 m/s, the slope.** 3.5 m/s divides the final position by the time (it forgets the 2 m start), 12.0 is just the rise, and 0.33 is run over rise.",
+      "tip": "Slope uses the CHANGE in position, not the position."
+     },
+     "graph": {
+      "w": [
+       0,
+       12,
+       0,
+       14
+      ],
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          2
+         ],
+         [
+          4,
+          14
+         ],
+         [
+          8,
+          14
+         ],
+         [
+          12,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "Time (s)",
+      "yl": "Position (m)",
+      "gx": 2,
+      "gy": 2
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "During which interval on the position–time graph shown is the object moving in the negative direction?",
+     "opts": [
+      "It never moves in the negative direction",
+      "0 s to 4 s",
+      "4 s to 8 s",
+      "8 s to 12 s"
+     ],
+     "ans": 3,
+     "hint": "Look for the segment that slopes downward.",
+     "steps": [
+      "0–4 s slopes up: positive direction.",
+      "4–8 s is flat: at rest.",
+      "8–12 s slopes down: negative direction."
+     ],
+     "ex": {
+      "main": "**8 s to 12 s, where the line slopes down.** Position is falling back toward zero, so the velocity is negative. The flat 4–8 s stretch is rest, not reverse.",
+      "tip": "A downward slope on a position graph means negative velocity."
+     },
+     "graph": {
+      "w": [
+       0,
+       12,
+       0,
+       14
+      ],
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          2
+         ],
+         [
+          4,
+          14
+         ],
+         [
+          8,
+          14
+         ],
+         [
+          12,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "Time (s)",
+      "yl": "Position (m)",
+      "gx": 2,
+      "gy": 2
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the object's displacement from 0 s to 14 s on the velocity–time graph shown?",
+     "opts": [
+      "120 m",
+      "168 m",
+      "72 m",
+      "96 m"
+     ],
+     "ans": 0,
+     "hint": "Displacement is the area under the line: two triangles and a rectangle.",
+     "steps": [
+      "0–4 s: triangle ½ × 4 × 12 = 24 m.",
+      "4–10 s: rectangle 6 × 12 = 72 m.",
+      "10–14 s: triangle ½ × 4 × 12 = 24 m.",
+      "Total: 24 + 72 + 24 = 120 m."
+     ],
+     "ex": {
+      "main": "**120 m.** 168 m treats the whole thing as one rectangle, 72 m keeps only the rectangle, and 96 m forgets the last triangle.",
+      "tip": "Area under v–t = displacement. Break it into simple shapes."
+     },
+     "graph": {
+      "w": [
+       0,
+       14,
+       0,
+       12
+      ],
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          12
+         ],
+         [
+          10,
+          12
+         ],
+         [
+          14,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "Time (s)",
+      "yl": "Velocity (m/s)",
+      "gx": 2,
+      "gy": 2
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the object's acceleration from 10 s to 14 s on the velocity–time graph shown?",
+     "opts": [
+      "3.0 m/s²",
+      "−3.0 m/s²",
+      "−0.33 m/s²",
+      "12.0 m/s²"
+     ],
+     "ans": 1,
+     "hint": "Slope of v–t = acceleration. Watch the sign.",
+     "steps": [
+      "At 10 s, v = 12 m/s; at 14 s, v = 0 m/s.",
+      "Δv = 0 − 12 = −12 m/s over 4 s.",
+      "a = −12 ÷ 4 = −3.0 m/s²."
+     ],
+     "ex": {
+      "main": "**−3.0 m/s²: the line slopes down, so it is slowing.** +3.0 loses the sign, −0.33 is run over rise, and 12 is a velocity read off the graph, not a slope.",
+      "tip": "Down-sloping v–t line: negative acceleration."
+     },
+     "graph": {
+      "w": [
+       0,
+       14,
+       0,
+       12
+      ],
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          12
+         ],
+         [
+          10,
+          12
+         ],
+         [
+          14,
+          0
+         ]
+        ]
+       }
+      ],
+      "xl": "Time (s)",
+      "yl": "Velocity (m/s)",
+      "gx": 2,
+      "gy": 2
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What are the units of the slope of a velocity–time graph whose axes are in m/s and s?",
+     "opts": [
+      "m",
+      "m/s",
+      "m/s²",
+      "m·s"
+     ],
+     "ans": 2,
+     "hint": "Slope = y-units ÷ x-units.",
+     "steps": [
+      "y-axis: m/s. x-axis: s.",
+      "(m/s) ÷ s = m/s².",
+      "That is the unit of acceleration."
+     ],
+     "ex": {
+      "main": "**m/s², the unit of acceleration.** Multiplying instead (m/s × s = m) gives the unit of the AREA, which is displacement.",
+      "tip": "Slope divides the units; area multiplies them."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ramp is 6.0 m long and makes a 22° angle with the floor. How high is the top of the ramp above the floor?",
+     "opts": [
+      "16.0 m",
+      "5.6 m",
+      "2.4 m",
+      "2.2 m"
+     ],
+     "ans": 3,
+     "hint": "The ramp is the hypotenuse; the height is opposite the angle.",
+     "steps": [
+      "Opposite = hypotenuse × sin θ.",
+      "h = 6.0 × sin 22°",
+      "h ≈ 2.2 m"
+     ],
+     "ex": {
+      "main": "**About 2.2 m, using sine.** 5.6 m uses cosine (that is the ramp's floor length), 2.4 m uses tangent, and 16.0 m divides by the sine.",
+      "tip": "SOH: sine links the opposite side and the hypotenuse."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A hiker walks 9 km north and then 12 km east. What is the magnitude of her displacement?",
+     "opts": [
+      "15 km",
+      "21 km",
+      "3 km",
+      "10.5 km"
+     ],
+     "ans": 0,
+     "hint": "The two legs are perpendicular: use the Pythagorean theorem.",
+     "steps": [
+      "The legs meet at a right angle.",
+      "R² = 9² + 12² = 81 + 144 = 225",
+      "R = √225 = 15 km"
+     ],
+     "ex": {
+      "main": "**15 km.** 21 km adds the legs (that is the distance walked), 3 km subtracts them, and 10.5 km averages them.",
+      "tip": "Perpendicular vectors add by Pythagoras, never by plain addition."
+     },
+     "graph": {
+      "w": [
+       0,
+       14,
+       0,
+       11
+      ],
+      "gx": 2,
+      "gy": 2,
+      "square": true,
+      "xl": "East (km)",
+      "yl": "North (km)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          9
+         ],
+         [
+          12,
+          9
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          12,
+          9
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 0,
+        "y": 9,
+        "label": "turn",
+        "pos": "ne"
+       },
+       {
+        "x": 12,
+        "y": 9,
+        "label": "end",
+        "pos": "se"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A drone flies with components of 5.0 m/s east and 8.0 m/s north. What is the direction of its velocity?",
+     "opts": [
+      "32° north of east",
+      "58° north of east",
+      "51° north of east",
+      "58° south of east"
+     ],
+     "ans": 1,
+     "hint": "tan θ = opposite ÷ adjacent, measured from the east axis.",
+     "steps": [
+      "Measured from east, the north component is opposite the angle.",
+      "tan θ = 8.0 ÷ 5.0 = 1.6",
+      "θ = tan⁻¹(1.6) ≈ 58° north of east."
+     ],
+     "ex": {
+      "main": "**58° north of east.** 32° puts the east component on top (it is the angle from north), 51° uses cos⁻¹(5/8) as if 8 were the hypotenuse, and \"south\" points the wrong way.",
+      "tip": "Name the axis you measured from, or the angle means nothing."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A marble rolls off a 1.8 m high shelf at 3.5 m/s. How far from the foot of the shelf does it land? (Ignore air resistance.)",
+     "opts": [
+      "5.8 m",
+      "1.3 m",
+      "2.1 m",
+      "6.3 m"
+     ],
+     "ans": 2,
+     "hint": "Find the fall time from the height first.",
+     "steps": [
+      "It leaves horizontally, so vertically it starts from rest.",
+      "1.8 = ½(9.8)t², so t = √(3.6 ÷ 9.8) ≈ 0.61 s.",
+      "Range = 3.5 m/s × 0.61 s ≈ 2.1 m."
+     ],
+     "ex": {
+      "main": "**About 2.1 m.** 1.3 m forgets the square root on the time, 5.8 m divides the speed by the time, and 6.3 m multiplies the speed by the height.",
+      "tip": "Vertical gives the time; horizontal uses it."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A soccer ball is kicked at 18 m/s, 40° above the horizontal. Ignoring air resistance, what is its velocity at the very top of its path?",
+     "opts": [
+      "11.6 m/s, horizontal",
+      "0 m/s",
+      "18.0 m/s, horizontal",
+      "13.8 m/s, horizontal"
+     ],
+     "ans": 3,
+     "hint": "At the top only the vertical part is zero.",
+     "steps": [
+      "At the peak the vertical velocity is 0.",
+      "The horizontal velocity never changes: 18 cos 40°.",
+      "18 × cos 40° ≈ 13.8 m/s, pointing horizontally."
+     ],
+     "ex": {
+      "main": "**13.8 m/s, horizontal.** \"0 m/s\" forgets that the ball is still moving sideways, 18.0 m/s ignores the angle, and 11.6 m/s uses sine (the vertical part, which is the part that is zero).",
+      "tip": "At the peak: v_y = 0, v_x unchanged."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ball is launched at 26 m/s, 50° above the horizontal, and lands at launch height 4.06 s later. How far away does it land?",
+     "opts": [
+      "67.9 m",
+      "105.6 m",
+      "80.9 m",
+      "33.9 m"
+     ],
+     "ans": 0,
+     "hint": "Range = horizontal velocity × time in the air.",
+     "steps": [
+      "v_x = 26 cos 50° ≈ 16.7 m/s.",
+      "It keeps that horizontal speed for the whole 4.06 s.",
+      "Range ≈ 16.7 × 4.06 ≈ 67.9 m."
+     ],
+     "ex": {
+      "main": "**About 67.9 m.** 105.6 m uses the full 26 m/s as if it were horizontal, 80.9 m uses the vertical component, and 33.9 m uses only the time to the top.",
+      "tip": "Only v_x carries the ball sideways, and it carries it for the whole flight."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A worker pushes a 20 kg crate across a floor at constant speed. The coefficient of kinetic friction is 0.35. How large is the friction force?",
+     "opts": [
+      "7.0 N",
+      "68.6 N",
+      "196.0 N",
+      "560.0 N"
+     ],
+     "ans": 1,
+     "hint": "Ff = μFn, and on a level floor Fn equals the weight.",
+     "steps": [
+      "Fn = mg = 20 × 9.8 = 196 N.",
+      "Ff = μFn = 0.35 × 196",
+      "Ff = 68.6 N."
+     ],
+     "ex": {
+      "main": "**68.6 N.** 7.0 N multiplies μ by the mass instead of the normal force, 196.0 N is the weight, and 560.0 N divides by μ.",
+      "tip": "Friction uses the normal force in newtons, never the mass."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A spring is stretched by hanging weights. Using the data in the table, what is its spring constant?",
+     "opts": [
+      "2.2 N/m",
+      "0.45 N/m",
+      "45 N/m",
+      "0.022 N/m"
+     ],
+     "ans": 2,
+     "hint": "k = F ÷ x, with x in meters.",
+     "steps": [
+      "Take one row: 3.6 N at 8 cm.",
+      "8 cm = 0.08 m.",
+      "k = 3.6 ÷ 0.08 = 45 N/m (every row gives the same)."
+     ],
+     "ex": {
+      "main": "**45 N/m.** 0.45 N/m leaves the stretch in centimeters, and 2.2 and 0.022 divide stretch by force (upside down).",
+      "tip": "Convert centimeters to meters before dividing."
+     },
+     "graph": {
+      "table": {
+       "title": "Spring stretch data",
+       "head": [
+        "Stretch (cm)",
+        "Force (N)"
+       ],
+       "rows": [
+        [
+         "2",
+         "0.9"
+        ],
+        [
+         "4",
+         "1.8"
+        ],
+        [
+         "6",
+         "2.7"
+        ],
+        [
+         "8",
+         "3.6"
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Two moons attract each other with a gravitational force F. If the mass of one moon doubled and the distance between them tripled, what would the force become?",
+     "opts": [
+      "F/9",
+      "2F/3",
+      "6F",
+      "2F/9"
+     ],
+     "ans": 3,
+     "hint": "Mass multiplies the force; distance divides it SQUARED.",
+     "steps": [
+      "Doubling one mass doubles F: × 2.",
+      "Tripling the distance divides F by 3² = 9.",
+      "New force = 2F ÷ 9 = 2F/9."
+     ],
+     "ex": {
+      "main": "**2F/9.** 2F/3 forgets to square the distance, 6F multiplies by the distance, and F/9 forgets the doubled mass.",
+      "tip": "Inverse SQUARE: 3 times the distance is one ninth the force."
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A hockey puck slides across smooth ice at a constant velocity. Ignoring friction, what is the net force on the puck?",
+     "opts": [
+      "Zero, so its velocity stays the same",
+      "A forward force equal to its motion",
+      "A small forward force that slowly runs out",
+      "Its weight, pushing it forward"
+     ],
+     "ans": 0,
+     "hint": "Constant velocity means no change in motion.",
+     "steps": [
+      "Its velocity is not changing.",
+      "By Newton's first law, an unchanged velocity needs no net force.",
+      "So the net force is zero."
+     ],
+     "ex": {
+      "main": "**Zero.** Nothing is needed to keep it moving; a force would change its velocity. The \"forward force\" answers are the old idea that motion needs a push.",
+      "tip": "Motion does not need a force. A CHANGE in motion does."
+     }
+    },
+    {
+     "id": "q21",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A 45 kg skater pushes a 60 kg skater with a 90 N force on frictionless ice. What is the acceleration of the 45 kg skater?",
+     "opts": [
+      "1.5 m/s²",
+      "2.0 m/s²",
+      "0 m/s²",
+      "0.86 m/s²"
+     ],
+     "ans": 1,
+     "hint": "By the third law, she feels 90 N pushing back on her.",
+     "steps": [
+      "Third law: the 60 kg skater pushes back on her with 90 N.",
+      "a = F ÷ m = 90 ÷ 45.",
+      "a = 2.0 m/s² (backward)."
+     ],
+     "ex": {
+      "main": "**2.0 m/s².** 1.5 m/s² is the other skater's acceleration, 0 forgets that the pusher is pushed back, and 0.86 divides by both masses.",
+      "tip": "Equal forces, but the lighter skater accelerates more."
+     }
+    },
+    {
+     "id": "q22",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A 30 kg sled is pulled forward with 120 N while friction acts backward with 45 N. What is its acceleration?",
+     "opts": [
+      "5.5 m/s²",
+      "4.0 m/s²",
+      "2.5 m/s²",
+      "75.0 m/s²"
+     ],
+     "ans": 2,
+     "hint": "Net force first, then a = F_net ÷ m.",
+     "steps": [
+      "F_net = 120 − 45 = 75 N forward.",
+      "a = 75 ÷ 30",
+      "a = 2.5 m/s²"
+     ],
+     "ex": {
+      "main": "**2.5 m/s².** 4.0 ignores friction, 5.5 adds the forces, and 75.0 is the net force, not the acceleration.",
+      "tip": "Opposite forces subtract."
+     }
+    },
+    {
+     "id": "q23",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Two forces act on a 10 kg cart, as listed in the table. What is the magnitude of its acceleration?",
+     "opts": [
+      "50.0 m/s²",
+      "7.0 m/s²",
+      "1.0 m/s²",
+      "5.0 m/s²"
+     ],
+     "ans": 3,
+     "hint": "Add the components, combine with Pythagoras, then divide by the mass.",
+     "steps": [
+      "Net x = 40 N, net y = 30 N.",
+      "F_net = √(40² + 30²) = 50 N.",
+      "a = 50 ÷ 10 = 5.0 m/s²."
+     ],
+     "ex": {
+      "main": "**5.0 m/s².** 7.0 adds the forces as if they pointed the same way, 1.0 subtracts them, and 50.0 is the net force.",
+      "tip": "Perpendicular forces: Pythagoras, then F = ma."
+     },
+     "graph": {
+      "table": {
+       "title": "Forces on the cart",
+       "head": [
+        "Force",
+        "x (east)",
+        "y (north)"
+       ],
+       "rows": [
+        [
+         "F₁",
+         "40 N",
+         "0 N"
+        ],
+        [
+         "F₂",
+         "0 N",
+         "30 N"
+        ],
+        [
+         "Net",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "q24",
+     "lv": 1,
+     "from": "source",
+     "kind": "order",
+     "q": "Put the steps of an experiment in order.",
+     "opts": [
+      "Write a testable hypothesis",
+      "Identify the variables and plan several trials",
+      "Collect and record the data",
+      "Graph the data and draw a conclusion"
+     ],
+     "ans": 0,
+     "hint": "You cannot plan trials before you know what you are testing.",
+     "steps": [
+      "The hypothesis says what is being tested.",
+      "The plan names the variables and the number of trials.",
+      "Then data, then a graph and a conclusion."
+     ],
+     "ex": {
+      "main": "**Hypothesis, plan, data, conclusion.** The conclusion judges the hypothesis, so it must come last.",
+      "tip": "Every step needs the one before it."
+     }
+    }
+   ],
+   "round": 25
+  }
+ }
+}

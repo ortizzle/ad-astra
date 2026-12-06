@@ -1,0 +1,961 @@
+{
+ "v": 4,
+ "records": {
+  "unit-phys-pc-t3": {
+   "id": "unit-phys-pc-t3",
+   "type": "unit",
+   "updatedAt": 1796589343758,
+   "classId": "physics",
+   "quarter": 2,
+   "prep": true,
+   "precomp": true,
+   "libv": 1,
+   "title": "Pre-Comp Review · Practice Test 3",
+   "srcName": "PreComp Objectives, PreComp Breakdown and the Pre-Comprehensive Review (Physics 8, Drive)",
+   "source": "Physics 8 Pre-Comp review materials",
+   "summary": {
+    "text": "A full practice Pre-Comp across the semester. It follows the school's Pre-Comp breakdown: lab skills, 1D motion (basics, equations, graphs), 2D motion (trig, vectors, projectiles) and dynamics (types of forces, gravity, the three laws, N2L in one and two dimensions), with projectiles and Newton's second law weighted most. ",
+    "from": "source"
+   },
+   "why": {
+    "text": "A test-length set of fresh problems is the closest thing to the real exam: it makes you decide which idea each question wants, not just apply the one you studied last.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Read slope and area off position, velocity and acceleration graphs.",
+     "from": "source"
+    },
+    {
+     "text": "Choose and use the right kinematic equation.",
+     "from": "source"
+    },
+    {
+     "text": "Resolve vectors with trig and solve horizontal and angled projectiles.",
+     "from": "source"
+    },
+    {
+     "text": "Apply Newton's three laws, gravity and Hooke's law, in one and two dimensions.",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Fresh practice built for the Pre-Comp (Physics, Wed 12/16) from the school's PreComp Breakdown (the topic weights) and PreComp Objectives (the recap cards follow its sections). Every number is new: none of the review packet's or the study guide's own problems is reused, every answer was computed and checked, and every wrong option is a named slip. g = 9.8 m/s². Momentum and impulse are on the study guide but not on the breakdown, so no practice item asks about them (a card on the Review Packet unit covers them). Force diagrams are described in words or given as component tables, because the app's graphs cannot draw arrowheads. This test's recap cards cover forces, gravity and the laws.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Treat it like the real test: one sitting, a calculator in degrees mode, and the formula sheet. Then flip the cards for anything you missed.",
+    "minutes": 35,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Normal force",
+     "def": "**The push of a surface, perpendicular to the surface.**\n• On a level floor at rest with nothing else pressing, Fn = mg.\n• An extra push down raises Fn; an upward pull lowers it.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Tension",
+     "def": "**The pull of a string, rope, cable or chain, along its length.**\n• A mass hanging still from one rope: T = mg.\n• Ropes at an angle balance weight with their vertical components.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Friction",
+     "def": "**The force between two surfaces sliding (or trying to slide) past each other, opposing the motion.**\n• μ has no units.",
+     "eq": "F_f = μF_n",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Hooke's law",
+     "def": "**A spring pulls back with a force proportional to its stretch, opposite to the stretch.**\n• k is the slope of a force–extension graph (force on the y-axis).\n• Stretch in meters, not centimeters.",
+     "eq": "F_s = kx",
+     "from": "source",
+     "graph": {
+      "w": [
+       0,
+       0.2,
+       0,
+       7
+      ],
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          0.1,
+          3
+         ],
+         [
+          0.2,
+          6
+         ]
+        ]
+       }
+      ],
+      "xl": "Extension (m)",
+      "yl": "Force (N)",
+      "gx": 0.05,
+      "gy": 1
+     }
+    },
+    {
+     "id": "c4",
+     "term": "Weight",
+     "def": "**Weight is the force of gravity on a mass: Fg = mg.**\n• Near Earth g = 9.8 m/s² = 9.8 N/kg.\n• Measured in newtons, not kilograms.",
+     "eq": "F_g = mg",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Mass and weight",
+     "def": "**Mass is the amount of matter and never changes with location; weight changes with g.**\n• Mass also measures inertia: resistance to a change in motion.\n• A 60 kg astronaut is 60 kg on Earth, on the Moon and in space.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Gravitational field and force",
+     "def": "**The field g is force per kilogram at a place; the force is what acts on a particular mass there.**\n• g = Fg ÷ m.\n• Field strength and the acceleration of falling are the same number: 9.8 N/kg = 9.8 m/s².",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Newton's law of universal gravitation",
+     "def": "**Every pair of masses attracts, with a force proportional to both masses and to 1 ÷ distance².**\n• Double a mass → double F. Double the distance → F ÷ 4. Triple it → F ÷ 9.\n• The two objects pull on each other equally.",
+     "eq": "F_G = G m₁m₂ / r²   (G = 6.67 × 10⁻¹¹ N·m²/kg²)",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Newton's first law",
+     "def": "**An object keeps its velocity (including zero) unless an unbalanced force acts on it.**\n• Motion does not need a force; a change in motion does.\n• Inertia: more mass, more resistance to change.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Net force",
+     "def": "**The vector sum of every force on the object.**\n• Zero net force → constant velocity (or rest).\n• Nonzero net force → acceleration in the direction of the net force.",
+     "from": "source"
+    },
+    {
+     "id": "c10",
+     "term": "Static and dynamic equilibrium",
+     "def": "**Both mean zero net force: static is at rest, dynamic is moving at constant velocity.**\n• A crate dragged at steady speed is in dynamic equilibrium.",
+     "from": "source"
+    },
+    {
+     "id": "c11",
+     "term": "Newton's third law",
+     "def": "**Forces come in pairs: equal in size, opposite in direction, at the same time, on DIFFERENT objects.**\n• Because they act on different objects, they never cancel each other.\n• Equal forces, but the smaller mass gets the larger acceleration (a = F/m).",
+     "from": "source"
+    },
+    {
+     "id": "c12",
+     "term": "Newton's second law",
+     "def": "**Acceleration equals net force divided by mass, in the direction of the net force.**\n• More net force → more acceleration. More mass → less.",
+     "eq": "a = F_net / m",
+     "from": "source"
+    },
+    {
+     "id": "c13",
+     "term": "System and free body diagram",
+     "def": "**Pick ONE object, then draw only the forces acting ON it, as arrows from its center.**\n• Forces it exerts on other things do not go on its diagram.\n• Label each arrow: Fg, Fn, T, Ff, F_app.",
+     "from": "source"
+    },
+    {
+     "id": "c14",
+     "term": "Forces in two dimensions",
+     "def": "**Break each angled force into x and y components, add each column, then combine.**\n• A component table keeps the columns straight.\n• Equilibrium in 2D: the x total AND the y total are both zero.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "head": [
+        "Force",
+        "x",
+        "y"
+       ],
+       "rows": [
+        [
+         "F₁",
+         "F₁ cos θ",
+         "F₁ sin θ"
+        ],
+        [
+         "F₂",
+         "…",
+         "…"
+        ],
+        [
+         "Net",
+         "Σx",
+         "Σy"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c15",
+     "term": "Inclined planes",
+     "def": "**Split gravity into a part along the slope (mg sin θ) and a part into the slope (mg cos θ).**\n• On a frictionless slope a = g sin θ.\n• The normal force equals mg cos θ, less than the weight.",
+     "eq": "F_∥ = mg sin θ   F_⊥ = mg cos θ",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "A class is testing a foam-dart launcher. Which of these is a testable hypothesis?",
+     "opts": [
+      "If the launch angle increases from 15° to 45°, the dart will travel farther",
+      "Foam-dart launchers are the most interesting thing to study",
+      "The best launcher is the one built most carefully",
+      "Darts should always be launched safely"
+     ],
+     "ans": 0,
+     "hint": "A hypothesis predicts a measurable result of a change.",
+     "steps": [
+      "It must name what is changed and what is measured.",
+      "Opinions and rules cannot be measured.",
+      "Only one option predicts a measurable result."
+     ],
+     "ex": {
+      "main": "**The launch-angle prediction.** It names the change (angle) and the measurement (distance). \"Most interesting\" and \"best\" are opinions, and \"launched safely\" is a rule.",
+      "tip": "If … then …, with something you can measure."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Power is work divided by time, and work is force times distance. Which base units equal one watt?",
+     "opts": [
+      "kg·m²/s²",
+      "kg·m²/s³",
+      "kg·m/s²",
+      "kg·m/s³"
+     ],
+     "ans": 1,
+     "hint": "Build it: N, then J, then W.",
+     "steps": [
+      "N = kg·m/s².",
+      "J = N·m = kg·m²/s².",
+      "W = J/s = kg·m²/s³."
+     ],
+     "ex": {
+      "main": "**kg·m²/s³.** kg·m²/s² is a joule (no division by time yet), kg·m/s² is a newton, and kg·m/s³ has lost a meter.",
+      "tip": "Each step adds one unit: ×m for work, ÷s for power."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A runner finishes exactly one lap of a 400 m track in 80 s, ending where she started. What is her average velocity for the lap?",
+     "opts": [
+      "0.20 m/s",
+      "5.0 m/s",
+      "0 m/s",
+      "2.5 m/s"
+     ],
+     "ans": 2,
+     "hint": "Velocity uses displacement.",
+     "steps": [
+      "She ends where she started.",
+      "Displacement = 0 m.",
+      "Average velocity = 0 ÷ 80 = 0 m/s."
+     ],
+     "ex": {
+      "main": "**0 m/s.** 5.0 m/s is her average SPEED (400 m ÷ 80 s), 0.20 is time over distance, and 2.5 m/s uses half a lap.",
+      "tip": "Back where you started: zero displacement, zero average velocity."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "An elevator moves downward and slows down as it arrives at the ground floor. Which way does its acceleration point?",
+     "opts": [
+      "Sideways",
+      "Down",
+      "There is no acceleration",
+      "Up"
+     ],
+     "ans": 3,
+     "hint": "Slowing down means acceleration opposite to the velocity.",
+     "steps": [
+      "The velocity points down.",
+      "It is slowing, so the acceleration points the other way.",
+      "Acceleration points up."
+     ],
+     "ex": {
+      "main": "**Up.** \"Down\" follows the motion instead of the change in motion, and a slowing elevator is definitely accelerating.",
+      "tip": "Slowing: acceleration opposite to velocity."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A cyclist starts from rest and accelerates at 1.2 m/s² for 9.0 s. How far does she travel?",
+     "opts": [
+      "48.6 m",
+      "97.2 m",
+      "10.8 m",
+      "5.4 m"
+     ],
+     "ans": 0,
+     "hint": "From rest: Δx = ½at².",
+     "steps": [
+      "v_i = 0, so Δx = ½at².",
+      "Δx = ½(1.2)(9.0)²",
+      "Δx = 48.6 m"
+     ],
+     "ex": {
+      "main": "**48.6 m.** 97.2 m forgets the ½, 10.8 is her final speed in m/s, and 5.4 m forgets to square the time.",
+      "tip": "From rest the v_i t term drops out."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A car moving at 24 m/s brakes with a steady deceleration of 6.0 m/s². How far does it travel before stopping?",
+     "opts": [
+      "96.0 m",
+      "48.0 m",
+      "4.0 m",
+      "144.0 m"
+     ],
+     "ans": 1,
+     "hint": "No time is given: use v_f² = v_i² + 2aΔx with v_f = 0.",
+     "steps": [
+      "0 = 24² + 2(−6.0)Δx",
+      "Δx = 576 ÷ 12",
+      "Δx = 48.0 m"
+     ],
+     "ex": {
+      "main": "**48.0 m.** 96.0 m drops the 2, 4.0 is the stopping TIME in seconds, and 144.0 multiplies speed by deceleration.",
+      "tip": "Stopping distance: v² ÷ 2a."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Using the position–time graph shown, what is the object's displacement from 0 s to 10 s?",
+     "opts": [
+      "−6 m",
+      "16 m",
+      "−16 m",
+      "4 m"
+     ],
+     "ans": 2,
+     "hint": "Displacement = final position − starting position.",
+     "steps": [
+      "At 0 s it is at +10 m.",
+      "At 10 s it is at −6 m.",
+      "Δx = −6 − 10 = −16 m."
+     ],
+     "ex": {
+      "main": "**−16 m.** 16 m drops the direction, −6 m is just the final position, and 4 m subtracts the numbers without their signs.",
+      "tip": "Final minus initial, signs included."
+     },
+     "graph": {
+      "w": [
+       0,
+       10,
+       -8,
+       12
+      ],
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          10
+         ],
+         [
+          3,
+          10
+         ],
+         [
+          7,
+          -6
+         ],
+         [
+          10,
+          -6
+         ]
+        ]
+       }
+      ],
+      "xl": "Time (s)",
+      "yl": "Position (m)",
+      "gx": 1,
+      "gy": 2
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ball is thrown straight up and caught at the same height. Taking up as positive, what does its velocity–time graph look like?",
+     "opts": [
+      "An upside-down V peaking at the top",
+      "A V shape touching zero at the top",
+      "A flat horizontal line above zero",
+      "A straight line sloping down through zero"
+     ],
+     "ans": 3,
+     "hint": "The acceleration is the same −9.8 m/s² the whole time.",
+     "steps": [
+      "Constant acceleration → constant slope → a straight line.",
+      "The slope is −9.8, so the line slopes down.",
+      "v is positive going up, zero at the top, negative coming down."
+     ],
+     "ex": {
+      "main": "**A straight line sloping down through zero.** The V shapes plot SPEED, not velocity, and a flat line would mean no acceleration.",
+      "tip": "Constant acceleration is a straight line on a v–t graph."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "On a position–time graph, what does a curve that gets steeper and steeper show?",
+     "opts": [
+      "The object is speeding up",
+      "The object is slowing down",
+      "The object moves at constant velocity",
+      "The object is at rest"
+     ],
+     "ans": 0,
+     "hint": "Steepness is speed.",
+     "steps": [
+      "Slope of a p–t graph is velocity.",
+      "A steeper slope means a larger velocity.",
+      "Getting steeper means the velocity is growing."
+     ],
+     "ex": {
+      "main": "**Speeding up.** A curve flattening out would be slowing down, a straight line is constant velocity, and a flat line is rest.",
+      "tip": "Steeper and steeper: faster and faster."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "The velocity–time graph shown rises from 2 m/s to 14 m/s over the first 4 s, then stays level. Which acceleration–time graph matches it?",
+     "opts": [
+      "14 m/s² from 0 s to 4 s, then 0",
+      "3 m/s² from 0 s to 4 s, then 0",
+      "3 m/s² the whole time",
+      "0 from 0 s to 4 s, then 3 m/s²"
+     ],
+     "ans": 1,
+     "hint": "Acceleration is the slope of each segment.",
+     "steps": [
+      "0–4 s slope = (14 − 2) ÷ 4 = 3 m/s².",
+      "After 4 s the line is flat: slope 0.",
+      "So a = 3 m/s², then 0."
+     ],
+     "ex": {
+      "main": "**3 m/s², then 0.** 14 reads the velocity instead of the slope, \"the whole time\" ignores the flat part, and \"0, then 3\" has the two parts in the wrong order.",
+      "tip": "a–t graph = the slope of the v–t graph, segment by segment."
+     },
+     "graph": {
+      "w": [
+       0,
+       8,
+       0,
+       16
+      ],
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          2
+         ],
+         [
+          4,
+          14
+         ],
+         [
+          8,
+          14
+         ]
+        ]
+       }
+      ],
+      "xl": "Time (s)",
+      "yl": "Velocity (m/s)",
+      "gx": 1,
+      "gy": 2
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In a right triangle, which side is the hypotenuse?",
+     "opts": [
+      "The side across from the angle θ",
+      "The side touching the angle θ",
+      "The side across from the right angle",
+      "The shortest side"
+     ],
+     "ans": 2,
+     "hint": "It is always the longest side.",
+     "steps": [
+      "The hypotenuse faces the 90° angle.",
+      "The adjacent side touches θ; the opposite side faces θ.",
+      "The hypotenuse is always the longest."
+     ],
+     "ex": {
+      "main": "**The side across from the right angle.** The side touching θ is adjacent and the side facing θ is opposite. The hypotenuse is never the shortest.",
+      "tip": "Find the square corner; the hypotenuse is across from it."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Two forces act on a box: 7 N east and 24 N north. What is the magnitude of the net force?",
+     "opts": [
+      "625 N",
+      "31 N",
+      "17 N",
+      "25 N"
+     ],
+     "ans": 3,
+     "hint": "Perpendicular forces: Pythagoras.",
+     "steps": [
+      "F² = 7² + 24² = 49 + 576 = 625",
+      "F = √625",
+      "F = 25 N"
+     ],
+     "ex": {
+      "main": "**25 N.** 31 N adds them, 17 N subtracts them, and 625 forgets the square root.",
+      "tip": "Never add perpendicular vectors straight."
+     },
+     "graph": {
+      "w": [
+       0,
+       10,
+       0,
+       26
+      ],
+      "gx": 2,
+      "gy": 4,
+      "xl": "East (N)",
+      "yl": "North (N)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          7,
+          0
+         ],
+         [
+          7,
+          24
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          7,
+          24
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which list contains only vector quantities?",
+     "opts": [
+      "displacement, velocity, acceleration",
+      "distance, speed, time",
+      "displacement, speed, mass",
+      "velocity, distance, acceleration"
+     ],
+     "ans": 0,
+     "hint": "Each quantity must carry a direction.",
+     "steps": [
+      "Distance, speed, time and mass have no direction.",
+      "Displacement, velocity and acceleration all do.",
+      "Only one list avoids every scalar."
+     ],
+     "ex": {
+      "main": "**Displacement, velocity, acceleration.** Every other list slips in at least one scalar: distance, speed, time or mass.",
+      "tip": "If \"which way?\" makes no sense for it, it is a scalar."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A dart leaves a launcher horizontally at 14 m/s and is in the air for 0.65 s. How far does it travel horizontally?",
+     "opts": [
+      "2.1 m",
+      "9.1 m",
+      "21.5 m",
+      "4.5 m"
+     ],
+     "ans": 1,
+     "hint": "Horizontal velocity stays constant.",
+     "steps": [
+      "Δx = v_x × t",
+      "Δx = 14 × 0.65",
+      "Δx = 9.1 m"
+     ],
+     "ex": {
+      "main": "**9.1 m.** 2.1 m is how far it DROPS, 21.5 divides instead of multiplying, and 4.6 m uses half the time.",
+      "tip": "Horizontal: distance = speed × time, no acceleration."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ball is launched at 20 m/s, 60° above the horizontal, and lands at launch height. Ignoring air resistance, what is its velocity just before it lands?",
+     "opts": [
+      "10 m/s, horizontal",
+      "20 m/s, 60° above the horizontal",
+      "20 m/s, 60° below the horizontal",
+      "0 m/s"
+     ],
+     "ans": 2,
+     "hint": "The flight is symmetric.",
+     "steps": [
+      "v_x = 20 cos 60° = 10 m/s the whole way.",
+      "v_y starts at +17.3 m/s and returns to −17.3 m/s.",
+      "Same speed as launch, angled down instead of up."
+     ],
+     "ex": {
+      "main": "**20 m/s, 60° below the horizontal.** \"Above\" forgets it is falling, 10 m/s is only the horizontal part, and 0 m/s confuses landing with the peak.",
+      "tip": "Symmetric path: same speed out, same speed back, mirrored angle."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ball is kicked at 25 m/s, 38° above the horizontal, and lands at launch height. How long is it in the air?",
+     "opts": [
+      "5.10 s",
+      "1.57 s",
+      "4.02 s",
+      "3.14 s"
+     ],
+     "ans": 3,
+     "hint": "Use only the vertical component: t = 2v_y ÷ g.",
+     "steps": [
+      "v_y = 25 sin 38° ≈ 15.4 m/s.",
+      "Time to the top = v_y ÷ g ≈ 1.57 s.",
+      "Time in air = 2 × 1.57 ≈ 3.14 s."
+     ],
+     "ex": {
+      "main": "**About 3.14 s.** 1.57 s is only the trip up, 4.02 s uses the horizontal component, and 5.10 s ignores the angle.",
+      "tip": "Up and down take equal time: double the time to the top."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A lamp hangs at rest from a cord. Which forces act ON the lamp?",
+     "opts": [
+      "Its weight down and the cord's tension up",
+      "Only its weight",
+      "Tension up and a normal force up",
+      "Weight down, tension up and friction sideways"
+     ],
+     "ans": 0,
+     "hint": "Only list what pulls or pushes on the lamp itself.",
+     "steps": [
+      "Gravity pulls the lamp down: its weight.",
+      "The cord pulls it up: tension.",
+      "Nothing touches it to give a normal force or friction."
+     ],
+     "ex": {
+      "main": "**Weight and tension.** \"Only its weight\" would make it fall, a normal force needs a surface, and friction needs sliding.",
+      "tip": "At rest: the arrows on the diagram balance."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A 2.0 kg mass hangs still from a spring with k = 250 N/m. How far does the spring stretch?",
+     "opts": [
+      "0.008 m",
+      "0.078 m",
+      "12.8 m",
+      "4,900 m"
+     ],
+     "ans": 1,
+     "hint": "The spring force equals the weight: kx = mg.",
+     "steps": [
+      "Weight = 2.0 × 9.8 = 19.6 N.",
+      "x = F ÷ k = 19.6 ÷ 250",
+      "x ≈ 0.078 m (7.8 cm)"
+     ],
+     "ex": {
+      "main": "**About 0.078 m.** 0.008 m uses the mass instead of the weight, 12.8 divides k by the force, and 4,900 multiplies.",
+      "tip": "Spring force = weight, then x = F ÷ k."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Two people, 60 kg and 80 kg, stand 0.50 m apart. Using G = 6.67 × 10⁻¹¹ N·m²/kg², what is the gravitational force between them?",
+     "opts": [
+      "3.2 × 10⁻⁷ N",
+      "6.4 × 10⁻⁷ N",
+      "1.3 × 10⁻⁶ N",
+      "8.0 × 10⁻⁸ N"
+     ],
+     "ans": 2,
+     "hint": "F = G m₁m₂ ÷ r², and square the distance.",
+     "steps": [
+      "m₁m₂ = 60 × 80 = 4,800 kg².",
+      "r² = 0.50² = 0.25 m².",
+      "F = 6.67 × 10⁻¹¹ × 4,800 ÷ 0.25 ≈ 1.3 × 10⁻⁶ N."
+     ],
+     "ex": {
+      "main": "**About 1.3 × 10⁻⁶ N.** 6.4 × 10⁻⁷ forgets to square r, 3.2 × 10⁻⁷ forgets r altogether, and 8.0 × 10⁻⁸ multiplies by r² instead of dividing.",
+      "tip": "Tiny, which is why you never feel the pull of the person next to you."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which of these objects has a nonzero net force acting on it?",
+     "opts": [
+      "A box sliding at constant velocity on frictionless ice",
+      "A car parked on a level street",
+      "A skydiver falling at a steady terminal speed",
+      "A car going around a curve at a steady 15 m/s"
+     ],
+     "ans": 3,
+     "hint": "Look for a change in speed OR direction.",
+     "steps": [
+      "A parked car and the steady skydiver have constant velocity.",
+      "The sliding box has constant velocity too.",
+      "The car on the curve keeps changing direction, so it is accelerating."
+     ],
+     "ex": {
+      "main": "**The car on the curve.** Its speed is steady, but its direction changes, so its velocity changes and a net force must act. The other three are all in equilibrium.",
+      "tip": "Changing direction is a change in velocity."
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A 7.0 kg bowling ball hits a 1.5 kg pin. Which statement about the collision is true?",
+     "opts": [
+      "The forces are equal, and the pin's acceleration is about 4.7 times the ball's",
+      "The ball pushes harder on the pin than the pin pushes on the ball",
+      "The forces are equal, so the accelerations are equal too",
+      "The pin pushes harder, because it ends up moving faster"
+     ],
+     "ans": 0,
+     "hint": "Third law for the forces, second law for the accelerations.",
+     "steps": [
+      "Third law: the two forces are equal in size.",
+      "a = F ÷ m, so the smaller mass accelerates more.",
+      "Ratio = 7.0 ÷ 1.5 ≈ 4.7."
+     ],
+     "ex": {
+      "main": "**Equal forces; the pin accelerates about 4.7 times as much.** Equal forces do not mean equal accelerations, and neither object pushes harder than the other.",
+      "tip": "Same force, different masses, different accelerations."
+     }
+    },
+    {
+     "id": "q21",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A rope lifts a 55 kg crate with a tension of 650 N. What is the crate's acceleration?",
+     "opts": [
+      "11.8 m/s²",
+      "2.0 m/s²",
+      "21.6 m/s²",
+      "9.8 m/s²"
+     ],
+     "ans": 1,
+     "hint": "Weight pulls down while the rope pulls up.",
+     "steps": [
+      "Weight = 55 × 9.8 = 539 N down.",
+      "F_net = 650 − 539 = 111 N up.",
+      "a = 111 ÷ 55 ≈ 2.0 m/s² up."
+     ],
+     "ex": {
+      "main": "**About 2.0 m/s² upward.** 11.8 ignores the weight, 21.6 adds the weight to the tension, and 9.8 is free fall.",
+      "tip": "Up forces minus down forces, then divide by mass."
+     }
+    },
+    {
+     "id": "q22",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ring is pulled by 12 N east and 16 N north. What size third force keeps the ring in equilibrium?",
+     "opts": [
+      "4 N",
+      "28 N",
+      "20 N",
+      "14 N"
+     ],
+     "ans": 2,
+     "hint": "The third force must cancel the resultant of the first two.",
+     "steps": [
+      "Resultant of the two = √(12² + 16²) = 20 N, pointing northeast.",
+      "Equilibrium needs an equal and opposite force.",
+      "So 20 N, pointing southwest."
+     ],
+     "ex": {
+      "main": "**20 N.** 28 N adds the forces straight, 4 N subtracts them, and 14 N averages them.",
+      "tip": "The balancing force is the resultant, reversed."
+     },
+     "graph": {
+      "table": {
+       "title": "Forces on the ring",
+       "head": [
+        "Force",
+        "x (east)",
+        "y (north)"
+       ],
+       "rows": [
+        [
+         "F₁",
+         "12 N",
+         "0 N"
+        ],
+        [
+         "F₂",
+         "0 N",
+         "16 N"
+        ],
+        [
+         "F₃",
+         "?",
+         "?"
+        ],
+        [
+         "Total",
+         "0 N",
+         "0 N"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "q23",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A box slides down a frictionless ramp tilted 25° above the horizontal. What is its acceleration along the ramp?",
+     "opts": [
+      "4.6 m/s²",
+      "8.9 m/s²",
+      "9.8 m/s²",
+      "4.1 m/s²"
+     ],
+     "ans": 3,
+     "hint": "Only the part of gravity along the slope accelerates it.",
+     "steps": [
+      "Along the slope: mg sin 25°.",
+      "a = g sin 25° (the mass cancels).",
+      "a = 9.8 × 0.423 ≈ 4.1 m/s²."
+     ],
+     "ex": {
+      "main": "**About 4.1 m/s².** 8.9 uses cosine (the part pushing into the ramp), 9.8 is free fall, and 4.6 uses tangent.",
+      "tip": "Down a frictionless slope: a = g sin θ."
+     }
+    },
+    {
+     "id": "q24",
+     "lv": 3,
+     "from": "source",
+     "kind": "order",
+     "q": "Rank these pairs of objects by the gravitational force between them, strongest first.",
+     "opts": [
+      "Masses 3m and m, distance r",
+      "Masses 2m and m, distance r",
+      "Masses m and m, distance r",
+      "Masses m and m, distance 2r"
+     ],
+     "ans": 0,
+     "hint": "Compare each to the m-and-m pair at distance r, which has force F.",
+     "steps": [
+      "3m and m at r: 3F.",
+      "2m and m at r: 2F. m and m at r: F.",
+      "m and m at 2r: F ÷ 2² = F/4."
+     ],
+     "ex": {
+      "main": "**3F, 2F, F, F/4.** Doubling the distance divides the force by four, so that pair is weakest even though its masses match the third pair's.",
+      "tip": "Mass multiplies; distance divides twice."
+     }
+    }
+   ],
+   "round": 25
+  }
+ }
+}

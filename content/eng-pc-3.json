@@ -1,0 +1,802 @@
+{
+ "v": 4,
+ "records": {
+  "unit-eng-pc3": {
+   "id": "unit-eng-pc3",
+   "type": "unit",
+   "updatedAt": 1796589141184,
+   "classId": "english",
+   "quarter": 2,
+   "title": "Pre-Comp Review · Practice Test 3: Reading, Writing and Figurative Language",
+   "srcName": "Pre comps review 2026 study guide and answer key (Drive, English 8 Pre Comp Review folder)",
+   "source": "Pre comps review 2026 study guide and answer key (Drive, English 8 Pre Comp Review folder)",
+   "summary": {
+    "text": "The reading and writing half of the class Pre-Comp study guide: inference, annotation, expository and persuasive writing, the writing process, the six traits, reliable sources, paragraph structure, literary analysis and figurative language.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Reading comprehension and writing tools are both sections of the English Pre-Comp on Tuesday 12/15.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Name nine kinds of figurative language from a new line",
+     "from": "source"
+    },
+    {
+     "text": "Make an inference with a logical basis, and tell annotating from note-taking",
+     "from": "source"
+    },
+    {
+     "text": "Tell expository from persuasive writing and order the writing steps",
+     "from": "source"
+    },
+    {
+     "text": "Pick the reliable source and the parts of a body paragraph",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the class study guide \"Pre comps review 2026\" and its answer key (Drive, English 8 Pre Comp Review folder). Pages 4-7 are images and were read as rendered pages. The key’s answers are on the cards as class material; every graded question is a fresh scenario written for this app, not a copy of the guide. The guide has no vocabulary section, so Wordly Wise is not part of this review. The writing-process order is left blank on the key; the order taught here (pre-write, research, draft, revise, finalize) is ours, read from the five step descriptions, so it is worth confirming with her teacher. The six-traits item is worded backwards on the guide (\"not ... except\"), but the key’s answer, peer editing, is right. The figurative-language table uses the guide’s own example lines on a card only; every graded line is new. The To Kill a Mockingbird items stay within chapters 1 to 13.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Flip the deck once, then take the test in one sitting.",
+    "minutes": 20,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Inference",
+     "def": "**An educated guess built from clues in the text plus what you already know.**\n• It needs a logical basis: no clues, no inference.\n• Reading reviews to borrow someone else’s meaning is not inferring.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Annotating",
+     "def": "**Highlight or underline what matters, then write why it matters.**\n• Note-taking recaps; annotating makes you think critically and respond.\n• Annotations are useful for reading and for class discussion.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Inferring a theme",
+     "def": "**Build a theme from the story’s own details, never from an online summary.**\n• Apply the characters’ lessons to real life.\n• Notice the idea the writer returns to most.\n• Weigh details the writer states and hints at.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Expository and persuasive writing",
+     "def": "**Expository writing presents or explains; persuasive writing tries to convince.**\n• A literary analysis is a kind of expository writing.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "The five steps of writing",
+     "def": "**Pre-write, research, draft, revise, finalize.**",
+     "hint": "Plan, gather, write, fix, polish.",
+     "from": "added",
+     "graph": {
+      "table": {
+       "title": "The writing process",
+       "head": [
+        "Step",
+        "What happens (class guide)"
+       ],
+       "rows": [
+        [
+         "1 Pre-write",
+         "brainstorm, map ideas"
+        ],
+        [
+         "2 Research",
+         "find evidence-based support for the main ideas"
+        ],
+        [
+         "3 Draft",
+         "the first write-up"
+        ],
+        [
+         "4 Revise",
+         "make corrections, add support, peer review"
+        ],
+        [
+         "5 Finalize",
+         "follow conventions, use feedback, proofread"
+        ]
+       ],
+       "rowHead": true,
+       "note": "The key leaves the order blank; this order follows the step descriptions."
+      }
+     }
+    },
+    {
+     "id": "c5",
+     "term": "Six traits of quality writing",
+     "def": "**Ideas, organization, voice, word choice, sentence fluency and conventions.**\n• Peer editing is NOT a trait: the writer does the six traits.\n• The guide words this item backwards (“not ... except”); the answer is peer editing.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Reliable sources",
+     "def": "**Academic, peer-reviewed and current, not something anyone can post or edit.**\n• An encyclopedia beats Google, Wikipedia or a friend’s paper.\n• A recent scientific journal beats a travel magazine, an influencer’s blog or an old industry journal.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Body paragraph",
+     "def": "**Topic sentence, context, quoted evidence with citations, supporting data, and a concluding or transition sentence.**\n• A hook belongs in the introduction, not a body paragraph.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Literary analysis",
+     "def": "**Write about the story’s craft: theme, tone and mood, figurative language.**\n• Never what your friends thought of it.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Figurative language",
+     "def": "**Nine devices on the class list, each a different way of saying more than the literal words.**",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "The class list, with the guide’s examples",
+       "head": [
+        "Device",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Personification",
+         "The wind carried the soft promise of a better tomorrow."
+        ],
+        [
+         "Synecdoche",
+         "...another wave of boots headed our way."
+        ],
+        [
+         "Simile",
+         "I wandered lonely as a cloud..."
+        ],
+        [
+         "Metaphor",
+         "All the world’s a stage..."
+        ],
+        [
+         "Hyperbole",
+         "rain had been falling since the beginning of the 16th century"
+        ],
+        [
+         "Understatement",
+         "\"Toto, I’ve a feeling we’re not in Kansas anymore.\""
+        ],
+        [
+         "Onomatopoeia",
+         "...with a deafening crash landed flat on the floor."
+        ],
+        [
+         "Symbolism",
+         "Atticus shooting the mad dog stands for something greater."
+        ],
+        [
+         "Euphemism",
+         "a softer word for something harsh: \"passed away\""
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c10",
+     "term": "Hyperbole or understatement",
+     "def": "**Hyperbole blows a thing up; understatement shrinks it.**\n• “A million pages of homework” is hyperbole.\n• “A bit of a puddle” for a flood is understatement.",
+     "from": "added"
+    },
+    {
+     "id": "c11",
+     "term": "Reliable and unreliable narrators",
+     "def": "**A reliable narrator can be trusted; an unreliable one leaves you doubting what you are told.**",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which kind of figurative language is in this line?",
+     "opts": [
+      "Simile",
+      "Metaphor",
+      "Hyperbole",
+      "Onomatopoeia"
+     ],
+     "ans": 0,
+     "hint": "Ask what the line does: compare, exaggerate, shrink, give life, stand in, or make a sound.",
+     "steps": [
+      "The laugh is compared to dropped silverware.",
+      "The comparison uses \"like\".",
+      "A comparison using like or as is a simile."
+     ],
+     "ex": {
+      "main": "**Simile.** \"Like\" signals a direct comparison.",
+      "tip": "Like or as = simile."
+     },
+     "passage": "Her laugh rang out like a tray of silverware hitting the floor."
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which kind of figurative language is in this line?",
+     "opts": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Synecdoche"
+     ],
+     "ans": 1,
+     "hint": "Ask what the line does: compare, exaggerate, shrink, give life, stand in, or make a sound.",
+     "steps": [
+      "The brother is called a tornado.",
+      "There is no \"like\" or \"as\".",
+      "Saying one thing IS another is a metaphor."
+     ],
+     "ex": {
+      "main": "**Metaphor.** He is said to BE a tornado, with no \"like\" or \"as\".",
+      "tip": "Metaphor = \"is\", simile = \"like\"."
+     },
+     "passage": "My little brother is a tornado in socks."
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which kind of figurative language is in this line?",
+     "opts": [
+      "Understatement",
+      "Simile",
+      "Personification",
+      "Euphemism"
+     ],
+     "ans": 2,
+     "hint": "Ask what the line does: compare, exaggerate, shrink, give life, stand in, or make a sound.",
+     "steps": [
+      "Staircases cannot grumble or have opinions.",
+      "A human action is given to an object.",
+      "That is personification."
+     ],
+     "ex": {
+      "main": "**Personification.** The staircase is given a human habit.",
+      "tip": "Ask: can this thing really do that?"
+     },
+     "passage": "The old staircase grumbled about every visitor."
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which kind of figurative language is in this line?",
+     "opts": [
+      "Euphemism",
+      "Understatement",
+      "Metaphor",
+      "Hyperbole"
+     ],
+     "ans": 3,
+     "hint": "Ask what the line does: compare, exaggerate, shrink, give life, stand in, or make a sound.",
+     "steps": [
+      "No backpack weighs a thousand pounds.",
+      "The weight is wildly exaggerated.",
+      "Deliberate exaggeration is hyperbole."
+     ],
+     "ex": {
+      "main": "**Hyperbole.** The weight is exaggerated for effect.",
+      "tip": "Hyperbole is too big to be true on purpose."
+     },
+     "passage": "This backpack weighs about a thousand pounds."
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which kind of figurative language is in this line?",
+     "opts": [
+      "Understatement",
+      "Hyperbole",
+      "Simile",
+      "Onomatopoeia"
+     ],
+     "ans": 0,
+     "hint": "Ask what the line does: compare, exaggerate, shrink, give life, stand in, or make a sound.",
+     "steps": [
+      "A hurricane is far worse than \"breezy\".",
+      "The mayor makes it sound much smaller than it was.",
+      "Making something sound smaller is understatement."
+     ],
+     "ex": {
+      "main": "**Understatement.** \"A bit breezy\" shrinks a disaster.",
+      "tip": "Understatement is the opposite of hyperbole."
+     },
+     "passage": "After the hurricane flattened half the town, the mayor told reporters, \"We’ve had a bit of a breezy week.\""
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which kind of figurative language is in this line?",
+     "opts": [
+      "Personification",
+      "Synecdoche",
+      "Hyperbole",
+      "Simile"
+     ],
+     "ans": 1,
+     "hint": "Ask what the line does: compare, exaggerate, shrink, give life, stand in, or make a sound.",
+     "steps": [
+      "\"Wheels\" means the whole car.",
+      "A part stands for the whole.",
+      "That is synecdoche."
+     ],
+     "ex": {
+      "main": "**Synecdoche.** The wheels stand for the entire car.",
+      "tip": "Hands for workers, boots for soldiers, wheels for a car."
+     },
+     "passage": "On her sixteenth birthday, Maria proudly showed off her first set of wheels."
+    },
+    {
+     "id": "q6",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which kind of figurative language is in this line?",
+     "opts": [
+      "Simile",
+      "Personification",
+      "Onomatopoeia",
+      "Understatement"
+     ],
+     "ans": 2,
+     "hint": "Ask what the line does: compare, exaggerate, shrink, give life, stand in, or make a sound.",
+     "steps": [
+      "\"Splat\" imitates the sound of the balloon.",
+      "A word that sounds like what it names is onomatopoeia.",
+      "Nothing is compared or given human traits."
+     ],
+     "ex": {
+      "main": "**Onomatopoeia.** \"Splat\" sounds like the noise it describes.",
+      "tip": "Crash, buzz, splat, hiss."
+     },
+     "passage": "Splat. The water balloon burst against the window."
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which kind of figurative language is in this line?",
+     "opts": [
+      "Simile",
+      "Hyperbole",
+      "Onomatopoeia",
+      "Euphemism"
+     ],
+     "ans": 3,
+     "hint": "Ask what the line does: compare, exaggerate, shrink, give life, stand in, or make a sound.",
+     "steps": [
+      "The cat has died.",
+      "The vet chooses a soft, kind phrase for a harsh fact.",
+      "A gentle phrase for something unpleasant is a euphemism."
+     ],
+     "ex": {
+      "main": "**Euphemism.** A soft phrase stands in for the harsh word \"died\".",
+      "tip": "Euphemisms soften; they never exaggerate."
+     },
+     "passage": "The vet gently told us our old cat had \"crossed the rainbow bridge.\""
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What is the compass doing in this story?",
+     "opts": [
+      "Symbolism: it stands for guidance",
+      "Hyperbole: it exaggerates her guidance",
+      "Simile: it is compared to guidance",
+      "Personification: it is given a voice"
+     ],
+     "ans": 0,
+     "hint": "Is the compass just an object, or does it mean more?",
+     "steps": [
+      "She reaches for it whenever she feels lost about what to do.",
+      "It points her the right way in life, not on a map.",
+      "An object that stands for an idea is a symbol."
+     ],
+     "ex": {
+      "main": "**Symbolism: it stands for guidance.** The compass means her grandmother’s guidance.",
+      "tip": "A symbol is real in the story AND means something more."
+     },
+     "passage": "Mia keeps her late grandmother’s compass on her desk. Whenever she cannot decide what to do, she holds it until she feels steady again."
+    },
+    {
+     "id": "q9",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which line is understatement rather than hyperbole?",
+     "opts": [
+      "I have climbed that mountain a million times.",
+      "Climbing that mountain was a nice little walk.",
+      "That mountain must touch the edge of space.",
+      "The climb took about a hundred years."
+     ],
+     "ans": 1,
+     "hint": "Which line makes a hard climb sound SMALLER?",
+     "steps": [
+      "A million times, the edge of space and a hundred years all blow things up: hyperbole.",
+      "\"A nice little walk\" shrinks a mountain climb.",
+      "Shrinking is understatement."
+     ],
+     "ex": {
+      "main": "**Climbing that mountain was a nice little walk.** It makes a huge climb sound tiny.",
+      "tip": "Big = hyperbole. Small = understatement."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What can a reader most reasonably infer?",
+     "opts": [
+      "Maya enjoys walking through mud",
+      "Maya forgot her umbrella today",
+      "Maya just came in out of the rain",
+      "Maya is starting to get the flu"
+     ],
+     "ans": 2,
+     "hint": "Which guess do ALL the clues support?",
+     "steps": [
+      "A dripping umbrella means she had it, and it was raining.",
+      "Muddy shoes and shivering fit a wet walk.",
+      "Nothing points to enjoying mud or being sick.",
+      "The best inference uses every clue."
+     ],
+     "ex": {
+      "main": "**Maya just came in out of the rain.** Every clue supports it, and the umbrella rules out forgetting it.",
+      "tip": "An inference must have a logical basis in the text."
+     },
+     "passage": "Maya’s umbrella dripped by the door, her shoes left muddy prints across the hall, and she was still shivering when she sat down."
+    },
+    {
+     "id": "q11",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does every sound inference need?",
+     "opts": [
+      "The author stating the answer outright",
+      "A summary of the story written by others",
+      "A guess that needs no evidence at all",
+      "A logical basis in clues from the text"
+     ],
+     "ans": 3,
+     "hint": "What separates an inference from a wild guess?",
+     "steps": [
+      "An inference is an educated guess.",
+      "It is built on clues in the text plus what you know.",
+      "If the author states it, you are not inferring."
+     ],
+     "ex": {
+      "main": "**A logical basis in clues from the text.** No clues, no inference.",
+      "tip": "Point to the line that made you think it."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which is NOT a sound way to work out a story’s theme?",
+     "opts": [
+      "Reading a website’s summary of the story",
+      "Asking what lesson the main character learns",
+      "Noticing the idea the story keeps returning to",
+      "Weighing details the writer states or hints at"
+     ],
+     "ans": 0,
+     "hint": "Which one skips your own reading?",
+     "steps": [
+      "Lessons, repeated ideas and details all come from the story itself.",
+      "A summary online is someone else’s reading.",
+      "That skips the inference entirely."
+     ],
+     "ex": {
+      "main": "**Reading a website’s summary of the story.** A theme is inferred from the story’s own details.",
+      "tip": "The guide’s version: reading wikis online is not inferring."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What are the two steps of annotating a text?",
+     "opts": [
+      "Read the text, then picture the key details",
+      "Mark key details, then write why they matter",
+      "Copy the text, then summarize every page",
+      "Highlight every line, then reread it twice"
+     ],
+     "ans": 1,
+     "hint": "Annotating has a marking step and a writing step.",
+     "steps": [
+      "First highlight or underline what is important.",
+      "Then write a note explaining why it matters.",
+      "Picturing or rereading alone is not annotating."
+     ],
+     "ex": {
+      "main": "**Mark key details, then write why they matter.** Both halves are needed.",
+      "tip": "A highlight with no note is only half an annotation."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What separates annotating from ordinary note-taking?",
+     "opts": [
+      "Note-taking always uses less paper than annotating",
+      "Annotating copies the content down word for word",
+      "Annotating makes you respond and think critically",
+      "Note-taking means writing questions about it"
+     ],
+     "ans": 2,
+     "hint": "Which one asks more of your thinking?",
+     "steps": [
+      "Note-taking recaps the content.",
+      "Annotating asks you to react, question and explain.",
+      "That critical response is the difference."
+     ],
+     "ex": {
+      "main": "**Annotating makes you respond and think critically.** Note-taking only recaps.",
+      "tip": "Annotations are also ready-made points for class discussion."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "A pamphlet explains, step by step, how bees turn nectar into honey. What kind of writing is it?",
+     "opts": [
+      "Reflective writing",
+      "Persuasive writing",
+      "Narrative writing",
+      "Expository writing"
+     ],
+     "ans": 3,
+     "hint": "Is it telling a story, arguing, or informing?",
+     "steps": [
+      "It gives information.",
+      "It does not argue for anything or tell a story.",
+      "Writing that presents or explains information is expository."
+     ],
+     "ex": {
+      "main": "**Expository writing.** It explains how something works.",
+      "tip": "Expository = explain."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "A letter to the city council argues that the park needs a new playground. What kind of writing is it?",
+     "opts": [
+      "Persuasive writing",
+      "Expository writing",
+      "Narrative writing",
+      "Reflective writing"
+     ],
+     "ans": 0,
+     "hint": "What does the letter want the council to do?",
+     "steps": [
+      "The letter wants the council to act.",
+      "It argues for one side.",
+      "Writing that tries to convince is persuasive."
+     ],
+     "ex": {
+      "main": "**Persuasive writing.** It tries to convince the council.",
+      "tip": "Persuasive = convince."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these steps of the writing process in order.",
+     "opts": [
+      "Research evidence for the main ideas",
+      "Write a first draft",
+      "Revise with peer feedback",
+      "Finalize and proofread"
+     ],
+     "ans": 0,
+     "hint": "You cannot fix what you have not written yet.",
+     "steps": [
+      "After brainstorming, research gathers support.",
+      "Then write the first draft.",
+      "Revise it with feedback.",
+      "Finalize: conventions and proofreading come last."
+     ],
+     "ex": {
+      "main": "**Research, draft, revise, finalize.** Pre-writing comes before all four.",
+      "tip": "Plan, gather, write, fix, polish."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which of these is NOT one of the six traits of quality writing?",
+     "opts": [
+      "Sentence fluency",
+      "Peer editing",
+      "Voice",
+      "Organization"
+     ],
+     "ans": 1,
+     "hint": "The six traits are things the WRITER builds into the writing.",
+     "steps": [
+      "Ideas, organization, voice, word choice, sentence fluency and conventions are the six.",
+      "Peer editing is something other people do.",
+      "So it is not a trait."
+     ],
+     "ex": {
+      "main": "**Peer editing.** It is a step in revising, not a quality of the writing.",
+      "tip": "Six traits: ideas, organization, voice, word choice, fluency, conventions."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "You are writing a report on coral reefs. Which source is the most reliable?",
+     "opts": [
+      "A cruise company’s ad for reef tours",
+      "A travel blog from a diver’s vacation",
+      "A marine-science journal article from last year",
+      "A marine-industry newsletter from 2004"
+     ],
+     "ans": 2,
+     "hint": "Look for academic, peer-reviewed and current.",
+     "steps": [
+      "A blog is one person’s opinion.",
+      "An ad is trying to sell you something.",
+      "A 2004 newsletter is out of date.",
+      "A recent science journal is academic and current."
+     ],
+     "ex": {
+      "main": "**A marine-science journal article from last year.** Academic, reviewed and recent.",
+      "tip": "Ask who wrote it, why, and when."
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which of these belongs in an introduction rather than a body paragraph?",
+     "opts": [
+      "A sentence that transitions on",
+      "A topic sentence for the point",
+      "Quoted evidence with a citation",
+      "A hook to grab the reader"
+     ],
+     "ans": 3,
+     "hint": "Which one opens the whole essay?",
+     "steps": [
+      "Topic sentences, evidence and transitions all build a body paragraph.",
+      "A hook grabs the reader at the very start.",
+      "So the hook belongs in the introduction."
+     ],
+     "ex": {
+      "main": "**A hook to grab the reader.** Body paragraphs prove a point; the hook opens the essay.",
+      "tip": "Body paragraph: topic, context, quotes, data, conclusion."
+     }
+    },
+    {
+     "id": "q21",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which topic does NOT belong in a literary analysis of a short story?",
+     "opts": [
+      "How popular it is with your friends",
+      "The theme the ending makes clear",
+      "How its diction sets the tone",
+      "The imagery its similes create"
+     ],
+     "ans": 0,
+     "hint": "An analysis studies how the story works.",
+     "steps": [
+      "Theme, tone and imagery are the writer’s craft.",
+      "Popularity with friends is not evidence about the story.",
+      "It does not belong."
+     ],
+     "ex": {
+      "main": "**How popular it is with your friends.** A literary analysis studies craft, not opinion polls.",
+      "tip": "Analyze the text, not its fans."
+     }
+    },
+    {
+     "id": "q22",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What kind of narrator is she?",
+     "opts": [
+      "Omniscient narrator",
+      "Unreliable narrator",
+      "Objective narrator",
+      "Second-person narrator"
+     ],
+     "ans": 1,
+     "hint": "Do her words and her actions match?",
+     "steps": [
+      "She claims she is never scared.",
+      "Then she describes hiding during every storm.",
+      "Her own story contradicts her claim, so you cannot fully trust her."
+     ],
+     "ex": {
+      "main": "**Unreliable narrator.** What she tells you and what she shows you do not match.",
+      "tip": "An unreliable narrator makes the reader a detective."
+     },
+     "passage": "\"I am never scared of anything,\" the narrator tells us. In the next paragraph she describes hiding in the hall closet with a flashlight every time it thunders."
+    },
+    {
+     "id": "q23",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "A reader argues that Atticus shooting the rabid dog in chapter 10 of To Kill a Mockingbird points to a larger danger the town must face, and to the person willing to face it. What is the reader treating the scene as?",
+     "opts": [
+      "Understatement",
+      "Hyperbole",
+      "Symbolism",
+      "Onomatopoeia"
+     ],
+     "ans": 2,
+     "hint": "Is the scene exaggerated, shrunk, a sound, or a sign of something bigger?",
+     "steps": [
+      "The dog and the shot are real events in the story.",
+      "The reader says they also stand for something bigger.",
+      "An event that stands for a larger idea is a symbol."
+     ],
+     "ex": {
+      "main": "**Symbolism.** The mad-dog scene is read as a sign of something greater.",
+      "tip": "The class guide lists this scene under symbolism."
+     }
+    }
+   ],
+   "round": 24,
+   "prep": true,
+   "libv": 1,
+   "precomp": true
+  }
+ }
+}
