@@ -13064,7 +13064,9 @@ function releaseDates(n, pace){
     if(pace==='now'){ out.push(null); continue; }
     out.push(d);
     if(pace==='week') d = AZ.shift(d,7);
-    else { let g=0; do { d = AZ.shift(d,1); g++; } while(!schoolDay(d) && g<14); }
+    /* The guard is a runaway stop, not a horizon: Winter Break plus its two
+       weekends is 17 days, and a 14-day cap released a lesson on New Year's Day. */
+    else { let g=0; do { d = AZ.shift(d,1); g++; } while(!schoolDay(d) && g<60); }
   }
   return out;
 }

@@ -50,8 +50,10 @@ const DECK = /drakon|green poison|mossy ground|bookshelves|rightful place|bitter
   ck('prep:true, libv 1, quarter 2, round 10, no order on every part',
      seed.every(u => u.prep && u.libv === 1 && u.quarter === 2 && u.round === 10 && u.order == null),
      seed.map(u=>[u.prep,u.libv,u.quarter,u.round,u.order]));
-  ck('updatedAt is stamped about three hours in the past',
-     seed.every(u => now - u.updatedAt > 2.5*3600e3 && now - u.updatedAt < 48*3600e3),
+  /* The rule is "in the past, never the future". An upper bound on how far
+     past rotted this check two days after the files shipped. */
+  ck('updatedAt is stamped in the past',
+     seed.every(u => now - u.updatedAt > 2.5*3600e3),
      seed.map(u => Math.round((now-u.updatedAt)/60000)+'m'));
   ck('every title carries the structural "Grammar Test · N " form',
      seed.every((u,i) => u.title.startsWith('Grammar Test · ' + (i+1) + ' ')), seed.map(u=>u.title));

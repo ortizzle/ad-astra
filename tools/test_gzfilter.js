@@ -16,6 +16,11 @@ const PORT = process.argv[2] || 8201;
   /* Seed: two subjects; the first has TWO units, one missed recently and one
      missed a week ago; only some misses are due. A test in 3 days on subject A. */
   const seed = await p.evaluate(async () => {
+    /* This test measures the Growth Zone's own list. The Pre-Comp note (v224,
+       a fixed-height card while Pre-Comp is on) is test_precomp.js's business,
+       and counting it here would move the fold ratio for a reason unrelated
+       to folding. */
+    if (typeof PRECOMP !== 'undefined') PRECOMP.from = '2099-01-01';
     const files = CONTENT_LIBRARY.slice();
     const units = [];
     for (const f of files) {
