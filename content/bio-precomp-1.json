@@ -1,0 +1,3419 @@
+{
+ "v": 4,
+ "records": {
+  "unit-bio-pc1": {
+   "id": "unit-bio-pc1",
+   "type": "unit",
+   "updatedAt": 1796589310139,
+   "classId": "bio",
+   "quarter": 2,
+   "title": "Pre-Comp Review · Practice Test 1: Experiments, Biomolecules and Enzymes",
+   "srcName": "G8_PreComp_Study_Guide_2026-27_VA.pdf (Biology Pre-Comp Review, Drive)",
+   "source": "Biology Pre-Comp study guide, Units 1-7",
+   "summary": {
+    "text": "A fresh practice test on Units 1 and 2: experimental design, graphing and statistics, water, the four macromolecules, and how enzymes work, with pH, temperature and substrate graphs.",
+    "from": "source"
+   },
+   "why": {
+    "text": "The Pre-Comp covers everything since August. This test checks the first two units with new examples, so you are practicing the ideas, not remembering old answers.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Identify variables, control groups and levels in a new experiment.",
+     "from": "source"
+    },
+    {
+     "text": "Calculate mean, median and mode, and say what an outlier does to each.",
+     "from": "source"
+    },
+    {
+     "text": "Match each macromolecule to its monomer and job.",
+     "from": "source"
+    },
+    {
+     "text": "Read enzyme activity graphs for pH, temperature and substrate concentration.",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the teacher's Pre-Comp study guide for Units 1-7 (G8_PreComp_Study_Guide_2026-27_VA.pdf, Bio Pre-Comp Review folder). The guide is free response with no answer key (the class goes over it in review week), so there is no paper-entry version; it was read for what it asks, and the guide in Drive is blank. Every question here is new, with fresh organisms and numbers; none of the guide's own examples (the GGACTAAT strand, Tt × tt, BW × WW, the muscular dystrophy cross) is graded, though some appear on cards as worked examples. Every number was computed in the builder, and every Punnett square on a question shows only '?'. Judgment calls: the guide asks 'what structure combines amino acids to make a polypeptide chain?', which could mean the peptide bond or the ribosome; the card names both. The substrate-concentration graph (rise, then level off) was only a side note in Unit 2-2 and is taught properly here.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Flip through the cards first and say each answer out loud. Then take the test in one sitting.",
+    "minutes": 30,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Qualitative vs quantitative data",
+     "def": "**Qualitative data describes with words; quantitative data is counted or measured with numbers.**\n• Qualitative: leaf color, smell, texture, behavior\n• Quantitative: height in cm, number of seeds, time in seconds",
+     "hint": "QUANTitative = QUANTity, a number.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Hypothesis",
+     "def": "**A testable prediction that links what you change to the result you expect.**\n• Usually written If (I change this), then (this will happen)\n• It must be something an experiment can support or reject",
+     "hint": "If ... then ...",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Independent and dependent variables",
+     "def": "**The independent variable is what you change on purpose; the dependent variable is what you measure.**\n• Independent goes on the x-axis, dependent on the y-axis\n• The dependent variable DEPENDS on the independent one",
+     "hint": "DRY MIX: Dependent, Responding, Y-axis; Manipulated, Independent, X-axis.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Controlled variables",
+     "def": "**Everything else kept the same in every group, so only the independent variable changes.**\n• Why they matter: if two things change at once, you cannot tell which one caused the result\n• Examples: same soil, same light, same amount of water",
+     "hint": "One change at a time, or the test proves nothing.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Control group",
+     "def": "**The group that does not get the treatment, used as the baseline for comparison.**\n• Purpose: it shows what happens WITHOUT the change, so you can see the change's effect\n• The control group is not the same thing as the controlled variables",
+     "hint": "Control group = the comparison; controlled variables = the things kept equal.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Levels of the independent variable",
+     "def": "**Each different amount or kind of the independent variable you test is one level.**\n• Testing 0, 10, 20 and 30 mL of fertilizer is four levels\n• The control group (0 mL here) counts as one of the levels",
+     "hint": "Count every setting, including zero.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Fertilizer test",
+       "head": [
+        "Group",
+        "Fertilizer"
+       ],
+       "rows": [
+        [
+         "Control",
+         "0 mL"
+        ],
+        [
+         "Level 2",
+         "10 mL"
+        ],
+        [
+         "Level 3",
+         "20 mL"
+        ],
+        [
+         "Level 4",
+         "30 mL"
+        ]
+       ],
+       "rowHead": true,
+       "note": "Four levels, and the control is one of them"
+      }
+     }
+    },
+    {
+     "id": "c6",
+     "term": "Line graph or bar graph",
+     "def": "**Use a line graph for continuous data and a bar graph for discrete categories.**\n• Continuous: time, temperature, amount (any value in between makes sense)\n• Discrete: brands, species, eye colors (separate groups)\n• Either way, the independent variable goes on the x-axis",
+     "hint": "Line for a trend that flows; bar for groups that stand apart.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Mean, median and mode",
+     "def": "**Mean: add the values and divide by how many. Median: the middle value once sorted. Mode: the most common value.**\n• For an even count, the median is the average of the two middle values\n• A data set can have no mode, or more than one",
+     "hint": "MEDian sits in the MIDdle, like the median of a road.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Outliers",
+     "def": "**An outlier pulls the mean toward itself but barely moves the median, so the median is better when there are outliers.**\n• One huge value drags the mean up; one tiny value drags it down\n• The median only cares about the middle position",
+     "hint": "Means are easily moved; medians stay in the middle.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Water's polarity",
+     "def": "**Water is polar because oxygen pulls the shared electrons closer, so oxygen is partly negative and each hydrogen partly positive.**\n• The molecule is bent, so the charges sit on opposite sides\n• Polarity lets water stick to itself (cohesion) and to other things (adhesion) and dissolve many substances",
+     "hint": "Oxygen hogs the electrons.",
+     "from": "source"
+    },
+    {
+     "id": "c10",
+     "term": "Hydrophilic and hydrophobic",
+     "def": "**Hydrophilic (water-loving) molecules are polar or charged and dissolve in water; hydrophobic (water-fearing) molecules are nonpolar and do not.**\n• Hydrophilic: salt, sugar\n• Hydrophobic: fats, oils, waxes",
+     "hint": "Like dissolves like.",
+     "from": "source"
+    },
+    {
+     "id": "c11",
+     "term": "The four macromolecules",
+     "def": "**Carbohydrates, lipids, proteins and nucleic acids, each with its own building block and job.**",
+     "hint": "Carbs, lipids, proteins, nucleic acids: CLPN.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Monomers, polymers and jobs",
+       "head": [
+        "Class",
+        "Monomer",
+        "Polymer",
+        "Main job",
+        "Key feature"
+       ],
+       "rows": [
+        [
+         "Carbohydrate",
+         "Monosaccharide",
+         "Polysaccharide",
+         "Quick energy, structure",
+         "C:H:O = 1:2:1"
+        ],
+        [
+         "Lipid",
+         "Glycerol + fatty acids",
+         "(not a true polymer)",
+         "Stored energy, membranes",
+         "Nonpolar"
+        ],
+        [
+         "Protein",
+         "Amino acid",
+         "Polypeptide",
+         "Enzymes, structure, transport",
+         "Amino group, R group"
+        ],
+        [
+         "Nucleic acid",
+         "Nucleotide",
+         "DNA, RNA",
+         "Store genetic information",
+         "Phosphate group"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c12",
+     "term": "Amino acid structure",
+     "def": "**A central carbon bonded to an amino group, a carboxyl group, a hydrogen and an R group.**\n• The R group (side chain) is what makes each of the 20 amino acids different\n• Peptide bonds join amino acids into a polypeptide chain, built at the ribosome",
+     "hint": "R for Really different: the R group gives each one its character.",
+     "from": "source"
+    },
+    {
+     "id": "c13",
+     "term": "Enzymes",
+     "def": "**Enzymes are proteins that act as biological catalysts: they speed up reactions by lowering the activation energy.**\n• Enzyme monomer: amino acid. Enzyme polymer: polypeptide (protein)\n• They are not used up, so one enzyme can be used again and again",
+     "hint": "A catalyst helps the reaction and walks away unchanged.",
+     "from": "source"
+    },
+    {
+     "id": "c14",
+     "term": "Activation energy",
+     "def": "**The energy needed to get a reaction started.**\n• Enzymes lower it, so the reaction happens faster at body temperature\n• The enzyme does not add energy; it makes the hill smaller",
+     "hint": "A lower hill is quicker to climb.",
+     "from": "source"
+    },
+    {
+     "id": "c15",
+     "term": "Substrate and active site",
+     "def": "**The substrate is the molecule an enzyme acts on; it binds at the enzyme's active site.**\n• The active site and the substrate have complementary shapes, so each enzyme fits only certain substrates\n• After the reaction, the products leave and the enzyme is ready again",
+     "hint": "Lock and key: the substrate is the key.",
+     "from": "source"
+    },
+    {
+     "id": "c16",
+     "term": "Dehydration synthesis and hydrolysis",
+     "def": "**Dehydration synthesis joins monomers by removing water; hydrolysis splits polymers by adding water.**\n• Polymers are built by dehydration reactions and broken down by hydrolysis reactions\n• Joining n monomers in a chain releases n - 1 water molecules",
+     "hint": "Hydro-lysis: water splits it.",
+     "from": "source"
+    },
+    {
+     "id": "c17",
+     "term": "Denaturation",
+     "def": "**Denaturation is an enzyme losing its shape, caused by heat or a pH outside its range, so its activity drops.**\n• The active site no longer fits the substrate\n• Heat denaturation is permanent: cooling it down does not fix it",
+     "hint": "Cooked egg white does not uncook.",
+     "from": "source"
+    },
+    {
+     "id": "c18",
+     "term": "Enzyme activity and pH",
+     "def": "**Each enzyme works fastest at its own optimal pH; outside its range, activity falls as it denatures.**\n• The graph is a hill with its peak at the optimum\n• Stomach enzymes peak near pH 2; most others near pH 7 to 8",
+     "hint": "Every enzyme has its own hill.",
+     "from": "source",
+     "graph": {
+      "w": [
+       0,
+       14,
+       0,
+       110
+      ],
+      "gx": 2,
+      "gy": 20,
+      "ly": 100,
+      "xl": "pH",
+      "yl": "Activity (%)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          2.0,
+          0.002
+         ],
+         [
+          2.125,
+          0.004
+         ],
+         [
+          2.25,
+          0.006
+         ],
+         [
+          2.375,
+          0.009
+         ],
+         [
+          2.5,
+          0.013
+         ],
+         [
+          2.625,
+          0.019
+         ],
+         [
+          2.75,
+          0.029
+         ],
+         [
+          2.875,
+          0.042
+         ],
+         [
+          3.0,
+          0.061
+         ],
+         [
+          3.125,
+          0.088
+         ],
+         [
+          3.25,
+          0.126
+         ],
+         [
+          3.375,
+          0.178
+         ],
+         [
+          3.5,
+          0.25
+         ],
+         [
+          3.625,
+          0.347
+         ],
+         [
+          3.75,
+          0.478
+         ],
+         [
+          3.875,
+          0.651
+         ],
+         [
+          4.0,
+          0.879
+         ],
+         [
+          4.125,
+          1.177
+         ],
+         [
+          4.25,
+          1.56
+         ],
+         [
+          4.375,
+          2.049
+         ],
+         [
+          4.5,
+          2.667
+         ],
+         [
+          4.625,
+          3.439
+         ],
+         [
+          4.75,
+          4.394
+         ],
+         [
+          4.875,
+          5.562
+         ],
+         [
+          5.0,
+          6.976
+         ],
+         [
+          5.125,
+          8.669
+         ],
+         [
+          5.25,
+          10.673
+         ],
+         [
+          5.375,
+          13.02
+         ],
+         [
+          5.5,
+          15.738
+         ],
+         [
+          5.625,
+          18.847
+         ],
+         [
+          5.75,
+          22.363
+         ],
+         [
+          5.875,
+          26.29
+         ],
+         [
+          6.0,
+          30.623
+         ],
+         [
+          6.125,
+          35.341
+         ],
+         [
+          6.25,
+          40.411
+         ],
+         [
+          6.375,
+          45.783
+         ],
+         [
+          6.5,
+          51.392
+         ],
+         [
+          6.625,
+          57.158
+         ],
+         [
+          6.75,
+          62.985
+         ],
+         [
+          6.875,
+          68.767
+         ],
+         [
+          7.0,
+          74.389
+         ],
+         [
+          7.125,
+          79.731
+         ],
+         [
+          7.25,
+          84.669
+         ],
+         [
+          7.375,
+          89.086
+         ],
+         [
+          7.5,
+          92.87
+         ],
+         [
+          7.625,
+          95.925
+         ],
+         [
+          7.75,
+          98.168
+         ],
+         [
+          7.875,
+          99.539
+         ],
+         [
+          8.0,
+          100.0
+         ],
+         [
+          8.125,
+          99.539
+         ],
+         [
+          8.25,
+          98.168
+         ],
+         [
+          8.375,
+          95.925
+         ],
+         [
+          8.5,
+          92.87
+         ],
+         [
+          8.625,
+          89.086
+         ],
+         [
+          8.75,
+          84.669
+         ],
+         [
+          8.875,
+          79.731
+         ],
+         [
+          9.0,
+          74.389
+         ],
+         [
+          9.125,
+          68.767
+         ],
+         [
+          9.25,
+          62.985
+         ],
+         [
+          9.375,
+          57.158
+         ],
+         [
+          9.5,
+          51.392
+         ],
+         [
+          9.625,
+          45.783
+         ],
+         [
+          9.75,
+          40.411
+         ],
+         [
+          9.875,
+          35.341
+         ],
+         [
+          10.0,
+          30.623
+         ],
+         [
+          10.125,
+          26.29
+         ],
+         [
+          10.25,
+          22.363
+         ],
+         [
+          10.375,
+          18.847
+         ],
+         [
+          10.5,
+          15.738
+         ],
+         [
+          10.625,
+          13.02
+         ],
+         [
+          10.75,
+          10.673
+         ],
+         [
+          10.875,
+          8.669
+         ],
+         [
+          11.0,
+          6.976
+         ],
+         [
+          11.125,
+          5.562
+         ],
+         [
+          11.25,
+          4.394
+         ],
+         [
+          11.375,
+          3.439
+         ],
+         [
+          11.5,
+          2.667
+         ],
+         [
+          11.625,
+          2.049
+         ],
+         [
+          11.75,
+          1.56
+         ],
+         [
+          11.875,
+          1.177
+         ],
+         [
+          12.0,
+          0.879
+         ],
+         [
+          12.125,
+          0.651
+         ],
+         [
+          12.25,
+          0.478
+         ],
+         [
+          12.375,
+          0.347
+         ],
+         [
+          12.5,
+          0.25
+         ],
+         [
+          12.625,
+          0.178
+         ],
+         [
+          12.75,
+          0.126
+         ],
+         [
+          12.875,
+          0.088
+         ],
+         [
+          13.0,
+          0.061
+         ],
+         [
+          13.125,
+          0.042
+         ],
+         [
+          13.25,
+          0.029
+         ],
+         [
+          13.375,
+          0.019
+         ],
+         [
+          13.5,
+          0.013
+         ],
+         [
+          13.625,
+          0.009
+         ],
+         [
+          13.75,
+          0.006
+         ],
+         [
+          13.875,
+          0.004
+         ],
+         [
+          14.0,
+          0.002
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 8,
+        "y": 100,
+        "label": "optimum"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c19",
+     "term": "Enzyme activity and temperature",
+     "def": "**Activity rises as it warms toward the optimum (about 37 °C for human enzymes), then falls sharply as the enzyme denatures.**\n• Below the optimum: slow, but not damaged\n• Well above it: denatured for good",
+     "hint": "Gentle climb up, cliff down.",
+     "from": "source",
+     "graph": {
+      "w": [
+       0,
+       60,
+       0,
+       110
+      ],
+      "gx": 10,
+      "gy": 20,
+      "ly": 100,
+      "xl": "Temperature (°C)",
+      "yl": "Activity (%)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.0,
+          1.742
+         ],
+         [
+          0.5,
+          1.942
+         ],
+         [
+          1.0,
+          2.162
+         ],
+         [
+          1.5,
+          2.403
+         ],
+         [
+          2.0,
+          2.667
+         ],
+         [
+          2.5,
+          2.956
+         ],
+         [
+          3.0,
+          3.271
+         ],
+         [
+          3.5,
+          3.614
+         ],
+         [
+          4.0,
+          3.988
+         ],
+         [
+          4.5,
+          4.394
+         ],
+         [
+          5.0,
+          4.834
+         ],
+         [
+          5.5,
+          5.31
+         ],
+         [
+          6.0,
+          5.824
+         ],
+         [
+          6.5,
+          6.379
+         ],
+         [
+          7.0,
+          6.976
+         ],
+         [
+          7.5,
+          7.618
+         ],
+         [
+          8.0,
+          8.306
+         ],
+         [
+          8.5,
+          9.044
+         ],
+         [
+          9.0,
+          9.832
+         ],
+         [
+          9.5,
+          10.673
+         ],
+         [
+          10.0,
+          11.569
+         ],
+         [
+          10.5,
+          12.522
+         ],
+         [
+          11.0,
+          13.534
+         ],
+         [
+          11.5,
+          14.605
+         ],
+         [
+          12.0,
+          15.738
+         ],
+         [
+          12.5,
+          16.933
+         ],
+         [
+          13.0,
+          18.193
+         ],
+         [
+          13.5,
+          19.517
+         ],
+         [
+          14.0,
+          20.907
+         ],
+         [
+          14.5,
+          22.363
+         ],
+         [
+          15.0,
+          23.884
+         ],
+         [
+          15.5,
+          25.472
+         ],
+         [
+          16.0,
+          27.124
+         ],
+         [
+          16.5,
+          28.842
+         ],
+         [
+          17.0,
+          30.623
+         ],
+         [
+          17.5,
+          32.465
+         ],
+         [
+          18.0,
+          34.368
+         ],
+         [
+          18.5,
+          36.328
+         ],
+         [
+          19.0,
+          38.344
+         ],
+         [
+          19.5,
+          40.411
+         ],
+         [
+          20.0,
+          42.527
+         ],
+         [
+          20.5,
+          44.688
+         ],
+         [
+          21.0,
+          46.889
+         ],
+         [
+          21.5,
+          49.125
+         ],
+         [
+          22.0,
+          51.392
+         ],
+         [
+          22.5,
+          53.685
+         ],
+         [
+          23.0,
+          55.996
+         ],
+         [
+          23.5,
+          58.321
+         ],
+         [
+          24.0,
+          60.653
+         ],
+         [
+          24.5,
+          62.985
+         ],
+         [
+          25.0,
+          65.309
+         ],
+         [
+          25.5,
+          67.62
+         ],
+         [
+          26.0,
+          69.908
+         ],
+         [
+          26.5,
+          72.167
+         ],
+         [
+          27.0,
+          74.389
+         ],
+         [
+          27.5,
+          76.566
+         ],
+         [
+          28.0,
+          78.691
+         ],
+         [
+          28.5,
+          80.754
+         ],
+         [
+          29.0,
+          82.75
+         ],
+         [
+          29.5,
+          84.669
+         ],
+         [
+          30.0,
+          86.505
+         ],
+         [
+          30.5,
+          88.25
+         ],
+         [
+          31.0,
+          89.897
+         ],
+         [
+          31.5,
+          91.439
+         ],
+         [
+          32.0,
+          92.87
+         ],
+         [
+          32.5,
+          94.185
+         ],
+         [
+          33.0,
+          95.377
+         ],
+         [
+          33.5,
+          96.441
+         ],
+         [
+          34.0,
+          97.372
+         ],
+         [
+          34.5,
+          98.168
+         ],
+         [
+          35.0,
+          98.824
+         ],
+         [
+          35.5,
+          99.337
+         ],
+         [
+          36.0,
+          99.705
+         ],
+         [
+          36.5,
+          99.926
+         ],
+         [
+          37.0,
+          100.0
+         ],
+         [
+          37.5,
+          99.501
+         ],
+         [
+          38.0,
+          98.02
+         ],
+         [
+          38.5,
+          95.6
+         ],
+         [
+          39.0,
+          92.312
+         ],
+         [
+          39.5,
+          88.25
+         ],
+         [
+          40.0,
+          83.527
+         ],
+         [
+          40.5,
+          78.27
+         ],
+         [
+          41.0,
+          72.615
+         ],
+         [
+          41.5,
+          66.698
+         ],
+         [
+          42.0,
+          60.653
+         ],
+         [
+          42.5,
+          54.607
+         ],
+         [
+          43.0,
+          48.675
+         ],
+         [
+          43.5,
+          42.956
+         ],
+         [
+          44.0,
+          37.531
+         ],
+         [
+          44.5,
+          32.465
+         ],
+         [
+          45.0,
+          27.804
+         ],
+         [
+          45.5,
+          23.575
+         ],
+         [
+          46.0,
+          19.79
+         ],
+         [
+          46.5,
+          16.447
+         ],
+         [
+          47.0,
+          13.534
+         ],
+         [
+          47.5,
+          11.025
+         ],
+         [
+          48.0,
+          8.892
+         ],
+         [
+          48.5,
+          7.101
+         ],
+         [
+          49.0,
+          5.613
+         ],
+         [
+          49.5,
+          4.394
+         ],
+         [
+          50.0,
+          3.405
+         ],
+         [
+          50.5,
+          2.612
+         ],
+         [
+          51.0,
+          1.984
+         ],
+         [
+          51.5,
+          1.492
+         ],
+         [
+          52.0,
+          1.111
+         ],
+         [
+          52.5,
+          0.819
+         ],
+         [
+          53.0,
+          0.598
+         ],
+         [
+          53.5,
+          0.432
+         ],
+         [
+          54.0,
+          0.309
+         ],
+         [
+          54.5,
+          0.219
+         ],
+         [
+          55.0,
+          0.153
+         ],
+         [
+          55.5,
+          0.106
+         ],
+         [
+          56.0,
+          0.073
+         ],
+         [
+          56.5,
+          0.05
+         ],
+         [
+          57.0,
+          0.034
+         ],
+         [
+          57.5,
+          0.022
+         ],
+         [
+          58.0,
+          0.015
+         ],
+         [
+          58.5,
+          0.01
+         ],
+         [
+          59.0,
+          0.006
+         ],
+         [
+          59.5,
+          0.004
+         ],
+         [
+          60.0,
+          0.003
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 37,
+        "y": 100,
+        "label": "37 °C"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c20",
+     "term": "Enzyme activity and substrate concentration",
+     "def": "**More substrate speeds the reaction until every active site is busy; then the rate levels off.**\n• Adding substrate does NOT change the enzyme's shape\n• The flat part means the enzymes are working at their top speed",
+     "hint": "Rises, then plateaus.",
+     "from": "source",
+     "graph": {
+      "w": [
+       0,
+       20,
+       0,
+       110
+      ],
+      "gx": 4,
+      "gy": 20,
+      "xl": "Substrate concentration",
+      "yl": "Reaction rate (%)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.25,
+          17.241
+         ],
+         [
+          0.5,
+          29.412
+         ],
+         [
+          0.75,
+          38.462
+         ],
+         [
+          1.0,
+          45.455
+         ],
+         [
+          1.25,
+          51.02
+         ],
+         [
+          1.5,
+          55.556
+         ],
+         [
+          1.75,
+          59.322
+         ],
+         [
+          2.0,
+          62.5
+         ],
+         [
+          2.25,
+          65.217
+         ],
+         [
+          2.5,
+          67.568
+         ],
+         [
+          2.75,
+          69.62
+         ],
+         [
+          3.0,
+          71.429
+         ],
+         [
+          3.25,
+          73.034
+         ],
+         [
+          3.5,
+          74.468
+         ],
+         [
+          3.75,
+          75.758
+         ],
+         [
+          4.0,
+          76.923
+         ],
+         [
+          4.25,
+          77.982
+         ],
+         [
+          4.5,
+          78.947
+         ],
+         [
+          4.75,
+          79.832
+         ],
+         [
+          5.0,
+          80.645
+         ],
+         [
+          5.25,
+          81.395
+         ],
+         [
+          5.5,
+          82.09
+         ],
+         [
+          5.75,
+          82.734
+         ],
+         [
+          6.0,
+          83.333
+         ],
+         [
+          6.25,
+          83.893
+         ],
+         [
+          6.5,
+          84.416
+         ],
+         [
+          6.75,
+          84.906
+         ],
+         [
+          7.0,
+          85.366
+         ],
+         [
+          7.25,
+          85.799
+         ],
+         [
+          7.5,
+          86.207
+         ],
+         [
+          7.75,
+          86.592
+         ],
+         [
+          8.0,
+          86.957
+         ],
+         [
+          8.25,
+          87.302
+         ],
+         [
+          8.5,
+          87.629
+         ],
+         [
+          8.75,
+          87.94
+         ],
+         [
+          9.0,
+          88.235
+         ],
+         [
+          9.25,
+          88.517
+         ],
+         [
+          9.5,
+          88.785
+         ],
+         [
+          9.75,
+          89.041
+         ],
+         [
+          10.0,
+          89.286
+         ],
+         [
+          10.25,
+          89.52
+         ],
+         [
+          10.5,
+          89.744
+         ],
+         [
+          10.75,
+          89.958
+         ],
+         [
+          11.0,
+          90.164
+         ],
+         [
+          11.25,
+          90.361
+         ],
+         [
+          11.5,
+          90.551
+         ],
+         [
+          11.75,
+          90.734
+         ],
+         [
+          12.0,
+          90.909
+         ],
+         [
+          12.25,
+          91.078
+         ],
+         [
+          12.5,
+          91.241
+         ],
+         [
+          12.75,
+          91.398
+         ],
+         [
+          13.0,
+          91.549
+         ],
+         [
+          13.25,
+          91.696
+         ],
+         [
+          13.5,
+          91.837
+         ],
+         [
+          13.75,
+          91.973
+         ],
+         [
+          14.0,
+          92.105
+         ],
+         [
+          14.25,
+          92.233
+         ],
+         [
+          14.5,
+          92.357
+         ],
+         [
+          14.75,
+          92.476
+         ],
+         [
+          15.0,
+          92.593
+         ],
+         [
+          15.25,
+          92.705
+         ],
+         [
+          15.5,
+          92.814
+         ],
+         [
+          15.75,
+          92.92
+         ],
+         [
+          16.0,
+          93.023
+         ],
+         [
+          16.25,
+          93.123
+         ],
+         [
+          16.5,
+          93.22
+         ],
+         [
+          16.75,
+          93.315
+         ],
+         [
+          17.0,
+          93.407
+         ],
+         [
+          17.25,
+          93.496
+         ],
+         [
+          17.5,
+          93.583
+         ],
+         [
+          17.75,
+          93.668
+         ],
+         [
+          18.0,
+          93.75
+         ],
+         [
+          18.25,
+          93.83
+         ],
+         [
+          18.5,
+          93.909
+         ],
+         [
+          18.75,
+          93.985
+         ],
+         [
+          19.0,
+          94.059
+         ],
+         [
+          19.25,
+          94.132
+         ],
+         [
+          19.5,
+          94.203
+         ],
+         [
+          19.75,
+          94.272
+         ],
+         [
+          20.0,
+          94.34
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 16,
+        "y": 93.0,
+        "label": "P",
+        "pos": "se"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c21",
+     "term": "Carbohydrate jobs",
+     "def": "**Glucose is fuel; starch and glycogen store it; cellulose and chitin build structures.**",
+     "hint": "Plants store starch; animals store glycogen.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Five carbohydrates",
+       "head": [
+        "Carbohydrate",
+        "Job"
+       ],
+       "rows": [
+        [
+         "Glucose",
+         "Main fuel for cellular respiration"
+        ],
+        [
+         "Starch",
+         "Energy storage in plants"
+        ],
+        [
+         "Glycogen",
+         "Energy storage in animals (liver, muscle)"
+        ],
+        [
+         "Cellulose",
+         "Builds plant cell walls"
+        ],
+        [
+         "Chitin",
+         "Insect and crab exoskeletons, fungal cell walls"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c22",
+     "term": "Lipid classes",
+     "def": "**Fats store energy, phospholipids build cell membranes, and steroids act as hormones and cholesterol.**",
+     "hint": "Fat stores, phospholipid walls in, steroid signals.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Three lipids",
+       "head": [
+        "Lipid",
+        "Structure",
+        "Job"
+       ],
+       "rows": [
+        [
+         "Fat",
+         "Glycerol + 3 fatty acids",
+         "Long-term energy, insulation"
+        ],
+        [
+         "Phospholipid",
+         "Phosphate head + 2 fatty acid tails",
+         "Cell membranes (bilayer)"
+        ],
+        [
+         "Steroid",
+         "Four fused carbon rings",
+         "Hormones, cholesterol"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c23",
+     "term": "Cellular respiration fuel",
+     "def": "**Cells break down carbohydrates, mainly glucose, in cellular respiration to release energy.**\n• The energy is stored in ATP\n• This happens in the mitochondria",
+     "hint": "Glucose in, energy out.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A student records five observations of a houseplant. Which one is quantitative data?",
+     "opts": [
+      "The plant has 14 leaves",
+      "The leaves are a pale green",
+      "The stem feels fuzzy",
+      "The flowers smell sweet"
+     ],
+     "ans": 0,
+     "hint": "Which observation is a number you counted or measured?",
+     "steps": [
+      "Quantitative data is a number from counting or measuring.",
+      "Color, texture and smell are described with words, so they are qualitative.",
+      "Counting 14 leaves gives a number.",
+      "So the leaf count is quantitative."
+     ],
+     "ex": {
+      "main": "**The plant has 14 leaves.** It is a count. The other three describe qualities with words.",
+      "tip": "Ask: is there a number in it?"
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A student tests whether caffeine changes the heart rate of water fleas. Four dishes get 0, 1, 2 or 3 drops of caffeine solution, and the student records how fast each flea's heart beats. What is the dependent variable?",
+     "opts": [
+      "Drops of caffeine solution",
+      "Heartbeats per minute",
+      "The temperature of the water",
+      "The number of water fleas in each dish"
+     ],
+     "ans": 1,
+     "hint": "Which one is MEASURED as the result?",
+     "steps": [
+      "The independent variable is what the student changes: the drops of caffeine.",
+      "The dependent variable is what is measured to see the effect.",
+      "The student measures heartbeats per minute.",
+      "Water temperature and the number of fleas should be kept the same, so they are controlled variables."
+     ],
+     "ex": {
+      "main": "**Heartbeats per minute.** It is the result being measured, and it depends on how much caffeine each dish got.",
+      "tip": "Dependent = the data you write down."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A student tests whether caffeine changes the heart rate of water fleas, using dishes with 0, 1, 2 and 3 drops of caffeine solution. Which dish is the control group?",
+     "opts": [
+      "All four dishes kept at the same temperature",
+      "The dish with 3 drops",
+      "The dish with 0 drops",
+      "The dish with the most water fleas"
+     ],
+     "ans": 2,
+     "hint": "Which dish shows what happens WITHOUT the caffeine?",
+     "steps": [
+      "A control group does not get the treatment.",
+      "The treatment here is caffeine.",
+      "The 0-drop dish gets no caffeine, so it is the baseline.",
+      "Keeping every dish at one temperature is a controlled variable, not a control group."
+     ],
+     "ex": {
+      "main": "**The dish with 0 drops.** It is the baseline: any change in the other dishes can be compared with it.",
+      "tip": "Control group = no treatment. Controlled variable = kept the same."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A student tests 0, 5, 10 and 15 grams of plant food on bean plants, with the 0-gram group as the control. How many levels of the independent variable does the experiment have?",
+     "opts": [
+      "Fifteen, one for each gram",
+      "Three, because the control is not a level",
+      "One, because only plant food is changed",
+      "Four, counting the 0-gram control group"
+     ],
+     "ans": 3,
+     "hint": "List every setting of the independent variable.",
+     "steps": [
+      "The independent variable is the amount of plant food.",
+      "The student tests four amounts: 0, 5, 10 and 15 grams.",
+      "Each amount is one level, and the control (0 grams) is one of those amounts.",
+      "So there are four levels."
+     ],
+     "ex": {
+      "main": "**Four, counting the 0-gram control group.** Every setting tested is a level, and 0 grams is a setting.",
+      "tip": "One variable can have many levels."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A student measures the height of a sunflower every day for 20 days. Which graph best shows the data?",
+     "opts": [
+      "A line graph with days on the x-axis",
+      "A bar graph with days on the x-axis",
+      "A line graph with height on the x-axis",
+      "A bar graph with height on the x-axis"
+     ],
+     "ans": 0,
+     "hint": "Is time continuous or a set of separate groups? And which variable is independent?",
+     "steps": [
+      "Days are the independent variable: the student picks when to measure.",
+      "The independent variable goes on the x-axis.",
+      "Time is continuous, so a line graph shows the growth trend.",
+      "So: a line graph with days on the x-axis."
+     ],
+     "ex": {
+      "main": "**A line graph with days on the x-axis.** Time is continuous and independent, so it runs along the bottom of a line graph.",
+      "tip": "Time almost always goes on the x-axis."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Five bean plants were measured after three weeks: 12, 15, 11, 14 and 48 cm, as in the table. What is the mean height?",
+     "opts": [
+      "14 cm",
+      "20 cm",
+      "13 cm",
+      "25 cm"
+     ],
+     "ans": 1,
+     "hint": "Add all five, then divide by how many there are.",
+     "steps": [
+      "Add the heights: 12 + 15 + 11 + 14 + 48 = 100.",
+      "There are 5 plants, so divide by 5.",
+      "100 ÷ 5 = 20.",
+      "The mean is 20 cm."
+     ],
+     "ex": {
+      "main": "**20 cm.** The sum is 100 and there are 5 values. 14 cm is the median, 13 cm leaves out the 48, and 25 cm divides by 4 instead of 5.",
+      "tip": "Divide by the number of values, every time."
+     },
+     "graph": {
+      "table": {
+       "title": "Bean plant height after 3 weeks",
+       "head": [
+        "Plant",
+        "Height (cm)"
+       ],
+       "rows": [
+        [
+         "1",
+         "12"
+        ],
+        [
+         "2",
+         "15"
+        ],
+        [
+         "3",
+         "11"
+        ],
+        [
+         "4",
+         "14"
+        ],
+        [
+         "5",
+         "48"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Five bean plants measured 12, 15, 11, 14 and 48 cm after three weeks, as in the table. Which number best describes a typical plant, and why?",
+     "opts": [
+      "The mean, 20 cm, because an outlier cannot change it",
+      "The mean, 20 cm, because it uses every value",
+      "The median, 14 cm, because the 48 cm outlier pulls the mean up",
+      "The median, 14 cm, because the median is always the largest value"
+     ],
+     "ans": 2,
+     "hint": "Four of the plants are close together. Which value is the odd one out?",
+     "steps": [
+      "Four plants are between 11 and 15 cm; 48 cm is an outlier.",
+      "The mean is 20 cm, which is taller than four of the five plants.",
+      "Sorted, the values are 11, 12, 14, 15, 48, so the median is 14 cm.",
+      "The median stays with the typical plants, so it describes them better."
+     ],
+     "ex": {
+      "main": "**The median, 14 cm, because the 48 cm outlier pulls the mean up.** A mean of 20 cm is taller than almost every plant; the median sits among them.",
+      "tip": "With an outlier, trust the median."
+     },
+     "graph": {
+      "table": {
+       "title": "Bean plant height after 3 weeks",
+       "head": [
+        "Plant",
+        "Height (cm)"
+       ],
+       "rows": [
+        [
+         "1",
+         "12"
+        ],
+        [
+         "2",
+         "15"
+        ],
+        [
+         "3",
+         "11"
+        ],
+        [
+         "4",
+         "14"
+        ],
+        [
+         "5",
+         "48"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In a water molecule, which atom carries a partial negative charge, and why?",
+     "opts": [
+      "Neither atom, because the electrons are shared equally",
+      "Hydrogen, because it has only one electron",
+      "Oxygen, because it gives its electrons away to hydrogen",
+      "Oxygen, because it pulls the shared electrons closer to itself"
+     ],
+     "ans": 3,
+     "hint": "Where do the shared electrons spend more of their time?",
+     "steps": [
+      "Oxygen and hydrogen share electrons in covalent bonds.",
+      "Oxygen pulls those electrons more strongly than hydrogen does.",
+      "The electrons spend more time near oxygen, so oxygen is partly negative.",
+      "The hydrogens are left partly positive, which makes water polar."
+     ],
+     "ex": {
+      "main": "**Oxygen, because it pulls the shared electrons closer to itself.** The sharing is unequal, not absent, and that unequal sharing is what makes water polar.",
+      "tip": "Unequal sharing = polar."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which of these substances is hydrophobic?",
+     "opts": [
+      "Olive oil",
+      "Table salt",
+      "Glucose",
+      "Vinegar"
+     ],
+     "ans": 0,
+     "hint": "Which one is nonpolar and will not mix into water?",
+     "steps": [
+      "Hydrophobic means it does not mix with water.",
+      "Salt, glucose and vinegar are polar or charged, so they dissolve.",
+      "Oil is a nonpolar lipid, so it separates and floats.",
+      "So olive oil is hydrophobic."
+     ],
+     "ex": {
+      "main": "**Olive oil.** It is a nonpolar lipid, so water molecules pull on each other instead of on it.",
+      "tip": "Lipids are the hydrophobic macromolecule."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which pair correctly matches a macromolecule with its monomer?",
+     "opts": [
+      "Carbohydrate and nucleotide",
+      "Protein and amino acid",
+      "Nucleic acid and monosaccharide",
+      "Lipid and amino acid"
+     ],
+     "ans": 1,
+     "hint": "Which building block has an amino group and an R group?",
+     "steps": [
+      "Carbohydrates are built from monosaccharides.",
+      "Nucleic acids are built from nucleotides.",
+      "Proteins are built from amino acids.",
+      "So protein and amino acid is the correct pair."
+     ],
+     "ex": {
+      "main": "**Protein and amino acid.** The other pairs swap monomers between classes.",
+      "tip": "Amino acids make proteins; nucleotides make nucleic acids."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A sugar found in fruit has the formula C₆H₁₂O₆. Which feature shows it is a carbohydrate?",
+     "opts": [
+      "It contains a phosphate group bonded to its sugar ring",
+      "It contains nitrogen in an amino group on each carbon",
+      "Its C : H : O ratio is 1 : 2 : 1",
+      "It has three fatty acid tails joined to a glycerol"
+     ],
+     "ans": 2,
+     "hint": "Divide each number in the formula by 6.",
+     "steps": [
+      "The formula has 6 C, 12 H and 6 O.",
+      "Divide by 6: 1 C, 2 H, 1 O.",
+      "A 1 : 2 : 1 ratio of C : H : O is the mark of a carbohydrate.",
+      "There is no nitrogen or phosphorus, so it is not a protein or nucleic acid."
+     ],
+     "ex": {
+      "main": "**Its C : H : O ratio is 1 : 2 : 1.** 6 : 12 : 6 simplifies to 1 : 2 : 1, the carbohydrate signature.",
+      "tip": "No N, no P: think carbohydrate or lipid."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which carbohydrate do animals use to store energy in the liver and muscles?",
+     "opts": [
+      "Chitin",
+      "Starch",
+      "Cellulose",
+      "Glycogen"
+     ],
+     "ans": 3,
+     "hint": "Plants store one carbohydrate; animals store another.",
+     "steps": [
+      "Starch is the storage carbohydrate of plants.",
+      "Cellulose and chitin are structural, not storage.",
+      "Animals store glucose as glycogen in the liver and muscles."
+     ],
+     "ex": {
+      "main": "**Glycogen.** Starch is the plant version; cellulose and chitin build walls and shells.",
+      "tip": "Glycogen = Glucose Gone to storage."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A lobster's shell and a mushroom's cell walls are both strengthened by the same carbohydrate. Which one?",
+     "opts": [
+      "Chitin",
+      "Cellulose",
+      "Glycogen",
+      "Glucose"
+     ],
+     "ans": 0,
+     "hint": "Plants use one tough carbohydrate for walls; arthropods and fungi use another.",
+     "steps": [
+      "Glycogen and glucose are about energy, not structure.",
+      "Cellulose builds PLANT cell walls.",
+      "Chitin builds exoskeletons of arthropods like lobsters, and fungal cell walls."
+     ],
+     "ex": {
+      "main": "**Chitin.** It is the structural carbohydrate of arthropod exoskeletons and fungal cell walls.",
+      "tip": "Cellulose for plants, chitin for shells and fungi."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Why do phospholipids arrange themselves into a double layer in water?",
+     "opts": [
+      "Their heads are hydrophobic and hide inside, while their tails are hydrophilic and face the water",
+      "Their heads are hydrophilic and face the water, while their tails are hydrophobic and hide inside",
+      "Both their heads and their tails are hydrophilic, so they spread out in the water",
+      "Both their heads and their tails are hydrophobic, so they clump into a solid ball"
+     ],
+     "ans": 1,
+     "hint": "The phosphate head is charged; the fatty acid tails are nonpolar.",
+     "steps": [
+      "The phosphate head is polar, so it is attracted to water.",
+      "The two fatty acid tails are nonpolar, so they avoid water.",
+      "Two layers form with the heads facing out and the tails tucked inside.",
+      "This bilayer is the cell membrane."
+     ],
+     "ex": {
+      "main": "**Their heads are hydrophilic and face the water, while their tails are hydrophobic and hide inside.** That arrangement is the membrane bilayer.",
+      "tip": "Heads love water; tails hide from it."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "When two glucose molecules join to make one larger sugar, what happens to water, and what is the reaction called?",
+     "opts": [
+      "A water molecule is released, in hydrolysis",
+      "A water molecule is used up, in hydrolysis",
+      "A water molecule is released, in dehydration synthesis",
+      "A water molecule is used up, in dehydration synthesis"
+     ],
+     "ans": 2,
+     "hint": "Building up removes water; breaking down adds it.",
+     "steps": [
+      "Joining two monomers is building a bigger molecule.",
+      "Building happens by dehydration synthesis.",
+      "Dehydration means water is removed, so one water molecule is released."
+     ],
+     "ex": {
+      "main": "**A water molecule is released, in dehydration synthesis.** Hydrolysis is the reverse: it uses water to split molecules.",
+      "tip": "De-hydrate = lose water."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A polypeptide chain is built from 150 amino acids joined in a single chain by dehydration synthesis. How many water molecules are released?",
+     "opts": [
+      "151",
+      "150",
+      "298",
+      "149"
+     ],
+     "ans": 3,
+     "hint": "One water leaves for each BOND, not for each amino acid.",
+     "steps": [
+      "Each peptide bond between two amino acids releases one water molecule.",
+      "A chain of n links has n - 1 bonds between them.",
+      "150 amino acids make 149 bonds.",
+      "So 149 water molecules are released."
+     ],
+     "ex": {
+      "main": "**149.** A chain of 150 amino acids has 149 bonds, and each bond releases one water. 150 counts amino acids instead of bonds.",
+      "tip": "Count the gaps between beads, not the beads."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "How does an enzyme speed up a reaction in a cell?",
+     "opts": [
+      "It lowers the activation energy needed to start the reaction",
+      "It raises the temperature of the whole cell to speed things up",
+      "It adds extra energy of its own to the reactant molecules",
+      "It joins the reaction as a reactant and is used up"
+     ],
+     "ans": 0,
+     "hint": "Think of activation energy as a hill the reaction must get over.",
+     "steps": [
+      "A reaction needs some energy to get started, the activation energy.",
+      "An enzyme gives the reaction an easier path, so less energy is needed.",
+      "It does not heat the cell or add energy, and it is not used up."
+     ],
+     "ex": {
+      "main": "**It lowers the activation energy needed to start the reaction.** The hill gets smaller, so the reaction goes faster.",
+      "tip": "Catalysts lower the hill; they do not push harder."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "The graph shows the activity of an enzyme from a fish stomach at different pH values. At what pH does this enzyme work best?",
+     "opts": [
+      "About pH 7",
+      "About pH 3",
+      "About pH 1",
+      "About pH 6"
+     ],
+     "ans": 1,
+     "hint": "Find the top of the hill, then read straight down.",
+     "steps": [
+      "The best activity is the highest point of the curve.",
+      "The peak sits above pH 3 on the x-axis.",
+      "Activity falls on both sides of it.",
+      "So the optimal pH is about 3."
+     ],
+     "ex": {
+      "main": "**About pH 3.** That is the peak. Not every enzyme works best at neutral pH 7: a stomach enzyme is built for acid.",
+      "tip": "Read the peak, not the middle of the axis."
+     },
+     "graph": {
+      "w": [
+       0,
+       10,
+       0,
+       110
+      ],
+      "gx": 1,
+      "gy": 20,
+      "ly": 100,
+      "xl": "pH",
+      "yl": "Activity (%)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.0,
+          2.426
+         ],
+         [
+          0.1,
+          3.096
+         ],
+         [
+          0.2,
+          3.918
+         ],
+         [
+          0.3,
+          4.917
+         ],
+         [
+          0.4,
+          6.121
+         ],
+         [
+          0.5,
+          7.557
+         ],
+         [
+          0.6,
+          9.254
+         ],
+         [
+          0.7,
+          11.237
+         ],
+         [
+          0.8,
+          13.534
+         ],
+         [
+          0.9,
+          16.165
+         ],
+         [
+          1.0,
+          19.15
+         ],
+         [
+          1.1,
+          22.498
+         ],
+         [
+          1.2,
+          26.215
+         ],
+         [
+          1.3,
+          30.294
+         ],
+         [
+          1.4,
+          34.72
+         ],
+         [
+          1.5,
+          39.465
+         ],
+         [
+          1.6,
+          44.489
+         ],
+         [
+          1.7,
+          49.741
+         ],
+         [
+          1.8,
+          55.154
+         ],
+         [
+          1.9,
+          60.653
+         ],
+         [
+          2.0,
+          66.151
+         ],
+         [
+          2.1,
+          71.555
+         ],
+         [
+          2.2,
+          76.762
+         ],
+         [
+          2.3,
+          81.67
+         ],
+         [
+          2.4,
+          86.178
+         ],
+         [
+          2.5,
+          90.185
+         ],
+         [
+          2.6,
+          93.602
+         ],
+         [
+          2.7,
+          96.349
+         ],
+         [
+          2.8,
+          98.361
+         ],
+         [
+          2.9,
+          99.588
+         ],
+         [
+          3.0,
+          100.0
+         ],
+         [
+          3.1,
+          99.588
+         ],
+         [
+          3.2,
+          98.361
+         ],
+         [
+          3.3,
+          96.349
+         ],
+         [
+          3.4,
+          93.602
+         ],
+         [
+          3.5,
+          90.185
+         ],
+         [
+          3.6,
+          86.178
+         ],
+         [
+          3.7,
+          81.67
+         ],
+         [
+          3.8,
+          76.762
+         ],
+         [
+          3.9,
+          71.555
+         ],
+         [
+          4.0,
+          66.151
+         ],
+         [
+          4.1,
+          60.653
+         ],
+         [
+          4.2,
+          55.154
+         ],
+         [
+          4.3,
+          49.741
+         ],
+         [
+          4.4,
+          44.489
+         ],
+         [
+          4.5,
+          39.465
+         ],
+         [
+          4.6,
+          34.72
+         ],
+         [
+          4.7,
+          30.294
+         ],
+         [
+          4.8,
+          26.215
+         ],
+         [
+          4.9,
+          22.498
+         ],
+         [
+          5.0,
+          19.15
+         ],
+         [
+          5.1,
+          16.165
+         ],
+         [
+          5.2,
+          13.534
+         ],
+         [
+          5.3,
+          11.237
+         ],
+         [
+          5.4,
+          9.254
+         ],
+         [
+          5.5,
+          7.557
+         ],
+         [
+          5.6,
+          6.121
+         ],
+         [
+          5.7,
+          4.917
+         ],
+         [
+          5.8,
+          3.918
+         ],
+         [
+          5.9,
+          3.096
+         ],
+         [
+          6.0,
+          2.426
+         ],
+         [
+          6.1,
+          1.885
+         ],
+         [
+          6.2,
+          1.453
+         ],
+         [
+          6.3,
+          1.111
+         ],
+         [
+          6.4,
+          0.842
+         ],
+         [
+          6.5,
+          0.633
+         ],
+         [
+          6.6,
+          0.472
+         ],
+         [
+          6.7,
+          0.349
+         ],
+         [
+          6.8,
+          0.256
+         ],
+         [
+          6.9,
+          0.186
+         ],
+         [
+          7.0,
+          0.134
+         ],
+         [
+          7.1,
+          0.096
+         ],
+         [
+          7.2,
+          0.068
+         ],
+         [
+          7.3,
+          0.048
+         ],
+         [
+          7.4,
+          0.034
+         ],
+         [
+          7.5,
+          0.023
+         ],
+         [
+          7.6,
+          0.016
+         ],
+         [
+          7.7,
+          0.011
+         ],
+         [
+          7.8,
+          0.007
+         ],
+         [
+          7.9,
+          0.005
+         ],
+         [
+          8.0,
+          0.003
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "The graph shows a human enzyme's activity at different temperatures. If the enzyme is heated to 60 °C and then cooled back to 37 °C, what happens to its activity?",
+     "opts": [
+      "It becomes higher than before, because the enzyme was warmed up",
+      "It returns to its peak, because 37 °C is the optimum",
+      "It stays near zero, because the heat denatured the enzyme for good",
+      "It stays near zero, because the substrate was used up by the heat"
+     ],
+     "ans": 2,
+     "hint": "What happened to the enzyme's shape at 60 °C?",
+     "steps": [
+      "On the graph, activity is zero above about 55 °C.",
+      "That drop happens because the enzyme denatures: its active site changes shape.",
+      "Heat denaturation is permanent.",
+      "Cooling it to 37 °C does not refold it, so activity stays near zero."
+     ],
+     "ex": {
+      "main": "**It stays near zero, because the heat denatured the enzyme for good.** Being slow when cold is reversible; being cooked is not.",
+      "tip": "Too cold = slow. Too hot = broken."
+     },
+     "graph": {
+      "w": [
+       0,
+       60,
+       0,
+       110
+      ],
+      "gx": 10,
+      "gy": 20,
+      "ly": 100,
+      "xl": "Temperature (°C)",
+      "yl": "Activity (%)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.0,
+          1.742
+         ],
+         [
+          0.5,
+          1.942
+         ],
+         [
+          1.0,
+          2.162
+         ],
+         [
+          1.5,
+          2.403
+         ],
+         [
+          2.0,
+          2.667
+         ],
+         [
+          2.5,
+          2.956
+         ],
+         [
+          3.0,
+          3.271
+         ],
+         [
+          3.5,
+          3.614
+         ],
+         [
+          4.0,
+          3.988
+         ],
+         [
+          4.5,
+          4.394
+         ],
+         [
+          5.0,
+          4.834
+         ],
+         [
+          5.5,
+          5.31
+         ],
+         [
+          6.0,
+          5.824
+         ],
+         [
+          6.5,
+          6.379
+         ],
+         [
+          7.0,
+          6.976
+         ],
+         [
+          7.5,
+          7.618
+         ],
+         [
+          8.0,
+          8.306
+         ],
+         [
+          8.5,
+          9.044
+         ],
+         [
+          9.0,
+          9.832
+         ],
+         [
+          9.5,
+          10.673
+         ],
+         [
+          10.0,
+          11.569
+         ],
+         [
+          10.5,
+          12.522
+         ],
+         [
+          11.0,
+          13.534
+         ],
+         [
+          11.5,
+          14.605
+         ],
+         [
+          12.0,
+          15.738
+         ],
+         [
+          12.5,
+          16.933
+         ],
+         [
+          13.0,
+          18.193
+         ],
+         [
+          13.5,
+          19.517
+         ],
+         [
+          14.0,
+          20.907
+         ],
+         [
+          14.5,
+          22.363
+         ],
+         [
+          15.0,
+          23.884
+         ],
+         [
+          15.5,
+          25.472
+         ],
+         [
+          16.0,
+          27.124
+         ],
+         [
+          16.5,
+          28.842
+         ],
+         [
+          17.0,
+          30.623
+         ],
+         [
+          17.5,
+          32.465
+         ],
+         [
+          18.0,
+          34.368
+         ],
+         [
+          18.5,
+          36.328
+         ],
+         [
+          19.0,
+          38.344
+         ],
+         [
+          19.5,
+          40.411
+         ],
+         [
+          20.0,
+          42.527
+         ],
+         [
+          20.5,
+          44.688
+         ],
+         [
+          21.0,
+          46.889
+         ],
+         [
+          21.5,
+          49.125
+         ],
+         [
+          22.0,
+          51.392
+         ],
+         [
+          22.5,
+          53.685
+         ],
+         [
+          23.0,
+          55.996
+         ],
+         [
+          23.5,
+          58.321
+         ],
+         [
+          24.0,
+          60.653
+         ],
+         [
+          24.5,
+          62.985
+         ],
+         [
+          25.0,
+          65.309
+         ],
+         [
+          25.5,
+          67.62
+         ],
+         [
+          26.0,
+          69.908
+         ],
+         [
+          26.5,
+          72.167
+         ],
+         [
+          27.0,
+          74.389
+         ],
+         [
+          27.5,
+          76.566
+         ],
+         [
+          28.0,
+          78.691
+         ],
+         [
+          28.5,
+          80.754
+         ],
+         [
+          29.0,
+          82.75
+         ],
+         [
+          29.5,
+          84.669
+         ],
+         [
+          30.0,
+          86.505
+         ],
+         [
+          30.5,
+          88.25
+         ],
+         [
+          31.0,
+          89.897
+         ],
+         [
+          31.5,
+          91.439
+         ],
+         [
+          32.0,
+          92.87
+         ],
+         [
+          32.5,
+          94.185
+         ],
+         [
+          33.0,
+          95.377
+         ],
+         [
+          33.5,
+          96.441
+         ],
+         [
+          34.0,
+          97.372
+         ],
+         [
+          34.5,
+          98.168
+         ],
+         [
+          35.0,
+          98.824
+         ],
+         [
+          35.5,
+          99.337
+         ],
+         [
+          36.0,
+          99.705
+         ],
+         [
+          36.5,
+          99.926
+         ],
+         [
+          37.0,
+          100.0
+         ],
+         [
+          37.5,
+          99.501
+         ],
+         [
+          38.0,
+          98.02
+         ],
+         [
+          38.5,
+          95.6
+         ],
+         [
+          39.0,
+          92.312
+         ],
+         [
+          39.5,
+          88.25
+         ],
+         [
+          40.0,
+          83.527
+         ],
+         [
+          40.5,
+          78.27
+         ],
+         [
+          41.0,
+          72.615
+         ],
+         [
+          41.5,
+          66.698
+         ],
+         [
+          42.0,
+          60.653
+         ],
+         [
+          42.5,
+          54.607
+         ],
+         [
+          43.0,
+          48.675
+         ],
+         [
+          43.5,
+          42.956
+         ],
+         [
+          44.0,
+          37.531
+         ],
+         [
+          44.5,
+          32.465
+         ],
+         [
+          45.0,
+          27.804
+         ],
+         [
+          45.5,
+          23.575
+         ],
+         [
+          46.0,
+          19.79
+         ],
+         [
+          46.5,
+          16.447
+         ],
+         [
+          47.0,
+          13.534
+         ],
+         [
+          47.5,
+          11.025
+         ],
+         [
+          48.0,
+          8.892
+         ],
+         [
+          48.5,
+          7.101
+         ],
+         [
+          49.0,
+          5.613
+         ],
+         [
+          49.5,
+          4.394
+         ],
+         [
+          50.0,
+          3.405
+         ],
+         [
+          50.5,
+          2.612
+         ],
+         [
+          51.0,
+          1.984
+         ],
+         [
+          51.5,
+          1.492
+         ],
+         [
+          52.0,
+          1.111
+         ],
+         [
+          52.5,
+          0.819
+         ],
+         [
+          53.0,
+          0.598
+         ],
+         [
+          53.5,
+          0.432
+         ],
+         [
+          54.0,
+          0.309
+         ],
+         [
+          54.5,
+          0.219
+         ],
+         [
+          55.0,
+          0.153
+         ],
+         [
+          55.5,
+          0.106
+         ],
+         [
+          56.0,
+          0.073
+         ],
+         [
+          56.5,
+          0.05
+         ],
+         [
+          57.0,
+          0.034
+         ],
+         [
+          57.5,
+          0.022
+         ],
+         [
+          58.0,
+          0.015
+         ],
+         [
+          58.5,
+          0.01
+         ],
+         [
+          59.0,
+          0.006
+         ],
+         [
+          59.5,
+          0.004
+         ],
+         [
+          60.0,
+          0.003
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "The graph shows reaction rate as more substrate is added to a fixed amount of enzyme. Past point P, adding more substrate barely changes the rate. Why?",
+     "opts": [
+      "The extra substrate changed the shape of the active sites",
+      "The extra substrate has denatured the enzymes",
+      "The enzymes were used up in the earlier reactions",
+      "Every active site is already busy, so the enzymes are at top speed"
+     ],
+     "ans": 3,
+     "hint": "There is a fixed number of enzymes. What happens when they are all working?",
+     "steps": [
+      "At first, more substrate means more enzyme-substrate meetings, so the rate climbs.",
+      "Eventually every active site is occupied all the time.",
+      "Extra substrate then has to wait its turn, so the rate levels off.",
+      "Substrate does not change the enzyme's shape, and enzymes are not used up."
+     ],
+     "ex": {
+      "main": "**Every active site is already busy, so the enzymes are at top speed.** Only more ENZYME would raise the rate further.",
+      "tip": "A plateau means the workers are all busy."
+     },
+     "graph": {
+      "w": [
+       0,
+       20,
+       0,
+       110
+      ],
+      "gx": 4,
+      "gy": 20,
+      "xl": "Substrate concentration",
+      "yl": "Reaction rate (%)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.25,
+          17.241
+         ],
+         [
+          0.5,
+          29.412
+         ],
+         [
+          0.75,
+          38.462
+         ],
+         [
+          1.0,
+          45.455
+         ],
+         [
+          1.25,
+          51.02
+         ],
+         [
+          1.5,
+          55.556
+         ],
+         [
+          1.75,
+          59.322
+         ],
+         [
+          2.0,
+          62.5
+         ],
+         [
+          2.25,
+          65.217
+         ],
+         [
+          2.5,
+          67.568
+         ],
+         [
+          2.75,
+          69.62
+         ],
+         [
+          3.0,
+          71.429
+         ],
+         [
+          3.25,
+          73.034
+         ],
+         [
+          3.5,
+          74.468
+         ],
+         [
+          3.75,
+          75.758
+         ],
+         [
+          4.0,
+          76.923
+         ],
+         [
+          4.25,
+          77.982
+         ],
+         [
+          4.5,
+          78.947
+         ],
+         [
+          4.75,
+          79.832
+         ],
+         [
+          5.0,
+          80.645
+         ],
+         [
+          5.25,
+          81.395
+         ],
+         [
+          5.5,
+          82.09
+         ],
+         [
+          5.75,
+          82.734
+         ],
+         [
+          6.0,
+          83.333
+         ],
+         [
+          6.25,
+          83.893
+         ],
+         [
+          6.5,
+          84.416
+         ],
+         [
+          6.75,
+          84.906
+         ],
+         [
+          7.0,
+          85.366
+         ],
+         [
+          7.25,
+          85.799
+         ],
+         [
+          7.5,
+          86.207
+         ],
+         [
+          7.75,
+          86.592
+         ],
+         [
+          8.0,
+          86.957
+         ],
+         [
+          8.25,
+          87.302
+         ],
+         [
+          8.5,
+          87.629
+         ],
+         [
+          8.75,
+          87.94
+         ],
+         [
+          9.0,
+          88.235
+         ],
+         [
+          9.25,
+          88.517
+         ],
+         [
+          9.5,
+          88.785
+         ],
+         [
+          9.75,
+          89.041
+         ],
+         [
+          10.0,
+          89.286
+         ],
+         [
+          10.25,
+          89.52
+         ],
+         [
+          10.5,
+          89.744
+         ],
+         [
+          10.75,
+          89.958
+         ],
+         [
+          11.0,
+          90.164
+         ],
+         [
+          11.25,
+          90.361
+         ],
+         [
+          11.5,
+          90.551
+         ],
+         [
+          11.75,
+          90.734
+         ],
+         [
+          12.0,
+          90.909
+         ],
+         [
+          12.25,
+          91.078
+         ],
+         [
+          12.5,
+          91.241
+         ],
+         [
+          12.75,
+          91.398
+         ],
+         [
+          13.0,
+          91.549
+         ],
+         [
+          13.25,
+          91.696
+         ],
+         [
+          13.5,
+          91.837
+         ],
+         [
+          13.75,
+          91.973
+         ],
+         [
+          14.0,
+          92.105
+         ],
+         [
+          14.25,
+          92.233
+         ],
+         [
+          14.5,
+          92.357
+         ],
+         [
+          14.75,
+          92.476
+         ],
+         [
+          15.0,
+          92.593
+         ],
+         [
+          15.25,
+          92.705
+         ],
+         [
+          15.5,
+          92.814
+         ],
+         [
+          15.75,
+          92.92
+         ],
+         [
+          16.0,
+          93.023
+         ],
+         [
+          16.25,
+          93.123
+         ],
+         [
+          16.5,
+          93.22
+         ],
+         [
+          16.75,
+          93.315
+         ],
+         [
+          17.0,
+          93.407
+         ],
+         [
+          17.25,
+          93.496
+         ],
+         [
+          17.5,
+          93.583
+         ],
+         [
+          17.75,
+          93.668
+         ],
+         [
+          18.0,
+          93.75
+         ],
+         [
+          18.25,
+          93.83
+         ],
+         [
+          18.5,
+          93.909
+         ],
+         [
+          18.75,
+          93.985
+         ],
+         [
+          19.0,
+          94.059
+         ],
+         [
+          19.25,
+          94.132
+         ],
+         [
+          19.5,
+          94.203
+         ],
+         [
+          19.75,
+          94.272
+         ],
+         [
+          20.0,
+          94.34
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 16,
+        "y": 93.0,
+        "label": "P",
+        "pos": "se"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 2,
+     "from": "source",
+     "kind": "order",
+     "q": "Put the events of one enzyme reaction in order, from first to last.",
+     "opts": [
+      "The substrate moves toward the enzyme",
+      "The substrate binds in the active site",
+      "Bonds in the substrate are broken or formed",
+      "The products leave and the enzyme is free to work again"
+     ],
+     "ans": 0,
+     "hint": "The enzyme must still be unchanged at the end.",
+     "steps": [
+      "First the substrate has to reach the enzyme.",
+      "It fits into the active site, which has a complementary shape.",
+      "While bound, the reaction happens.",
+      "The products are released and the unchanged enzyme can bind another substrate."
+     ],
+     "ex": {
+      "main": "**Approach, bind, react, release.** The enzyme ends exactly as it started, which is why one enzyme can be used again and again.",
+      "tip": "Enzymes are reused, not used up."
+     }
+    }
+   ],
+   "round": 21,
+   "prep": true,
+   "libv": 1,
+   "precomp": true
+  }
+ }
+}

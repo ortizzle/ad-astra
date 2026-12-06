@@ -1,0 +1,783 @@
+{
+ "v": 4,
+ "records": {
+  "unit-bio-pc4": {
+   "id": "unit-bio-pc4",
+   "type": "unit",
+   "updatedAt": 1796589310139,
+   "classId": "bio",
+   "quarter": 2,
+   "title": "Pre-Comp Review · Practice Test 4: All Units, Mixed",
+   "srcName": "G8_PreComp_Study_Guide_2026-27_VA.pdf (Biology Pre-Comp Review, Drive)",
+   "source": "Biology Pre-Comp study guide, Units 1-7",
+   "summary": {
+    "text": "Twenty mixed questions from all seven units in Pre-Comp proportions, plus cards linking the units together and the items earlier units never taught.",
+    "from": "source"
+   },
+   "why": {
+    "text": "The real Pre-Comp mixes every unit. Deciding which unit a question comes from is part of the skill, so this test shuffles them on purpose.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Answer questions from all seven units in a mixed order.",
+     "from": "added"
+    },
+    {
+     "text": "Link ideas across units: genes to enzymes, replication to division, meiosis to Mendel.",
+     "from": "added"
+    },
+    {
+     "text": "Choose the right microscope for a task.",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the teacher's Pre-Comp study guide for Units 1-7 (G8_PreComp_Study_Guide_2026-27_VA.pdf, Bio Pre-Comp Review folder). The guide is free response with no answer key (the class goes over it in review week), so there is no paper-entry version; it was read for what it asks, and the guide in Drive is blank. Every question here is new, with fresh organisms and numbers; none of the guide's own examples (the GGACTAAT strand, Tt × tt, BW × WW, the muscular dystrophy cross) is graded, though some appear on cards as worked examples. Every number was computed in the builder, and every Punnett square on a question shows only '?'. This test mixes all seven units and leans on the gaps: microscope types, mRNA, F2 counts. Best taken last, after Tests 1 to 3.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Take this one last, after Tests 1 to 3, in one sitting.",
+    "minutes": 25,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "How this test works",
+     "def": "**Twenty questions from all seven units, mixed, the way the real Pre-Comp will be.**\n• Before you answer, name the unit the question comes from\n• Then name the idea it is testing",
+     "hint": "Name it, then solve it.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "Cross-unit link: gene to enzyme",
+     "def": "**A gene in DNA holds the amino-acid order; mRNA carries it to a ribosome; the chain folds into an enzyme whose shape fits its substrate.**\n• Units 2 and 6 meet here",
+     "hint": "DNA → mRNA → protein → shape → job.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "Cross-unit link: replication and division",
+     "def": "**DNA is copied in S phase so that mitosis can hand each daughter cell a complete set.**\n• Units 4 and 6 meet here",
+     "hint": "Copy, then split.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Cross-unit link: meiosis explains Mendel",
+     "def": "**Homologous pairs separating in anaphase I is the law of segregation; pairs lining up randomly in metaphase I is independent assortment.**\n• Units 5 and 7 meet here",
+     "hint": "Mendel saw the results; meiosis is the cause.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Cross-unit link: organelles at work",
+     "def": "**Mitochondria break down glucose for energy; ribosomes build enzymes; lysosomes use enzymes to digest.**\n• Units 2 and 3 meet here",
+     "hint": "Fuel, factories, recycling.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Three kinds of microscope",
+     "def": "**Compound light: living cells. Scanning electron: 3-D surfaces. Transmission electron: inside of thin slices.**\n• Earlier units only compared light and electron microscopes; check your notes for the three your class named",
+     "hint": "Alive, surface, slice.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Free and bound ribosomes",
+     "def": "**Free ribosomes make proteins used in the cytoplasm; bound ribosomes on rough ER make proteins to ship out.**",
+     "hint": "Free stays; bound ships.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "P, F1, F2 in numbers",
+     "def": "**An F1 × F1 cross gives a 3 : 1 look ratio, so 3/4 of the F2 show the dominant trait and 1/4 the recessive.**\n• Of 400 F2 plants, expect about 300 dominant and 100 recessive",
+     "hint": "Quarter recessive.",
+     "from": "added"
+    },
+    {
+     "id": "c8",
+     "term": "Statistics check",
+     "def": "**Sort the data first, then find the middle for the median; count repeats for the mode.**",
+     "hint": "Sort before you find the middle.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Pre-Comp tips",
+     "def": "**Read every option before choosing, sketch a Punnett square on scrap paper, and check counts against 2N and N.**",
+     "hint": "Sketch, count, check.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Seven trays of radish seeds sprouted 9, 12, 9, 15, 11, 9 and 13 seeds, as in the table. What is the median?",
+     "opts": [
+      "11",
+      "9",
+      "15",
+      "11.1"
+     ],
+     "ans": 0,
+     "hint": "Put the numbers in order first.",
+     "steps": [
+      "Sort the counts: 9, 9, 9, 11, 12, 13, 15.",
+      "There are 7 values, so the middle one is the 4th.",
+      "The 4th value is 11."
+     ],
+     "ex": {
+      "main": "**11.** Sorted, the middle value is 11. 9 is the mode, 15 is the middle of the UNSORTED list, and 11.1 is the mean.",
+      "tip": "Sort, then find the middle."
+     },
+     "graph": {
+      "table": {
+       "title": "Seeds sprouted per tray",
+       "head": [
+        "Tray",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "rows": [
+        [
+         "Seeds",
+         "9",
+         "12",
+         "9",
+         "15",
+         "11",
+         "9",
+         "13"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "The bar graph shows the mean height of pepper plants given plant food A, B, C or none. Which conclusion does it support?",
+     "opts": [
+      "Plants given no food grew tallest on average",
+      "Plants given food B grew tallest on average",
+      "Food A and food C gave the same mean height",
+      "Every plant given food B was taller than every plant given food A"
+     ],
+     "ans": 1,
+     "hint": "Compare the bar heights, and remember they are averages.",
+     "steps": [
+      "The tallest bar is B, at about 26 cm.",
+      "The no-food bar is the shortest.",
+      "A and C differ, at about 18 and 21 cm.",
+      "A mean says nothing about every single plant."
+     ],
+     "ex": {
+      "main": "**Plants given food B grew tallest on average.** Bars of means compare groups, not individual plants.",
+      "tip": "A bar graph of means compares averages."
+     },
+     "graph": {
+      "w": [
+       0,
+       5,
+       0,
+       30
+      ],
+      "gx": 1,
+      "gy": 5,
+      "xl": "Plant food",
+      "yl": "Mean height (cm)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0.6799999999999999,
+          0
+         ],
+         [
+          0.6799999999999999,
+          18
+         ],
+         [
+          1.32,
+          18
+         ],
+         [
+          1.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          1.68,
+          0
+         ],
+         [
+          1.68,
+          26
+         ],
+         [
+          2.32,
+          26
+         ],
+         [
+          2.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          2.68,
+          0
+         ],
+         [
+          2.68,
+          21
+         ],
+         [
+          3.32,
+          21
+         ],
+         [
+          3.32,
+          0
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          3.68,
+          0
+         ],
+         [
+          3.68,
+          12
+         ],
+         [
+          4.32,
+          12
+         ],
+         [
+          4.32,
+          0
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 1,
+        "y": 18,
+        "label": "A",
+        "pos": "ne"
+       },
+       {
+        "x": 2,
+        "y": 26,
+        "label": "B",
+        "pos": "ne"
+       },
+       {
+        "x": 3,
+        "y": 21,
+        "label": "C",
+        "pos": "ne"
+       },
+       {
+        "x": 4,
+        "y": 12,
+        "label": "None",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Students test whether salt slows seed sprouting. They put the salty dishes on a warm windowsill and the plain-water dishes in a cool closet. Why can they not trust their result?",
+     "opts": [
+      "Counting sprouted seeds gives only qualitative data",
+      "They had no control group, because every dish was given salt",
+      "Temperature changed along with salt, so a difference cannot be pinned on salt",
+      "Salt cannot affect seeds at all, so there was nothing to measure"
+     ],
+     "ans": 2,
+     "hint": "How many things differ between the two sets of dishes?",
+     "steps": [
+      "The independent variable is salt.",
+      "But the dishes also differ in temperature.",
+      "Temperature should have been a controlled variable.",
+      "With two changes at once, any difference could come from either."
+     ],
+     "ex": {
+      "main": "**Temperature changed along with salt, so a difference cannot be pinned on salt.** The plain-water dishes are a control group; the problem is an uncontrolled variable.",
+      "tip": "Change one thing at a time."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which class of macromolecule do cells break down in cellular respiration to release energy?",
+     "opts": [
+      "Steroids",
+      "Nucleic acids",
+      "Phospholipids",
+      "Carbohydrates"
+     ],
+     "ans": 3,
+     "hint": "Think of glucose.",
+     "steps": [
+      "Cellular respiration releases energy in the mitochondria.",
+      "Its main fuel is glucose.",
+      "Glucose is a carbohydrate."
+     ],
+     "ex": {
+      "main": "**Carbohydrates.** Glucose is the fuel; nucleic acids store information and phospholipids build membranes.",
+      "tip": "Glucose in, energy out."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "An enzyme's shape, and so its job, depends on its exact order of amino acids. Where is that order stored?",
+     "opts": [
+      "In a gene in the cell's DNA",
+      "In the enzyme's substrate",
+      "In the cell membrane",
+      "In the enzyme's active site"
+     ],
+     "ans": 0,
+     "hint": "Which molecule holds the instructions for proteins?",
+     "steps": [
+      "An enzyme is a protein made of amino acids.",
+      "The order of amino acids is coded in a gene.",
+      "mRNA carries the gene's code to a ribosome, which builds the chain."
+     ],
+     "ex": {
+      "main": "**In a gene in the cell's DNA.** The active site is the RESULT of that order, not where it is stored.",
+      "tip": "DNA → mRNA → protein."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "An enzyme from the small intestine works best at pH 8. It is placed in a solution at pH 2. What happens?",
+     "opts": [
+      "It works faster, because acid speeds up reactions",
+      "It denatures, its active site changes shape, and its activity drops",
+      "It is unaffected, because pH only affects stomach enzymes",
+      "It turns into a different enzyme that works at pH 2"
+     ],
+     "ans": 1,
+     "hint": "pH 2 is far outside this enzyme's range.",
+     "steps": [
+      "Each enzyme has its own optimal pH, here about 8.",
+      "pH 2 is far more acidic than its range.",
+      "The enzyme denatures: its shape changes, so the substrate no longer fits."
+     ],
+     "ex": {
+      "main": "**It denatures, its active site changes shape, and its activity drops.** Acid helps stomach enzymes only because they are built for it.",
+      "tip": "Out of range = out of shape."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "To see the folded inner membrane inside a mitochondrion in a very thin slice of tissue, which microscope should you use?",
+     "opts": [
+      "A compound light microscope",
+      "A scanning electron microscope",
+      "A transmission electron microscope",
+      "A hand lens"
+     ],
+     "ans": 2,
+     "hint": "You need to see INSIDE something tiny, through a slice.",
+     "steps": [
+      "A light microscope cannot magnify enough to show membranes inside a mitochondrion.",
+      "A scanning electron microscope shows only surfaces.",
+      "A transmission electron microscope sends electrons through a thin slice, showing the inside."
+     ],
+     "ex": {
+      "main": "**A transmission electron microscope.** Through a slice, at very high magnification.",
+      "tip": "Transmission = through."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which microscope would you use to watch a living amoeba change shape as it moves?",
+     "opts": [
+      "An electron microscope of any kind",
+      "A transmission electron microscope",
+      "A scanning electron microscope",
+      "A compound light microscope"
+     ],
+     "ans": 3,
+     "hint": "Which microscope works on living things?",
+     "steps": [
+      "Electron microscopes need specimens that are dead and specially prepared.",
+      "An amoeba is large enough to see with light.",
+      "Only a light microscope lets you watch it alive."
+     ],
+     "ex": {
+      "main": "**A compound light microscope.** It is the only one of these that shows living cells moving.",
+      "tip": "Alive = light."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which organelle holds digestive enzymes that break down worn-out cell parts?",
+     "opts": [
+      "Lysosome",
+      "Vacuole",
+      "Vesicle",
+      "Golgi apparatus"
+     ],
+     "ans": 0,
+     "hint": "Lysis means breaking down.",
+     "steps": [
+      "A vesicle carries; a vacuole stores.",
+      "The Golgi packages proteins.",
+      "A lysosome is a sac of digestive enzymes."
+     ],
+     "ex": {
+      "main": "**Lysosome.** It is the cell's recycling center.",
+      "tip": "Carry, store, digest."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In an animal cell, which structure organizes the spindle fibers that pull chromosomes apart?",
+     "opts": [
+      "The nucleolus",
+      "The centrosome",
+      "The smooth ER",
+      "The cell membrane"
+     ],
+     "ans": 1,
+     "hint": "Look for the structure at each pole during mitosis.",
+     "steps": [
+      "Spindle fibers grow out from each end of the cell.",
+      "In animal cells they are organized by centrosomes, which hold centrioles.",
+      "The nucleolus makes ribosomes; the smooth ER makes lipids."
+     ],
+     "ex": {
+      "main": "**The centrosome.** It anchors the spindle at each pole.",
+      "tip": "Centrosomes at the poles."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Why must DNA replication be finished in S phase before mitosis begins?",
+     "opts": [
+      "So each daughter cell receives only half of the chromosomes",
+      "So the cell can stop dividing for good and enter G0",
+      "So each daughter cell receives a complete copy of every chromosome",
+      "So crossing over can happen in prophase"
+     ],
+     "ans": 2,
+     "hint": "What does mitosis hand to each new cell?",
+     "steps": [
+      "Mitosis makes two cells identical to the parent.",
+      "Each needs a full set of chromosomes.",
+      "So every chromosome must be copied first, in S phase."
+     ],
+     "ex": {
+      "main": "**So each daughter cell receives a complete copy of every chromosome.** Halving is meiosis; crossing over is meiosis too.",
+      "tip": "Copy, then split."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A corn cell has 2N = 20 chromosomes. How many tetrads form in prophase I of meiosis?",
+     "opts": [
+      "4",
+      "20",
+      "40",
+      "10"
+     ],
+     "ans": 3,
+     "hint": "A tetrad is one homologous PAIR.",
+     "steps": [
+      "A tetrad is a homologous pair lined up together: 4 chromatids.",
+      "20 chromosomes make 10 homologous pairs.",
+      "So there are 10 tetrads."
+     ],
+     "ex": {
+      "main": "**10.** One tetrad per homologous pair. 20 counts chromosomes, 40 counts chromatids, and 4 is the chromatids in ONE tetrad.",
+      "tip": "Tetrads = pairs = 2N ÷ 2."
+     },
+     "graph": {
+      "table": {
+       "title": "Corn, 2N = 20",
+       "head": [
+        "Count",
+        "Number"
+       ],
+       "rows": [
+        [
+         "Chromosomes",
+         "20"
+        ],
+        [
+         "Homologous pairs",
+         "?"
+        ],
+        [
+         "Tetrads in prophase I",
+         "?"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Mendel's law of segregation is explained by what happens in which stage of meiosis?",
+     "opts": [
+      "Anaphase I, when homologous chromosomes separate",
+      "Anaphase II, when sister chromatids separate",
+      "Prophase I, when crossing over happens",
+      "Metaphase II, when chromosomes line up single file"
+     ],
+     "ans": 0,
+     "hint": "The two alleles of a gene sit on two homologous chromosomes.",
+     "steps": [
+      "A gene's two alleles are on the two chromosomes of a homologous pair.",
+      "Segregation means those two alleles end up in different gametes.",
+      "That happens when the homologous pair is pulled apart, in anaphase I."
+     ],
+     "ex": {
+      "main": "**Anaphase I, when homologous chromosomes separate.** Sister chromatids carry the SAME allele, so anaphase II does not separate alleles.",
+      "tip": "Meiosis is the cause; Mendel saw the effect."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Two F1 pea plants, both Tt (tall is dominant), are crossed, and 480 F2 seeds are grown. About how many short plants are expected?",
+     "opts": [
+      "360",
+      "120",
+      "240",
+      "0"
+     ],
+     "ans": 1,
+     "hint": "What fraction of a Tt × Tt square is tt?",
+     "steps": [
+      "Tt × Tt gives TT, Tt, Tt and tt.",
+      "Only tt is short: 1/4.",
+      "1/4 of 480 is 120."
+     ],
+     "ex": {
+      "main": "**120.** A quarter of the F2 is tt. 360 is the TALL count, and 240 would be a 1 : 1 cross.",
+      "tip": "F2: 3/4 dominant, 1/4 recessive."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A plant always produces offspring with its own trait when it pollinates itself, generation after generation. What is it called?",
+     "opts": [
+      "Heterozygous",
+      "A hybrid",
+      "True-breeding",
+      "Codominant"
+     ],
+     "ans": 2,
+     "hint": "Which plant has no hidden allele to pass on?",
+     "steps": [
+      "A hybrid or heterozygous plant has two different alleles, so its offspring can vary.",
+      "A plant with two identical alleles can pass on only that allele.",
+      "So it always breeds true."
+     ],
+     "ex": {
+      "main": "**True-breeding.** It is homozygous, so every offspring gets the same allele.",
+      "tip": "True-breeding = homozygous."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What serves as the template when DNA is replicated?",
+     "opts": [
+      "The proteins wrapped around the DNA",
+      "An mRNA copy of the gene",
+      "A strand made by the nucleolus",
+      "Each of the two original DNA strands"
+     ],
+     "ans": 3,
+     "hint": "The new strands are built to pair with something.",
+     "steps": [
+      "Helicase unzips the double helix.",
+      "Each old strand is now exposed.",
+      "DNA polymerase builds a new strand to pair with each old one."
+     ],
+     "ex": {
+      "main": "**Each of the two original DNA strands.** That is why each new molecule is half old and half new.",
+      "tip": "Old strands are the templates."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which single-stranded molecule carries a gene's code from the nucleus to a ribosome, and contains uracil?",
+     "opts": [
+      "Messenger RNA (mRNA)",
+      "DNA",
+      "A histone protein",
+      "A nucleosome"
+     ],
+     "ans": 0,
+     "hint": "Single-stranded and uracil point to one kind of nucleic acid.",
+     "steps": [
+      "DNA is double-stranded and has thymine.",
+      "Histones and nucleosomes package DNA.",
+      "mRNA is a single-stranded copy of a gene, with uracil, carried to the ribosome."
+     ],
+     "ex": {
+      "main": "**Messenger RNA (mRNA).** It is the messenger between the gene and the ribosome.",
+      "tip": "mRNA = the messenger."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which describes incomplete dominance?",
+     "opts": [
+      "The heterozygote shows both traits side by side in patches",
+      "The heterozygote shows a blend, such as pink from red and white",
+      "The dominant allele fully hides the recessive one in a hybrid",
+      "Many separate genes add together to make the one trait"
+     ],
+     "ans": 1,
+     "hint": "Blend or both?",
+     "steps": [
+      "Both traits side by side is codominance.",
+      "Hiding is complete dominance; many genes is polygenic.",
+      "A blend in the heterozygote is incomplete dominance."
+     ],
+     "ex": {
+      "main": "**The heterozygote shows a blend, such as pink from red and white.** Neither allele fully wins.",
+      "tip": "Blend = incomplete; both = codominant."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 2,
+     "from": "source",
+     "kind": "order",
+     "q": "Put the stages of a body cell's life in order, from first to last.",
+     "opts": [
+      "G1: the cell grows",
+      "S: the cell copies its DNA",
+      "G2: the cell prepares to divide",
+      "M: mitosis and cytokinesis"
+     ],
+     "ans": 0,
+     "hint": "Grow, synthesize, get ready, divide.",
+     "steps": [
+      "A new cell first grows in G1.",
+      "It copies its DNA in S phase.",
+      "It makes final preparations in G2.",
+      "Then it divides in M phase."
+     ],
+     "ex": {
+      "main": "**G1, S, G2, M.** The first three are interphase.",
+      "tip": "Grow, Synthesize, Get ready, Mitosis."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which statement about mitosis and meiosis is true?",
+     "opts": [
+      "Both make four cells, but only meiosis halves the chromosome number",
+      "Mitosis makes four unique haploid cells; meiosis makes two identical diploid cells",
+      "Mitosis makes two identical diploid cells; meiosis makes four unique haploid cells",
+      "Both make identical cells, but only mitosis includes crossing over"
+     ],
+     "ans": 2,
+     "hint": "Which one makes gametes?",
+     "steps": [
+      "Mitosis divides once and copies the cell exactly.",
+      "Meiosis divides twice and halves the chromosome number.",
+      "Crossing over and independent assortment make meiosis cells unique."
+     ],
+     "ex": {
+      "main": "**Mitosis makes two identical diploid cells; meiosis makes four unique haploid cells.** Crossing over happens in meiosis, never in mitosis.",
+      "tip": "Mi-TWO-sis."
+     }
+    }
+   ],
+   "round": 20,
+   "prep": true,
+   "libv": 1,
+   "precomp": true
+  }
+ }
+}

@@ -1,0 +1,1175 @@
+{
+ "v": 4,
+ "records": {
+  "unit-bio-pc2": {
+   "id": "unit-bio-pc2",
+   "type": "unit",
+   "updatedAt": 1796589310139,
+   "classId": "bio",
+   "quarter": 2,
+   "title": "Pre-Comp Review · Practice Test 2: Cells, the Cell Cycle and Meiosis",
+   "srcName": "G8_PreComp_Study_Guide_2026-27_VA.pdf (Biology Pre-Comp Review, Drive)",
+   "source": "Biology Pre-Comp study guide, Units 1-7",
+   "summary": {
+    "text": "A fresh practice test on Units 3 to 5: living things and the cell theory, organelles, prokaryotes, the endosymbiont theory, viruses, the cell cycle, mitosis, cytokinesis, meiosis and chromosome counts.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Units 3 to 5 make up the biggest share of the Pre-Comp study guide. These questions use new organisms and numbers so every count has to be worked out.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Match organelles to their jobs, including free and bound ribosomes.",
+     "from": "source"
+    },
+    {
+     "text": "Compare prokaryotic and eukaryotic cells, and give evidence for the endosymbiont theory.",
+     "from": "source"
+    },
+    {
+     "text": "Put the cell cycle, mitosis and the lytic cycle in order.",
+     "from": "source"
+    },
+    {
+     "text": "Count chromosomes and chromatids through mitosis and meiosis.",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the teacher's Pre-Comp study guide for Units 1-7 (G8_PreComp_Study_Guide_2026-27_VA.pdf, Bio Pre-Comp Review folder). The guide is free response with no answer key (the class goes over it in review week), so there is no paper-entry version; it was read for what it asks, and the guide in Drive is blank. Every question here is new, with fresh organisms and numbers; none of the guide's own examples (the GGACTAAT strand, Tt × tt, BW × WW, the muscular dystrophy cross) is graded, though some appear on cards as worked examples. Every number was computed in the builder, and every Punnett square on a question shows only '?'. Flags: the guide asks for 'the three types of microscopes we discussed in class', but earlier units only compared light and electron microscopes, so a card teaches compound light, scanning electron and transmission electron as the usual three and asks her to check her notes. Free ribosomes and the contractile vacuole's job were never taught as their own items before. The guide's G0 blanks read like 'nerve and muscle cells stay in G0, liver cells can return', which this card teaches; Test 2's earlier study guide named red blood cells, neurons and outer skin cells, which does not conflict.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the organelle tables on the cards before you start. Then take the test in one sitting.",
+    "minutes": 35,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Characteristics of living things",
+     "def": "**Living things grow and develop, are made of cells, reproduce, use energy, have DNA, and sense and respond to their environment.**\n• Something has to show all six to count as alive",
+     "hint": "Six checks, all required.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "The cell theory",
+     "def": "**All living things are made of one or more cells; the cell is the basic unit of life; all cells come from existing cells.**",
+     "hint": "Made of cells, unit of life, from cells.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Organelles, part 1",
+     "def": "**The control and power organelles: membrane, nucleus, nucleolus, mitochondria, lysosome, centrosome.**",
+     "hint": "Mitochondria power; lysosomes clean.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Organelle jobs",
+       "head": [
+        "Organelle",
+        "Job"
+       ],
+       "rows": [
+        [
+         "Cell membrane",
+         "Controls what enters and leaves"
+        ],
+        [
+         "Nucleus",
+         "Holds the DNA; controls the cell"
+        ],
+        [
+         "Nucleolus",
+         "Makes ribosomes, inside the nucleus"
+        ],
+        [
+         "Mitochondria",
+         "Release energy from food (respiration)"
+        ],
+        [
+         "Lysosome",
+         "Digests waste and worn-out parts"
+        ],
+        [
+         "Centrosome",
+         "Organizes spindle fibers for division"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c3",
+     "term": "Organelles, part 2",
+     "def": "**The building, shipping and support organelles.**",
+     "hint": "Rough ER has ribosomes; smooth ER makes lipids.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "More organelle jobs",
+       "head": [
+        "Organelle",
+        "Job"
+       ],
+       "rows": [
+        [
+         "Cytoplasm",
+         "Jelly-like fluid holding the organelles"
+        ],
+        [
+         "Cytoskeleton",
+         "Protein fibers for shape and movement"
+        ],
+        [
+         "Rough ER",
+         "Folds and moves proteins (ribosomes attached)"
+        ],
+        [
+         "Smooth ER",
+         "Makes lipids; breaks down toxins"
+        ],
+        [
+         "Golgi apparatus",
+         "Modifies, sorts and packages proteins"
+        ],
+        [
+         "Vesicle",
+         "Small sac that carries materials"
+        ],
+        [
+         "Vacuole",
+         "Stores water, food and waste"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c4",
+     "term": "Free and bound ribosomes",
+     "def": "**Free ribosomes float in the cytoplasm and make proteins used inside the cell; bound ribosomes sit on rough ER and make proteins to be shipped out or put in membranes.**\n• Same ribosome, different job site",
+     "hint": "Free = stays home. Bound = gets shipped.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Contractile vacuole",
+     "def": "**A vacuole in single-celled freshwater organisms that pumps out extra water so the cell does not burst.**",
+     "hint": "It contracts to squirt water out.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Vesicle, vacuole, lysosome",
+     "def": "**A vesicle carries; a vacuole stores; a lysosome digests.**\n• All three are membrane sacs\n• A plant cell has one large central vacuole",
+     "hint": "Carry, store, digest.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Making a secreted protein",
+     "def": "**Ribosome on rough ER → rough ER → vesicle → Golgi apparatus → vesicle → cell membrane.**\n• The nucleus supplies the instructions; mitochondria supply the energy",
+     "hint": "Build, fold, ship, package, ship, release.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Prokaryotic and eukaryotic cells",
+     "def": "**Prokaryotes have no nucleus and no membrane-bound organelles; eukaryotes have both.**",
+     "hint": "Pro = no (nucleus); Eu = do.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Compare the two",
+       "head": [
+        "Feature",
+        "Prokaryote",
+        "Eukaryote"
+       ],
+       "rows": [
+        [
+         "Nucleus",
+         "No (nucleoid region)",
+         "Yes"
+        ],
+        [
+         "Membrane-bound organelles",
+         "No",
+         "Yes"
+        ],
+        [
+         "Size",
+         "Small",
+         "Larger"
+        ],
+        [
+         "Cell membrane",
+         "Yes",
+         "Yes"
+        ],
+        [
+         "Ribosomes",
+         "Yes",
+         "Yes"
+        ],
+        [
+         "DNA",
+         "Yes",
+         "Yes"
+        ],
+        [
+         "Cytoplasm",
+         "Yes",
+         "Yes"
+        ]
+       ],
+       "rowHead": true,
+       "note": "Bottom four rows: the similarities"
+      }
+     }
+    },
+    {
+     "id": "c9",
+     "term": "Only in plant cells",
+     "def": "**Chloroplasts, which capture light energy in photosynthesis, and a cell wall, which supports and protects the cell.**\n• Plant cells also have one large central vacuole",
+     "hint": "Green and boxy.",
+     "from": "source"
+    },
+    {
+     "id": "c10",
+     "term": "Prokaryote structures",
+     "def": "**A bacterium's parts, from the outside in.**",
+     "hint": "Plasmids are bonus DNA rings.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Parts of a prokaryote",
+       "head": [
+        "Structure",
+        "Job"
+       ],
+       "rows": [
+        [
+         "Capsule",
+         "Sticky outer layer; protection"
+        ],
+        [
+         "Cell wall",
+         "Gives shape and support"
+        ],
+        [
+         "Cell membrane",
+         "Controls what enters and leaves"
+        ],
+        [
+         "Flagellum",
+         "Tail that moves the cell"
+        ],
+        [
+         "Ribosomes",
+         "Make proteins"
+        ],
+        [
+         "Nucleoid region",
+         "Where the main DNA loop sits"
+        ],
+        [
+         "Plasmid",
+         "Small extra ring of DNA"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c11",
+     "term": "Endosymbiont theory",
+     "def": "**Mitochondria and chloroplasts were once free-living prokaryotes that were engulfed by a larger cell and lived on inside it.**\n• Evidence 1: they have their own circular DNA\n• Evidence 2: they have their own bacteria-like ribosomes\n• Evidence 3: they have a double membrane and divide on their own",
+     "hint": "A cell inside a cell.",
+     "from": "source"
+    },
+    {
+     "id": "c12",
+     "term": "Three kinds of microscope",
+     "def": "**A compound light microscope shows living cells; a scanning electron microscope shows 3-D surfaces; a transmission electron microscope shows the inside of thin slices.**\n• Electron microscopes magnify far more, but the specimen must be dead\n• Check your notes: your class may have named a different third type",
+     "hint": "Light = alive; scanning = surface; transmission = through a slice.",
+     "from": "added"
+    },
+    {
+     "id": "c13",
+     "term": "Parts of a virus",
+     "def": "**Genetic material (DNA or RNA) inside a protein coat called a capsid.**\n• Some have an outer envelope; some have tail fibers to attach to a cell",
+     "hint": "A message in a box.",
+     "from": "source"
+    },
+    {
+     "id": "c14",
+     "term": "Are viruses alive?",
+     "def": "**Viruses are considered non-living: they have no cells and cannot reproduce or use energy without a host cell.**",
+     "hint": "No cell, no life of its own.",
+     "from": "source"
+    },
+    {
+     "id": "c15",
+     "term": "Lytic and lysogenic cycles",
+     "def": "**Lytic: the virus makes copies right away and bursts the host. Lysogenic: the viral DNA hides in the host's DNA and is copied along with it until it switches to lytic.**",
+     "hint": "Lytic = lyse (burst) now. Lysogenic = lie low.",
+     "from": "source"
+    },
+    {
+     "id": "c16",
+     "term": "Why cells divide",
+     "def": "**Multicellular organisms divide cells to grow and to repair and replace tissue; unicellular organisms divide to reproduce.**",
+     "hint": "Many cells: grow and fix. One cell: make more of itself.",
+     "from": "source"
+    },
+    {
+     "id": "c17",
+     "term": "The cell cycle",
+     "def": "**G1 (grow) → S (copy DNA) → G2 (prepare) → M (mitosis and cytokinesis).**\n• Interphase = G1, S and G2\n• Mitosis = PMAT: prophase, metaphase, anaphase, telophase",
+     "hint": "Grow, Synthesize, Get ready, Mitosis.",
+     "from": "source"
+    },
+    {
+     "id": "c18",
+     "term": "G0",
+     "def": "**A resting state in which a cell stops dividing; it is NOT part of the cell cycle.**\n• Mature nerve and muscle cells stay in G0 for good\n• Liver cells can leave G0 and divide again when needed",
+     "hint": "G-zero = zero dividing.",
+     "from": "source"
+    },
+    {
+     "id": "c19",
+     "term": "The phases of mitosis",
+     "def": "**Prophase: chromosomes condense, spindle forms. Metaphase: chromosomes line up in the middle. Anaphase: sister chromatids pull apart. Telophase: two new nuclei form.**",
+     "hint": "PMAT: Prepare, Middle, Apart, Two.",
+     "from": "source"
+    },
+    {
+     "id": "c20",
+     "term": "Cytokinesis",
+     "def": "**Cytokinesis splits the cytoplasm at the end of telophase: animal cells pinch in at a cleavage furrow; plant cells build a cell plate that becomes a new cell wall.**\n• In plants, vesicles line up in the middle and fuse into the cell plate",
+     "hint": "Animals pinch; plants build a wall.",
+     "from": "source"
+    },
+    {
+     "id": "c21",
+     "term": "Human chromosome numbers",
+     "def": "**Somatic cell: 46. Gamete: 23. Autosomes in a diploid cell: 44.**",
+     "hint": "46 = 44 autosomes + 2 sex chromosomes.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Human chromosome counts",
+       "head": [
+        "Cell",
+        "Chromosomes"
+       ],
+       "rows": [
+        [
+         "Somatic (body) cell, diploid",
+         "46"
+        ],
+        [
+         "Gamete (sperm or egg), haploid",
+         "23"
+        ],
+        [
+         "Autosomes in a body cell",
+         "44 (22 pairs)"
+        ],
+        [
+         "Sex chromosomes in a body cell",
+         "2"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c22",
+     "term": "Mitosis vs meiosis",
+     "def": "**Mitosis makes two identical diploid body cells; meiosis makes four unique haploid gametes.**",
+     "hint": "Mi-TWO-sis; meiosis makes four.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Five differences",
+       "head": [
+        "",
+        "Mitosis",
+        "Meiosis"
+       ],
+       "rows": [
+        [
+         "Divisions",
+         "One",
+         "Two"
+        ],
+        [
+         "Cells made",
+         "Two",
+         "Four"
+        ],
+        [
+         "Chromosome number",
+         "Stays diploid",
+         "Halved to haploid"
+        ],
+        [
+         "Genetically",
+         "Identical",
+         "Unique"
+        ],
+        [
+         "Crossing over",
+         "No",
+         "Yes, in prophase I"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c23",
+     "term": "Asexual and sexual reproduction",
+     "def": "**Asexual: one parent, identical offspring, fast, no partner needed, but no variety. Sexual: two parents, varied offspring that adapt better, but slower and needs a mate.**",
+     "hint": "Clones are quick; variety is safer.",
+     "from": "source"
+    },
+    {
+     "id": "c24",
+     "term": "Meiosis I and meiosis II",
+     "def": "**Meiosis I separates homologous pairs (the cell becomes haploid); meiosis II separates sister chromatids, like mitosis.**\n• Prophase I: tetrads form and cross over\n• Metaphase I: pairs line up; independent assortment\n• Anaphase I: pairs separate\n• Anaphase II: chromatids separate",
+     "hint": "I splits the pairs; II splits the copies.",
+     "from": "source"
+    },
+    {
+     "id": "c25",
+     "term": "When things separate",
+     "def": "**Sister chromatids separate in anaphase of mitosis and in anaphase II; homologous pairs separate in anaphase I.**",
+     "hint": "Two chances for chromatids, one for pairs.",
+     "from": "source"
+    },
+    {
+     "id": "c26",
+     "term": "Why meiosis matters",
+     "def": "**Meiosis makes sperm and eggs with half the chromosomes, and it creates genetic variation through crossing over and independent assortment.**\n• A human sperm has 23 chromosomes",
+     "hint": "Half the number, all new combinations.",
+     "from": "source"
+    },
+    {
+     "id": "c27",
+     "term": "Key terms",
+     "def": "**The vocabulary of chromosomes and reproduction.**",
+     "hint": "Di = two sets; hap = half.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Terms",
+       "head": [
+        "Term",
+        "Meaning"
+       ],
+       "rows": [
+        [
+         "Autosome",
+         "Chromosome that does not decide sex"
+        ],
+        [
+         "Sex chromosome",
+         "X or Y; decides sex"
+        ],
+        [
+         "Somatic cell",
+         "Any body cell"
+        ],
+        [
+         "Gamete",
+         "Sperm or egg"
+        ],
+        [
+         "Diploid (2N)",
+         "Two sets of chromosomes"
+        ],
+        [
+         "Haploid (N)",
+         "One set of chromosomes"
+        ],
+        [
+         "Karyotype",
+         "Picture of all the chromosomes in pairs"
+        ],
+        [
+         "Fertilization",
+         "Sperm and egg join"
+        ],
+        [
+         "Zygote",
+         "The fertilized egg, diploid"
+        ],
+        [
+         "Crossing over",
+         "Homologs swap pieces in prophase I"
+        ],
+        [
+         "Independent assortment",
+         "Pairs line up randomly in metaphase I"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which of these is NOT a characteristic shared by all living things?",
+     "opts": [
+      "Moving from place to place",
+      "Using energy",
+      "Responding to their environment",
+      "Containing DNA"
+     ],
+     "ans": 0,
+     "hint": "Think of a tree.",
+     "steps": [
+      "All living things use energy, respond to their environment and contain DNA.",
+      "A tree is alive but does not move from place to place.",
+      "So moving around is not required for life."
+     ],
+     "ex": {
+      "main": "**Moving from place to place.** Plants and many fungi are alive and stay put.",
+      "tip": "Test each choice against an oak tree."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A scientist claims that cells appeared on their own in a sealed jar of sterile broth that never held any cells. Which part of the cell theory does this claim contradict?",
+     "opts": [
+      "All living things are made of one or more cells",
+      "All cells come from existing cells",
+      "The cell is the basic unit of life",
+      "Cells contain DNA"
+     ],
+     "ans": 1,
+     "hint": "The claim is about where the cells came FROM.",
+     "steps": [
+      "The jar started with no cells at all.",
+      "The claim says new cells formed from non-living broth.",
+      "The cell theory says every cell comes from an existing cell.",
+      "So the claim contradicts that part."
+     ],
+     "ex": {
+      "main": "**All cells come from existing cells.** Cells never form from non-living material.",
+      "tip": "The third statement is about origins."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Cells in the pancreas make large amounts of a digestive protein and ship it out of the cell. Which organelles would these cells have plenty of?",
+     "opts": [
+      "Smooth ER and contractile vacuoles",
+      "Lysosomes and centrosomes",
+      "Rough ER and Golgi apparatus",
+      "Cell walls and chloroplasts"
+     ],
+     "ans": 2,
+     "hint": "Which organelles make, fold and package proteins for export?",
+     "steps": [
+      "Proteins for export are made by ribosomes on rough ER.",
+      "The Golgi apparatus packages them into vesicles to leave the cell.",
+      "A cell that exports a lot of protein needs lots of both."
+     ],
+     "ex": {
+      "main": "**Rough ER and Golgi apparatus.** They are the factory and the shipping department for secreted proteins.",
+      "tip": "Form fits function: count the factories."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A protein will stay in the cytoplasm and help break down glucose there. Where is it most likely made?",
+     "opts": [
+      "In the nucleolus",
+      "On a ribosome bound to rough ER",
+      "In the Golgi apparatus",
+      "On a free ribosome in the cytoplasm"
+     ],
+     "ans": 3,
+     "hint": "Is this protein staying in the cell or being shipped out?",
+     "steps": [
+      "Bound ribosomes on rough ER make proteins to be shipped out or placed in membranes.",
+      "Free ribosomes make proteins that stay in the cytoplasm.",
+      "This protein works in the cytoplasm.",
+      "So a free ribosome makes it."
+     ],
+     "ex": {
+      "main": "**On a free ribosome in the cytoplasm.** Free ribosomes make proteins for use inside the cell.",
+      "tip": "Free stays; bound ships."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A single-celled organism lives in fresh pond water, which keeps flowing into it. Which structure keeps it from bursting?",
+     "opts": [
+      "A contractile vacuole",
+      "A lysosome",
+      "A protective capsule",
+      "A large central vacuole"
+     ],
+     "ans": 0,
+     "hint": "Which structure pumps water OUT?",
+     "steps": [
+      "Water keeps moving into the cell from the pond.",
+      "If it is not removed, the cell swells and bursts.",
+      "A contractile vacuole collects the extra water and squeezes it out."
+     ],
+     "ex": {
+      "main": "**A contractile vacuole.** It works like a bilge pump for freshwater single-celled organisms.",
+      "tip": "Contractile = contracts to pump."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A cell has a cell wall, ribosomes, a plasmid and a nucleoid region, but no nucleus. What kind of cell is it?",
+     "opts": [
+      "A plant cell",
+      "A prokaryote",
+      "An animal cell",
+      "A virus"
+     ],
+     "ans": 1,
+     "hint": "Which cells have no nucleus?",
+     "steps": [
+      "Plant and animal cells are eukaryotes, so they have a nucleus.",
+      "A virus is not a cell and has no ribosomes.",
+      "A nucleoid region and plasmids are prokaryote features."
+     ],
+     "ex": {
+      "main": "**A prokaryote.** A bacterium, for example: no nucleus, but a nucleoid region and plasmids.",
+      "tip": "Nucleoid = \"like a nucleus\", but not one."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which observation best supports the idea that mitochondria were once free-living bacteria?",
+     "opts": [
+      "Mitochondria release energy from glucose",
+      "Mitochondria are found in both plant and animal cells",
+      "Mitochondria have their own circular DNA and bacteria-like ribosomes",
+      "Mitochondria are surrounded by the cytoplasm"
+     ],
+     "ans": 2,
+     "hint": "Which choice makes mitochondria look like a separate organism?",
+     "steps": [
+      "The theory says mitochondria were once independent prokaryotes.",
+      "Bacteria have circular DNA and their own small ribosomes.",
+      "Mitochondria have both, which is hard to explain unless they were once bacteria.",
+      "The other choices are true but say nothing about their origin."
+     ],
+     "ex": {
+      "main": "**Mitochondria have their own circular DNA and bacteria-like ribosomes.** That is the evidence of a former independent life.",
+      "tip": "Look for evidence of origin, not just function."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which pair of structures is found in plant cells but not in animal cells?",
+     "opts": [
+      "A cell membrane and cytoplasm",
+      "Mitochondria and ribosomes",
+      "A nucleus and a Golgi apparatus",
+      "Chloroplasts and a cell wall"
+     ],
+     "ans": 3,
+     "hint": "Which parts let a plant make food and stand up?",
+     "steps": [
+      "Both kinds of cell have mitochondria, ribosomes, a nucleus, a Golgi apparatus, a membrane and cytoplasm.",
+      "Plants alone capture sunlight with chloroplasts.",
+      "Plants alone have a rigid cell wall."
+     ],
+     "ex": {
+      "main": "**Chloroplasts and a cell wall.** Plants also have a large central vacuole.",
+      "tip": "Plants have mitochondria too."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Why are viruses usually classified as non-living?",
+     "opts": [
+      "They cannot reproduce or use energy without a host cell",
+      "They are too small to see with a light microscope",
+      "They contain no genetic material",
+      "They are surrounded by a cell wall"
+     ],
+     "ans": 0,
+     "hint": "Check the characteristics of life.",
+     "steps": [
+      "Living things are made of cells and reproduce and use energy on their own.",
+      "A virus is not a cell and has no way to make energy.",
+      "It can only copy itself inside a host cell."
+     ],
+     "ex": {
+      "main": "**They cannot reproduce or use energy without a host cell.** They do carry DNA or RNA, and size has nothing to do with being alive.",
+      "tip": "No host, no copies."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A virus inserts its DNA into a host cell's chromosome. Each time the host cell divides, the viral DNA is copied too, for months, with no sign of illness. Which cycle is this?",
+     "opts": [
+      "The lytic cycle",
+      "The lysogenic cycle",
+      "The cell cycle",
+      "Cellular respiration"
+     ],
+     "ans": 1,
+     "hint": "Is the virus bursting the cell now, or lying low?",
+     "steps": [
+      "In the lytic cycle the virus makes copies right away and bursts the cell.",
+      "Here the viral DNA hides inside the host DNA and is copied along with it.",
+      "That hidden, waiting phase is the lysogenic cycle."
+     ],
+     "ex": {
+      "main": "**The lysogenic cycle.** The viral DNA lies low; later it can switch to the lytic cycle.",
+      "tip": "Lysogenic = lie low."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 3,
+     "from": "source",
+     "kind": "order",
+     "q": "Put the steps of a virus's lytic cycle in order, from first to last.",
+     "opts": [
+      "The virus attaches to the host cell",
+      "The virus injects its genetic material",
+      "The host cell builds new virus parts",
+      "The cell bursts and releases new viruses"
+     ],
+     "ans": 0,
+     "hint": "The cell has to make copies before it can burst with them.",
+     "steps": [
+      "First the virus must attach to the right kind of cell.",
+      "Then it injects its DNA or RNA.",
+      "The host follows the viral instructions and builds new viruses.",
+      "Finally the cell bursts, releasing them."
+     ],
+     "ex": {
+      "main": "**Attach, inject, build, burst.** Lytic means the host cell lyses, or bursts, at the end.",
+      "tip": "A.I.B.B."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "During which phase of the cell cycle is the DNA copied?",
+     "opts": [
+      "G2 phase",
+      "G1 phase",
+      "S phase",
+      "Prophase"
+     ],
+     "ans": 2,
+     "hint": "S stands for synthesis.",
+     "steps": [
+      "G1 is growth; G2 is preparing for division.",
+      "In S phase the cell synthesizes a full copy of its DNA.",
+      "Prophase is part of mitosis, after the copying is done."
+     ],
+     "ex": {
+      "main": "**S phase.** Synthesis = building a second copy of every chromosome.",
+      "tip": "Grow, Synthesize, Get ready."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A mature nerve cell will not divide again for the rest of a person's life. Where is it in relation to the cell cycle?",
+     "opts": [
+      "In telophase",
+      "In G1, about to copy its DNA",
+      "In S phase",
+      "In G0, outside the cycle"
+     ],
+     "ans": 3,
+     "hint": "Which state is NOT part of the cell cycle?",
+     "steps": [
+      "A cell that stops dividing leaves the cycle.",
+      "That resting state is called G0.",
+      "Mature nerve and muscle cells stay in G0 permanently."
+     ],
+     "ex": {
+      "main": "**In G0, outside the cycle.** G0 is a resting state, not a phase of the cycle.",
+      "tip": "G-zero = zero dividing."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Under a microscope, a cell's chromosomes are lined up single file across the middle, with spindle fibers attached at their centromeres. Which phase of mitosis is this?",
+     "opts": [
+      "Metaphase",
+      "Prophase",
+      "Anaphase",
+      "Telophase"
+     ],
+     "ans": 0,
+     "hint": "M is for middle.",
+     "steps": [
+      "In prophase the chromosomes are still condensing.",
+      "In metaphase they line up across the middle.",
+      "In anaphase they are already pulling apart.",
+      "In telophase two new nuclei form."
+     ],
+     "ex": {
+      "main": "**Metaphase.** Lined up in the middle means metaphase.",
+      "tip": "Metaphase = middle."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Why can a plant cell not divide its cytoplasm by pinching in two, the way an animal cell does?",
+     "opts": [
+      "It has no centrosomes, so no spindle can pull a cleavage furrow inward",
+      "Its rigid cell wall cannot pinch, so vesicles build a cell plate down the middle instead",
+      "Its chloroplasts crowd the middle of the cell, leaving no room to pinch",
+      "It skips cytokinesis and keeps both new nuclei inside one large cell"
+     ],
+     "ans": 1,
+     "hint": "What surrounds a plant cell that an animal cell lacks?",
+     "steps": [
+      "An animal cell pinches in at a cleavage furrow.",
+      "A plant cell is boxed in by a rigid cell wall, which cannot pinch.",
+      "Instead, vesicles line up in the middle and fuse into a cell plate.",
+      "The cell plate becomes a new cell wall between the two cells."
+     ],
+     "ex": {
+      "main": "**Its rigid cell wall cannot pinch, so vesicles build a cell plate down the middle instead.** Animals pinch; plants build.",
+      "tip": "Cleavage furrow vs cell plate."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A tomato body cell has 24 chromosomes. How many chromatids are in the cell at metaphase of mitosis?",
+     "opts": [
+      "12",
+      "24",
+      "48",
+      "96"
+     ],
+     "ans": 2,
+     "hint": "Every chromosome was copied in S phase. How many chromatids does a copied chromosome have?",
+     "steps": [
+      "The DNA was copied in S phase, before mitosis began.",
+      "Each of the 24 chromosomes now has two sister chromatids.",
+      "24 × 2 = 48 chromatids.",
+      "The chromosome count is still 24; only the chromatids doubled."
+     ],
+     "ex": {
+      "main": "**48.** 24 chromosomes, each made of two sister chromatids. 24 forgets the copying; 12 halves it as if this were meiosis.",
+      "tip": "Chromatids double in S; chromosomes double only when chromatids split."
+     },
+     "graph": {
+      "table": {
+       "title": "Tomato, 2N = 24",
+       "head": [
+        "Stage",
+        "Chromosomes",
+        "Chromatids"
+       ],
+       "rows": [
+        [
+         "G1",
+         "24",
+         "24"
+        ],
+        [
+         "Metaphase",
+         "24",
+         "?"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A dog's body cells have 78 chromosomes. How many chromosomes are in each cell after meiosis I, and after meiosis II?",
+     "opts": [
+      "78 after meiosis I, 78 after meiosis II",
+      "78 after meiosis I, 39 after meiosis II",
+      "39 after meiosis I, 19 after meiosis II",
+      "39 after meiosis I, 39 after meiosis II"
+     ],
+     "ans": 3,
+     "hint": "Meiosis I splits the homologous pairs. Meiosis II splits the sister chromatids.",
+     "steps": [
+      "Meiosis I separates the 39 homologous pairs, so each cell gets 39 chromosomes; it is now haploid.",
+      "Each of those chromosomes still has two chromatids.",
+      "Meiosis II separates the chromatids, so each cell still has 39 chromosomes, now single.",
+      "So the count is 39 after both divisions."
+     ],
+     "ex": {
+      "main": "**39 after meiosis I, 39 after meiosis II.** The halving happens in meiosis I. Meiosis II halves the CHROMATIDS, not the chromosome count.",
+      "tip": "Halve once, in meiosis I."
+     },
+     "graph": {
+      "table": {
+       "title": "Dog, 2N = 78",
+       "head": [
+        "Stage",
+        "Chromosomes"
+       ],
+       "rows": [
+        [
+         "Body cell",
+         "78"
+        ],
+        [
+         "After meiosis I",
+         "?"
+        ],
+        [
+         "After meiosis II",
+         "?"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "How many autosomes are in a human diploid body cell?",
+     "opts": [
+      "44",
+      "46",
+      "22",
+      "23"
+     ],
+     "ans": 0,
+     "hint": "Take away the sex chromosomes.",
+     "steps": [
+      "A human body cell has 46 chromosomes.",
+      "Two of them are sex chromosomes, XX or XY.",
+      "46 - 2 = 44 autosomes, in 22 pairs."
+     ],
+     "ex": {
+      "main": "**44.** 46 minus the 2 sex chromosomes. 22 is the number of PAIRS.",
+      "tip": "22 pairs of autosomes + 1 pair of sex chromosomes."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "When does crossing over happen, and what does it do?",
+     "opts": [
+      "In metaphase I, homologous pairs line up across the middle in a random order",
+      "In prophase I, homologous chromosomes swap pieces, making new combinations of alleles",
+      "In anaphase II, sister chromatids swap pieces just before they separate",
+      "In prophase of mitosis, chromosomes swap pieces to repair any damage"
+     ],
+     "ans": 1,
+     "hint": "It happens while the homologs are paired up as tetrads.",
+     "steps": [
+      "Homologous chromosomes pair up into tetrads in prophase I.",
+      "Touching chromatids exchange matching segments.",
+      "Each chromosome ends up with a new mix of alleles.",
+      "Random lining up in metaphase I is independent assortment, a different process."
+     ],
+     "ex": {
+      "main": "**In prophase I, homologous chromosomes swap pieces, making new combinations of alleles.** It is one of the two sources of variation in meiosis.",
+      "tip": "Crossing over: prophase I. Independent assortment: metaphase I."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In which two stages do sister chromatids separate?",
+     "opts": [
+      "Anaphase I only",
+      "Anaphase I and anaphase II",
+      "Anaphase of mitosis and anaphase II",
+      "Metaphase I and metaphase II"
+     ],
+     "ans": 2,
+     "hint": "Anaphase I separates something else.",
+     "steps": [
+      "Sister chromatids are the two copies of one chromosome.",
+      "In mitosis they split in anaphase.",
+      "In meiosis they stay together in anaphase I, when the homologous pairs split.",
+      "They finally split in anaphase II."
+     ],
+     "ex": {
+      "main": "**Anaphase of mitosis and anaphase II.** Anaphase I separates homologous pairs instead.",
+      "tip": "Meiosis II works like mitosis."
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A cell has 3 pairs of homologous chromosomes (2N = 6). Counting independent assortment alone, how many different chromosome combinations can its gametes have?",
+     "opts": [
+      "9",
+      "6",
+      "3",
+      "8"
+     ],
+     "ans": 3,
+     "hint": "Each pair can line up two ways. Multiply for every pair.",
+     "steps": [
+      "In metaphase I each homologous pair lines up independently.",
+      "Each pair gives two choices for which chromosome goes to a given side.",
+      "With 3 pairs: 2 × 2 × 2.",
+      "That is 8 combinations."
+     ],
+     "ex": {
+      "main": "**8.** 2 choices per pair, for 3 pairs: 2³ = 8. 6 is 2N, and 9 is 3², the wrong way round.",
+      "tip": "Combinations = 2 to the number of pairs."
+     }
+    },
+    {
+     "id": "q21",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A strawberry plant sends out runners that grow into new plants identical to the parent. What is one advantage and one disadvantage of this asexual reproduction?",
+     "opts": [
+      "Fast with no partner needed, but every plant shares the same disease weaknesses",
+      "It creates genetic variety, but it always needs two parents to begin",
+      "It produces haploid offspring that adapt well, but it is slow to happen",
+      "It creates new allele combinations, but it takes many years"
+     ],
+     "ans": 0,
+     "hint": "Identical offspring: good for speed, bad for variety.",
+     "steps": [
+      "Asexual reproduction needs only one parent, so it is quick.",
+      "The offspring are clones of the parent.",
+      "With no variety, a disease that harms one plant can harm them all."
+     ],
+     "ex": {
+      "main": "**Fast with no partner needed, but every plant shares the same disease weaknesses.** Variety and two parents belong to sexual reproduction.",
+      "tip": "Clones are quick but vulnerable."
+     }
+    },
+    {
+     "id": "q22",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which process produces four genetically unique cells, each with half the parent cell's chromosomes?",
+     "opts": [
+      "Mitosis",
+      "Meiosis",
+      "Fertilization",
+      "Cytokinesis alone"
+     ],
+     "ans": 1,
+     "hint": "Four cells, half the number.",
+     "steps": [
+      "Mitosis makes two identical cells with the full number.",
+      "Fertilization joins two cells into one.",
+      "Meiosis divides twice, making four haploid, unique cells."
+     ],
+     "ex": {
+      "main": "**Meiosis.** It makes gametes: four cells, half the chromosomes, each one different.",
+      "tip": "Meiosis makes four."
+     }
+    },
+    {
+     "id": "q23",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A sperm cell with 23 chromosomes fuses with an egg cell with 23 chromosomes. What is the new cell called, and how many chromosomes does it have?",
+     "opts": [
+      "A zygote, with 23 chromosomes",
+      "A gamete, with 46 chromosomes",
+      "A zygote, with 46 chromosomes",
+      "A somatic cell, with 92 chromosomes"
+     ],
+     "ans": 2,
+     "hint": "Fertilization adds the two haploid sets together.",
+     "steps": [
+      "Sperm and egg are haploid gametes.",
+      "Fertilization joins them: 23 + 23 = 46.",
+      "The fertilized cell is called a zygote, and it is diploid."
+     ],
+     "ex": {
+      "main": "**A zygote, with 46 chromosomes.** Two haploid gametes make one diploid zygote.",
+      "tip": "N + N = 2N."
+     }
+    }
+   ],
+   "round": 24,
+   "prep": true,
+   "libv": 1,
+   "precomp": true
+  }
+ }
+}

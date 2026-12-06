@@ -1,0 +1,983 @@
+{
+ "v": 4,
+ "records": {
+  "unit-bio-pc3": {
+   "id": "unit-bio-pc3",
+   "type": "unit",
+   "updatedAt": 1796589310139,
+   "classId": "bio",
+   "quarter": 2,
+   "title": "Pre-Comp Review · Practice Test 3: DNA and Genetics",
+   "srcName": "G8_PreComp_Study_Guide_2026-27_VA.pdf (Biology Pre-Comp Review, Drive)",
+   "source": "Biology Pre-Comp study guide, Units 1-7",
+   "summary": {
+    "text": "A fresh practice test on Units 6 and 7: nucleotides, DNA and RNA, base pairing, Chargaff's rule, replication and repair, Mendel's laws, P, F1 and F2, Punnett squares, incomplete dominance and codominance, sex-linked traits, and the exceptions to Mendel.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Genetics questions on the Pre-Comp come with Punnett squares. Each one here gives you a blank square to fill in yourself, with new crosses.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Write a complementary DNA or RNA strand and solve a Chargaff problem.",
+     "from": "source"
+    },
+    {
+     "text": "Name the three replication enzymes and how a mistake is repaired.",
+     "from": "source"
+    },
+    {
+     "text": "Fill in Punnett squares for complete, incomplete and codominant crosses and X-linked traits.",
+     "from": "source"
+    },
+    {
+     "text": "Name the four exceptions to Mendel's principles.",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the teacher's Pre-Comp study guide for Units 1-7 (G8_PreComp_Study_Guide_2026-27_VA.pdf, Bio Pre-Comp Review folder). The guide is free response with no answer key (the class goes over it in review week), so there is no paper-entry version; it was read for what it asks, and the guide in Drive is blank. Every question here is new, with fresh organisms and numbers; none of the guide's own examples (the GGACTAAT strand, Tt × tt, BW × WW, the muscular dystrophy cross) is graded, though some appear on cards as worked examples. Every number was computed in the builder, and every Punnett square on a question shows only '?'. Items the earlier units never taught, now covered and tagged as study suggestions: DNA repair beyond proofreading (the guide asks for three enzymes; the card uses a repair enzyme, DNA polymerase and ligase, and asks her to check her notes), mRNA by name, who Gregor Mendel was, P / F1 / F2 generations, and the four exceptions to Mendel (multiple alleles and environmental effects had not been named before). The guide writes 'Dominate' and 'complimentary'; the cards use 'dominant' and 'complementary'.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Sketch every Punnett square on paper before you answer. Take the test in one sitting.",
+    "minutes": 30,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Nucleotide",
+     "def": "**A phosphate group, a five-carbon sugar and a nitrogenous base.**\n• In DNA the sugar is deoxyribose; in RNA it is ribose\n• Nucleotides are the monomers of nucleic acids",
+     "hint": "Phosphate, sugar, base: PSB.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "DNA vs RNA",
+     "def": "**DNA is double-stranded with deoxyribose and thymine; RNA is single-stranded with ribose and uracil.**",
+     "hint": "RNA: Ribose, Uracil, single.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Four differences",
+       "head": [
+        "",
+        "DNA",
+        "RNA"
+       ],
+       "rows": [
+        [
+         "Strands",
+         "Two (double helix)",
+         "One"
+        ],
+        [
+         "Sugar",
+         "Deoxyribose",
+         "Ribose"
+        ],
+        [
+         "Bases",
+         "Adenine, thymine, cytosine, guanine",
+         "Adenine, uracil, cytosine, guanine"
+        ],
+        [
+         "Job",
+         "Stores the genetic code",
+         "Carries the code to make proteins"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c2",
+     "term": "Base-pairing rules",
+     "def": "**In DNA, adenine pairs with thymine and cytosine with guanine. When RNA pairs with DNA, adenine pairs with uracil.**\n• Worked example: DNA strand GGACTAAT pairs with CCTGATTA",
+     "hint": "Apples in Trees, Cars in Garages.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Chargaff's rule",
+     "def": "**In double-stranded DNA, %A = %T and %C = %G.**\n• So if a sample is 30% A, it is 30% T, and the other 40% splits into 20% C and 20% G",
+     "hint": "Partners come in equal amounts.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "The DNA polymer",
+     "def": "**Two sugar-phosphate backbones on the outside, with paired bases as the rungs inside, twisted into a double helix.**\n• The two strands run in opposite directions (antiparallel)",
+     "hint": "A twisted ladder: rails of sugar and phosphate, rungs of bases.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Covalent and hydrogen bonds",
+     "def": "**Strong covalent bonds hold each backbone together; weak hydrogen bonds hold the base pairs together across the middle.**\n• The weak middle is why the strands can unzip for replication",
+     "hint": "Strong rails, weak rungs.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Chromatin, chromosome, chromatid",
+     "def": "**Chromatin is loose DNA wrapped on proteins; a chromosome is chromatin coiled tightly; a chromatid is one of the two copies of a duplicated chromosome.**",
+     "hint": "Spaghetti, then a coiled rope, then one of two twin ropes.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Nucleosome, gene, chromosome",
+     "def": "**A nucleosome is DNA wound around histone proteins; a gene is a section of DNA that codes for a protein; a chromosome is one long DNA molecule holding many genes.**",
+     "hint": "Bead, sentence, book.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Why and where replication happens",
+     "def": "**DNA is copied so each new cell gets a full set; in eukaryotes it happens in the nucleus during S phase, while the DNA is loose chromatin.**",
+     "hint": "Copy before you divide.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Replication enzymes",
+     "def": "**Helicase unzips the strands; DNA polymerase adds matching nucleotides and proofreads; ligase joins the pieces into one strand.**\n• DNA polymerase is the enzyme that adds free nucleotides",
+     "hint": "Unzip, build, glue.",
+     "from": "source"
+    },
+    {
+     "id": "c10",
+     "term": "The replication process",
+     "def": "**Each old strand is the template; copying starts at many origins of replication and ends when the copying forks meet.**\n• The final product is two identical DNA molecules\n• Each has one old strand and one new strand: semi-conservative replication",
+     "hint": "Half old, half new.",
+     "from": "source"
+    },
+    {
+     "id": "c11",
+     "term": "Repairing mistakes",
+     "def": "**DNA polymerase proofreads as it builds; a mistake it misses can be cut out by a repair enzyme, filled back in by DNA polymerase and sealed by ligase.**\n• Check with your notes which three enzymes your class named",
+     "hint": "Cut, refill, seal.",
+     "from": "added"
+    },
+    {
+     "id": "c12",
+     "term": "mRNA and genes",
+     "def": "**Genes are segments of DNA that direct making proteins; messenger RNA (mRNA) is the single-stranded copy that carries a gene's code to the ribosome.**",
+     "hint": "mRNA = the messenger.",
+     "from": "added"
+    },
+    {
+     "id": "c13",
+     "term": "Gregor Mendel",
+     "def": "**A 19th-century monk who bred pea plants and discovered the basic laws of heredity; he is called the father of genetics.**",
+     "hint": "Peas, patterns, laws.",
+     "from": "added"
+    },
+    {
+     "id": "c14",
+     "term": "Mendel's three laws",
+     "def": "**Dominance: one allele can hide another. Segregation: each parent passes on only one allele per gene. Independent assortment: genes for different traits are inherited separately.**",
+     "hint": "Hide, split, shuffle.",
+     "from": "source"
+    },
+    {
+     "id": "c15",
+     "term": "P, F1 and F2 generations",
+     "def": "**P is the parent generation; F1 is their offspring; F2 comes from crossing two F1s.**\n• True-breeding TT × tt gives an F1 that is all Tt (tall)\n• F1 × F1 gives an F2 that is 3 tall : 1 short",
+     "hint": "P, then first and second filial (offspring) generations.",
+     "from": "added",
+     "graph": {
+      "table": {
+       "title": "A classic cross",
+       "head": [
+        "Generation",
+        "Genotypes",
+        "Looks"
+       ],
+       "rows": [
+        [
+         "P",
+         "TT × tt",
+         "Tall × short"
+        ],
+        [
+         "F1",
+         "All Tt",
+         "All tall"
+        ],
+        [
+         "F2",
+         "1 TT : 2 Tt : 1 tt",
+         "3 tall : 1 short"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c16",
+     "term": "Monohybrid example: Tt × tt",
+     "def": "**Half Tt and half tt: 50% tall and 50% short.**",
+     "hint": "A heterozygote crossed with a recessive always gives 1 : 1.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "t",
+        "t"
+       ],
+       "rows": [
+        [
+         "T",
+         "Tt",
+         "Tt"
+        ],
+        [
+         "t",
+         "tt",
+         "tt"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Tt × tt"
+      }
+     }
+    },
+    {
+     "id": "c17",
+     "term": "Incomplete dominance and codominance",
+     "def": "**Incomplete dominance: the heterozygote is a blend (BW is gray). Codominance: both traits show fully (BW has black and white patches).**\n• BW × WW gives 50% BW and 50% WW either way; only the look of BW differs",
+     "hint": "Blend vs both.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "BW × WW",
+       "head": [
+        "Genotype",
+        "Incomplete dominance",
+        "Codominance"
+       ],
+       "rows": [
+        [
+         "BW (50%)",
+         "Gray",
+         "Black and white patches"
+        ],
+        [
+         "WW (50%)",
+         "White",
+         "White"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c18",
+     "term": "Sex-linked traits",
+     "def": "**Traits carried on the X chromosome; a recessive one shows far more often in males, who have only one X.**\n• Examples: color blindness, hemophilia, muscular dystrophy\n• Worked example: a carrier woman (XᴰXᵈ) × an affected man (XᵈY) gives 50% of daughters affected and 50% carriers, and 50% of sons affected",
+     "hint": "One X, no backup.",
+     "from": "source"
+    },
+    {
+     "id": "c19",
+     "term": "Four exceptions to Mendel's principles",
+     "def": "**Phenotype can be affected by the environment; not all genes show a dominant-recessive pattern; some genes have multiple alleles; many traits are controlled by many genes (polygenic).**",
+     "hint": "Environment, blending, many alleles, many genes.",
+     "from": "source"
+    },
+    {
+     "id": "c20",
+     "term": "Hybrid and true-breeding",
+     "def": "**A hybrid has two different alleles (heterozygous); a true-breeding organism has two identical alleles and always passes on the same trait.**",
+     "hint": "Hybrid = mixed. True-breeding = pure.",
+     "from": "source"
+    },
+    {
+     "id": "c21",
+     "term": "Genetics vocabulary",
+     "def": "**The words for genes and how they show.**",
+     "hint": "Geno = genes; pheno = shows.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Terms",
+       "head": [
+        "Term",
+        "Meaning"
+       ],
+       "rows": [
+        [
+         "Gene",
+         "Section of DNA for one trait"
+        ],
+        [
+         "Allele",
+         "One version of a gene"
+        ],
+        [
+         "Trait",
+         "A feature, such as seed color"
+        ],
+        [
+         "Genotype",
+         "The allele pair, such as Rr"
+        ],
+        [
+         "Phenotype",
+         "The look, such as round seeds"
+        ],
+        [
+         "Homozygous",
+         "Two identical alleles (RR, rr)"
+        ],
+        [
+         "Heterozygous",
+         "Two different alleles (Rr)"
+        ],
+        [
+         "Dominant",
+         "Shows with one copy"
+        ],
+        [
+         "Recessive",
+         "Shows only with two copies"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c22",
+     "term": "Probability in crosses",
+     "def": "**Each box of a 4-box Punnett square is a 25% chance for each offspring; for separate events, multiply the chances.**\n• Two Tt parents: each child has a 1/4 chance of tt, whatever their siblings got",
+     "hint": "And = multiply.",
+     "from": "source"
+    },
+    {
+     "id": "c23",
+     "term": "Two tall parents, one short child",
+     "def": "**Both parents must be heterozygous (Tt), each passing on a hidden recessive t.**\n• TT and Tt look the same: same phenotype, different genotype",
+     "hint": "The short allele was hiding.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which three parts make up one DNA nucleotide?",
+     "opts": [
+      "A phosphate group, deoxyribose sugar and a nitrogenous base",
+      "A phosphate group, a ribose sugar and the base uracil",
+      "An amino group, a carboxyl group and an R group",
+      "Glycerol and three fatty acids"
+     ],
+     "ans": 0,
+     "hint": "D in DNA stands for the sugar.",
+     "steps": [
+      "A nucleotide has a phosphate, a sugar and a base.",
+      "DNA's sugar is deoxyribose; ribose and uracil belong to RNA.",
+      "The amino-acid and fat parts belong to other macromolecules."
+     ],
+     "ex": {
+      "main": "**A phosphate group, deoxyribose sugar and a nitrogenous base.** Ribose and uracil would make an RNA nucleotide.",
+      "tip": "Phosphate, sugar, base."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "One strand of DNA reads GACTTCAG. Which sequence is its complementary DNA strand, base for base?",
+     "opts": [
+      "CUGAAGUC",
+      "CTGAAGTC",
+      "GACTTCAG",
+      "AGTCCTGA"
+     ],
+     "ans": 1,
+     "hint": "A pairs with T, and C pairs with G.",
+     "steps": [
+      "Pair each base in turn: G with C, A with T, C with G, T with A.",
+      "Going along GACTTCAG gives CTGAAGTC.",
+      "DNA uses T, never U, so the partner strand has T."
+     ],
+     "ex": {
+      "main": "**CTGAAGTC.** CUGAAGUC uses RNA's uracil, and AGTCCTGA pairs A with G, which DNA never does.",
+      "tip": "A–T, C–G, every time."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A sample of double-stranded DNA is 31% cytosine. What percent is adenine?",
+     "opts": [
+      "69%",
+      "31%",
+      "19%",
+      "38%"
+     ],
+     "ans": 2,
+     "hint": "C matches G. A and T share what is left.",
+     "steps": [
+      "By Chargaff's rule, G = C = 31%.",
+      "C and G together are 62%.",
+      "That leaves 38% for A and T.",
+      "A and T are equal, so A = 19%."
+     ],
+     "ex": {
+      "main": "**19%.** C + G = 62%, leaving 38% to split equally between A and T. 38% forgets to split it.",
+      "tip": "Pair, subtract, halve."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "An RNA strand is built to pair with the DNA strand CATTAGC. What is its sequence?",
+     "opts": [
+      "GCUAAUG",
+      "GTAATCG",
+      "CAUUAGC",
+      "GUAAUCG"
+     ],
+     "ans": 3,
+     "hint": "Pair as usual, but RNA has no thymine.",
+     "steps": [
+      "Pair each DNA base: C with G, A with U, T with A, G with C.",
+      "In RNA, uracil takes thymine's place, so A pairs with U.",
+      "Going along CATTAGC gives GUAAUCG."
+     ],
+     "ex": {
+      "main": "**GUAAUCG.** GTAATCG is the DNA partner with T, CAUUAGC copies the strand instead of pairing it, and GCUAAUG is written backward.",
+      "tip": "RNA swaps T for U."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Where are the hydrogen bonds in a DNA double helix?",
+     "opts": [
+      "Between the paired bases across the two strands",
+      "Between sugars and phosphates along each backbone",
+      "Between each sugar and its own base",
+      "Between phosphate groups on opposite strands"
+     ],
+     "ans": 0,
+     "hint": "Which bonds have to be weak enough to unzip?",
+     "steps": [
+      "The backbones are held together by strong covalent bonds.",
+      "The two strands are held together by base pairs in the middle.",
+      "Those base-pair bonds are weak hydrogen bonds, so the strands can separate."
+     ],
+     "ex": {
+      "main": "**Between the paired bases across the two strands.** Weak rungs, strong rails.",
+      "tip": "Hydrogen bonds = the rungs."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A drug stops helicase from working. Which step of DNA replication fails first?",
+     "opts": [
+      "New nucleotides cannot be added to the growing strand",
+      "The strands cannot unzip, so no template is exposed",
+      "The short pieces cannot be joined together",
+      "The finished molecules cannot leave the nucleus"
+     ],
+     "ans": 1,
+     "hint": "What is helicase's job, and when does it happen?",
+     "steps": [
+      "Helicase breaks the hydrogen bonds to unzip the double helix.",
+      "That is the very first step of replication.",
+      "Without it, the bases stay paired and DNA polymerase has no template to read."
+     ],
+     "ex": {
+      "main": "**The strands cannot unzip, so no template is exposed.** Adding nucleotides is DNA polymerase's job; joining pieces is ligase's.",
+      "tip": "Helicase unzips; polymerase builds; ligase glues."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "After one round of DNA replication, which describes each of the two new DNA molecules?",
+     "opts": [
+      "Two new strands, with the original molecule unchanged",
+      "Two original strands, with the new strands in a separate molecule",
+      "One original strand paired with one new strand",
+      "Pieces of old and new DNA mixed along each strand"
+     ],
+     "ans": 2,
+     "hint": "Each old strand serves as a template.",
+     "steps": [
+      "The double helix unzips into two strands.",
+      "Each old strand gets a new partner built on it.",
+      "So each new molecule keeps one old strand: this is semi-conservative replication."
+     ],
+     "ex": {
+      "main": "**One original strand paired with one new strand.** Semi-conservative means half is conserved.",
+      "tip": "Half old, half new."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "During replication, a wrong base is added and slips past proofreading. Which sequence of events can repair it?",
+     "opts": [
+      "The cell copies the mistake into RNA, which replaces the DNA",
+      "Helicase unzips that section again, and the wrong base simply falls off by itself",
+      "Ligase removes the wrong base, then helicase adds the correct base in its place",
+      "A repair enzyme cuts out the wrong section, DNA polymerase fills the gap, and ligase seals it"
+     ],
+     "ans": 3,
+     "hint": "Cut, refill, seal. Which enzyme can add nucleotides?",
+     "steps": [
+      "First the damaged section has to be removed.",
+      "Only DNA polymerase can add the correct nucleotides back.",
+      "Ligase then seals the new piece into the backbone."
+     ],
+     "ex": {
+      "main": "**A repair enzyme cuts out the wrong section, DNA polymerase fills the gap, and ligase seals it.** Mistakes do not fall off by themselves.",
+      "tip": "Cut, refill, seal."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which describes a chromatid?",
+     "opts": [
+      "One of the two identical copies of a duplicated chromosome, joined at the centromere",
+      "Loose DNA wrapped around proteins that fills the nucleus between divisions",
+      "A section of DNA that codes for one protein",
+      "A pair of matching chromosomes, one from each parent"
+     ],
+     "ans": 0,
+     "hint": "Think of the X shape of a copied chromosome.",
+     "steps": [
+      "Loose DNA is chromatin; a section that codes for a protein is a gene.",
+      "A matching pair from each parent is a homologous pair.",
+      "After S phase each chromosome is two identical chromatids joined at the centromere."
+     ],
+     "ex": {
+      "main": "**One of the two identical copies of a duplicated chromosome, joined at the centromere.** Each arm of the X is a sister chromatid.",
+      "tip": "Two chromatids make one copied chromosome."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which of Mendel's laws says that each parent passes on only one of its two alleles for a gene?",
+     "opts": [
+      "The law of dominance",
+      "The law of segregation",
+      "The law of independent assortment",
+      "The cell theory"
+     ],
+     "ans": 1,
+     "hint": "The two alleles separate, or segregate.",
+     "steps": [
+      "Dominance is about one allele hiding another.",
+      "Independent assortment is about different genes being inherited separately.",
+      "Segregation is about the two alleles of ONE gene separating into different gametes."
+     ],
+     "ex": {
+      "main": "**The law of segregation.** Each gamete gets one allele of each gene.",
+      "tip": "Segregate = separate."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "In hamsters, black fur (B) is dominant over white fur (b). A Bb hamster is crossed with a bb hamster. What percentage of the offspring are expected to have white fur?",
+     "opts": [
+      "75%",
+      "25%",
+      "50%",
+      "0%"
+     ],
+     "ans": 2,
+     "hint": "Fill in the square, then count the bb boxes.",
+     "steps": [
+      "The Bb parent passes on B or b; the bb parent passes on b only.",
+      "The four boxes are Bb, Bb, bb, bb.",
+      "Only bb is white: 2 of 4 boxes.",
+      "2 of 4 is 50%."
+     ],
+     "ex": {
+      "main": "**50%.** Bb × bb gives 2 Bb (black) and 2 bb (white). 25% is what Bb × Bb would give.",
+      "tip": "Heterozygous × recessive gives 1 : 1."
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "b",
+        "b"
+       ],
+       "rows": [
+        [
+         "B",
+         "?",
+         "?"
+        ],
+        [
+         "b",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Punnett square: Bb × bb"
+      }
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A true-breeding purple-flowered pea plant (PP) is crossed with a true-breeding white one (pp), and all the F1 plants are purple. If two F1 plants are crossed, what ratio of flower colors is expected in the F2?",
+     "opts": [
+      "1 purple : 2 light purple : 1 white",
+      "All purple",
+      "1 purple : 1 white",
+      "3 purple : 1 white"
+     ],
+     "ans": 3,
+     "hint": "What genotype are the F1 plants?",
+     "steps": [
+      "PP × pp gives an F1 that is all Pp.",
+      "Crossing two F1s is Pp × Pp: PP, Pp, Pp, pp.",
+      "Every box with a P is purple: 3 of 4.",
+      "So the F2 is 3 purple : 1 white."
+     ],
+     "ex": {
+      "main": "**3 purple : 1 white.** The white allele hid in the F1 and reappears in a quarter of the F2. \"Light purple\" would need incomplete dominance.",
+      "tip": "P → F1 all dominant → F2 3 : 1."
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "P",
+        "p"
+       ],
+       "rows": [
+        [
+         "P",
+         "?",
+         "?"
+        ],
+        [
+         "p",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Punnett square: F1 × F1 (Pp × Pp)"
+      }
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Two tall pea plants are crossed, and one of their offspring is short. Tall (T) is dominant. What must be true of the parents?",
+     "opts": [
+      "Both are Tt, and each passed on a t",
+      "Both are TT, and the short plant is a mutation",
+      "One is TT and one is tt",
+      "At least one parent must actually be short"
+     ],
+     "ans": 0,
+     "hint": "A short plant must be tt. Where did each t come from?",
+     "steps": [
+      "Short is recessive, so the short offspring is tt.",
+      "It got one t from each parent.",
+      "The parents are tall, so each also has a T.",
+      "So both parents are Tt."
+     ],
+     "ex": {
+      "main": "**Both are Tt, and each passed on a t.** TT parents could never pass on a t, and a tt parent would be short.",
+      "tip": "A recessive child means both parents carry it."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "In a kind of aquarium fish, color shows incomplete dominance: RR fish are red, YY fish are yellow, and RY fish are orange. An orange fish is crossed with a yellow fish. What percentage of the offspring are expected to be orange?",
+     "opts": [
+      "25%",
+      "50%",
+      "100%",
+      "0%"
+     ],
+     "ans": 1,
+     "hint": "Orange is RY. Fill in RY × YY.",
+     "steps": [
+      "The orange parent is RY; the yellow parent is YY.",
+      "The four boxes are RY, RY, YY, YY.",
+      "RY is orange: 2 of 4 boxes, which is 50%."
+     ],
+     "ex": {
+      "main": "**50%.** RY × YY gives half RY (orange) and half YY (yellow).",
+      "tip": "In incomplete dominance, every genotype has its own look."
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "Y",
+        "Y"
+       ],
+       "rows": [
+        [
+         "R",
+         "?",
+         "?"
+        ],
+        [
+         "Y",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Punnett square: RY × YY"
+      }
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A black rooster and a white hen have chicks whose feathers are speckled with separate black and white feathers. What pattern of inheritance is this?",
+     "opts": [
+      "Complete dominance",
+      "Incomplete dominance",
+      "Codominance",
+      "Polygenic inheritance"
+     ],
+     "ans": 2,
+     "hint": "Is it a blend, or do both colors show?",
+     "steps": [
+      "A blend, such as gray, would be incomplete dominance.",
+      "Here both black and white show, each in its own feathers.",
+      "Both alleles fully expressed is codominance."
+     ],
+     "ex": {
+      "main": "**Codominance.** Both traits show side by side. Gray chicks would have meant incomplete dominance.",
+      "tip": "Blend = incomplete. Both = codominant."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Muscular dystrophy is caused by a recessive allele (d) on the X chromosome. A woman who is a carrier (XᴰXᵈ) and a man without the disease (XᴰY) have a son. What is the chance that he has muscular dystrophy?",
+     "opts": [
+      "0%",
+      "25%",
+      "100%",
+      "50%"
+     ],
+     "ans": 3,
+     "hint": "A son gets his only X from his mother.",
+     "steps": [
+      "The father gives every son his Y, not his X.",
+      "So a son's X comes from his mother: Xᴰ or Xᵈ, half the time each.",
+      "A son with Xᵈ has the disease, because he has no second X to hide it.",
+      "So the chance is 50%."
+     ],
+     "ex": {
+      "main": "**50%.** Of the two son boxes, XᴰY and XᵈY, one is affected. 25% is the chance for ANY child; no daughter here is affected.",
+      "tip": "Sons: ask only what Mom can give."
+     },
+     "graph": {
+      "table": {
+       "head": [
+        "",
+        "Xᴰ",
+        "Y"
+       ],
+       "rows": [
+        [
+         "Xᴰ",
+         "?",
+         "?"
+        ],
+        [
+         "Xᵈ",
+         "?",
+         "?"
+        ]
+       ],
+       "rowHead": true,
+       "title": "Punnett square: XᴰXᵈ × XᴰY"
+      }
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Why do recessive X-linked traits show up more often in males than in females?",
+     "opts": [
+      "A male has only one X, so a single recessive allele shows",
+      "The Y chromosome carries the dominant allele",
+      "Females have no X-linked genes",
+      "Males receive two X chromosomes from their mother"
+     ],
+     "ans": 0,
+     "hint": "Count the X chromosomes in XY.",
+     "steps": [
+      "A female (XX) needs the recessive allele on both X chromosomes.",
+      "A male (XY) has only one X and no matching allele on the Y.",
+      "So one recessive allele is enough for him to show the trait."
+     ],
+     "ex": {
+      "main": "**A male has only one X, so a single recessive allele shows.** There is no second X to hide it.",
+      "tip": "One X, no backup."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Human ABO blood type is controlled by three alleles: Iᴬ, Iᴮ and i. Which exception to Mendel's simple pattern does this show?",
+     "opts": [
+      "Polygenic inheritance",
+      "Multiple alleles",
+      "Sex-linked inheritance",
+      "Environmental effects"
+     ],
+     "ans": 1,
+     "hint": "Count the versions of the gene.",
+     "steps": [
+      "Mendel's peas had two alleles per gene.",
+      "The blood-type gene has three alleles, though each person carries only two.",
+      "More than two alleles for one gene is called multiple alleles."
+     ],
+     "ex": {
+      "main": "**Multiple alleles.** One gene, three versions. Polygenic means many GENES, not many alleles.",
+      "tip": "Many alleles ≠ many genes."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Himalayan rabbits have the same fur-color genes all over, but their ears, nose and paws grow dark fur because those parts are colder. Which exception to Mendel's principles does this show?",
+     "opts": [
+      "Many traits are controlled by several genes",
+      "Some genes have multiple alleles",
+      "The environment can affect the phenotype",
+      "The heterozygote shows a blend"
+     ],
+     "ans": 2,
+     "hint": "The genes are the same everywhere. What differs?",
+     "steps": [
+      "Every part of the rabbit has the same genotype.",
+      "Only the temperature differs between the body and the ears.",
+      "So the environment changes how the genes show."
+     ],
+     "ex": {
+      "main": "**The environment can affect the phenotype.** Same genotype, different look, because of temperature.",
+      "tip": "Genes load the dice; the environment can roll them."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which of these describes a phenotype?",
+     "opts": [
+      "Two r alleles",
+      "Two R alleles",
+      "One R and one r allele",
+      "Round seeds"
+     ],
+     "ans": 3,
+     "hint": "Phenotype is what you can see.",
+     "steps": [
+      "Two R alleles, one of each, or two r alleles are allele pairs: genotypes.",
+      "Round seeds is how the plant looks.",
+      "So round seeds is the phenotype."
+     ],
+     "ex": {
+      "main": "**Round seeds.** Allele pairs (RR, Rr, rr) are genotypes; the look is the phenotype.",
+      "tip": "Pheno- sounds like \"show\"."
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Free earlobes (E) are dominant over attached earlobes (e). Two Ee parents have two children. What is the probability that BOTH children have attached earlobes?",
+     "opts": [
+      "6.25%",
+      "25%",
+      "50%",
+      "12.5%"
+     ],
+     "ans": 0,
+     "hint": "Find the chance for one child, then multiply for two.",
+     "steps": [
+      "Ee × Ee gives ee in 1 of 4 boxes, a 1/4 chance for each child.",
+      "Each child is a separate event.",
+      "For both: 1/4 × 1/4 = 1/16.",
+      "1/16 = 6.25%."
+     ],
+     "ex": {
+      "main": "**6.25%.** Multiply separate chances: 1/4 × 1/4 = 1/16. 25% is one child; 50% adds the chances; 12.5% doubles one-sixteenth.",
+      "tip": "Both = multiply."
+     }
+    }
+   ],
+   "round": 21,
+   "prep": true,
+   "libv": 1,
+   "precomp": true
+  }
+ }
+}
