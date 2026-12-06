@@ -8466,7 +8466,10 @@ const PRECOMP = {
      blueprint and review files. Left out of the renewal pool and the mock,
      still on their shelves. */
   skip: {
-    physics: ['unit-phys-dyn1-circle'] } };
+    physics: ['unit-phys-dyn1-circle'],
+    /* The English review has no vocabulary section, no plot diagram, and asks
+       nothing of To Kill a Mockingbird past its narrator and the mad dog. */
+    english: ['unit-ww9-*', 'unit-tkam*', 'unit-eng-t1-plot', 'unit-eng-t1-tkam'] } };
 const PC_GAPS = [1, 2, 3];
 const PC_ROUND = 10, PC_MOCK = 25;
 const pcCids = () => PRECOMP.days.flatMap(d => d.cids);
@@ -8480,8 +8483,9 @@ let precompUnit = null;
    several lean on a picture she only has on paper. Spelling questions are
    left out because an exam does not ask her to type. */
 function pcUnits(cid){
-  const skip = new Set((PRECOMP.skip||{})[cid] || []);
-  return units(cid).filter(u => u.classId===cid && !u.own && !u.bee && !u.guide && !skip.has(u.id) && (u.questions||[]).length)
+  /* An entry ending in * skips every id that starts with it. */
+  const skip = ((PRECOMP.skip||{})[cid] || []).map(p => p.endsWith('*') ? (id => id.startsWith(p.slice(0,-1))) : (id => id === p));
+  return units(cid).filter(u => u.classId===cid && !u.own && !u.bee && !u.guide && !skip.some(f => f(u.id)) && (u.questions||[]).length)
     .sort((a,b) => (a.precomp?1:0)-(b.precomp?1:0) || (a.title||'').localeCompare(b.title||'', undefined, {numeric:true}));
 }
 function pcQuestions(cid){
