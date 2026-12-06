@@ -62,7 +62,9 @@ const port = process.argv[2] || 8402;
   T('it re-drafts — one re-approval, by design', after.status === 'draft');
   T('the queue labels it an update, not a stranger', after.wasApproved === true);
   T('while drafted it is correctly hidden from her side',
-    !shelfDraft.some(t=>/Enzymes/.test(t)));
+    /* The lesson's own title, not the word: a live Pre-Comp practice test
+       ("…Biomolecules and Enzymes") shares the shelf since v224. */
+    !shelfDraft.some(t=>/Unit [\d-]+: Enzymes/.test(t)));
   T('once approved the shelf shows the numbered title',
     shelfAfter.some(t=>/Unit 2-2: Enzymes/.test(t)));
   T('and "Unit 3: Enzymes" is gone for good',

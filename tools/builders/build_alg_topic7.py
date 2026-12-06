@@ -800,7 +800,8 @@ C[-1]['graph'] = tg([_a, _b], W1 + [-2.6, 2.6], gy=1,
 card(C, 'Midline',
      "**The horizontal line halfway between the maximum and the minimum.**"
      "\n• For y = a sin bx and y = a cos bx it is y = 0, the x-axis."
-     "\n• In general it is (max + min) ÷ 2: a wave from 1 to 5 has midline y = 3 and amplitude 2.",
+     "\n• In general it is (max + min) ÷ 2: a wave from 1 to 5 has midline y = 3 and amplitude 2."
+     "\n• Written as y = a sin bx + k, the shift k IS the midline: the wave runs from k − |a| to k + |a|.",
      hint='Average the highest and lowest values.')
 _c = {'f': 'sin', 'a': 2, 'k': 3}
 on_curve(_c, PI, 3); on_curve(_c, PI / 2, 5); on_curve(_c, 3 * PI / 2, 1)
@@ -1106,6 +1107,43 @@ q(Q, 3, 'Which list gives the five key points of one cycle of y = −3 sin 2x, s
   '**(0, 0), (π/4, −3), (π/2, 0), (3π/4, 3), (π, 0).** The negative a turns the usual zero-max-zero-min-zero into zero-min-zero-max-zero. The second list ignores the sign, the third uses a period of 4π (b turned upside down), and the fourth is a cosine pattern.',
   'For a < 0, the sine pattern starts by going down.')
 
+# ---- appended (Pre-Comp pass, 12/6): her 7.3 homework sheet sketches y = a sin θ + k and
+# y = a cos θ + k, and asks for one reciprocal ratio from another in Quadrant I. The lesson's
+# questions never wrote a "+ k" equation and never went csc/cot -> sec, so four questions
+# are APPENDED (ids q20..q23), none renumbered. Fresh numbers, none from the sheet.
+_k1 = {'f': 'cos', 'a': 5, 'k': -3}
+on_curve(_k1, 0, 2); on_curve(_k1, PI, -8)
+q(Q, 1, 'What is the range of y = 5 cos x − 3?',
+  ['−8 ≤ y ≤ 2', '−5 ≤ y ≤ 5', '−2 ≤ y ≤ 8', '−3 ≤ y ≤ 5'], 0,
+  'The midline is y = −3; the wave swings 5 above and 5 below it.',
+  ['Midline y = −3, amplitude 5.', 'Top: −3 + 5 = 2. Bottom: −3 − 5 = −8.', 'Range −8 ≤ y ≤ 2.'],
+  '**−8 ≤ y ≤ 2.** −5 to 5 ignores the shift; −2 to 8 shifts up instead of down; −3 to 5 runs from the midline to the amplitude, mixing two different numbers.',
+  'Range = midline ± amplitude.')
+_k2 = {'f': 'sin', 'a': 2, 'k': 3}
+on_curve(_k2, PI / 2, 5); on_curve(_k2, 3 * PI / 2, 1); on_curve(_k2, 0, 3)
+q(Q, 2, 'Which equation matches the function graphed?',
+  ['y = 2 sin x + 3', 'y = 3 sin x + 2', 'y = 2 cos x + 3', 'y = 5 sin x'], 0,
+  'Midline from the middle of the swing, amplitude from the midline to a peak, sine or cosine from x = 0.',
+  ['It runs from 1 to 5: midline y = 3.', 'Amplitude 5 − 3 = 2.', 'At x = 0 it sits on the midline and rises: a sine.', 'y = 2 sin x + 3.'],
+  '**y = 2 sin x + 3.** 3 sin x + 2 swaps the amplitude and the shift; a cosine would start at a peak; 5 sin x reads the highest value as the amplitude and loses the midline.',
+  'Midline first, then amplitude measured from it.')
+Q[-1]['graph'] = tg([_k2], W1 + [-0.6, 5.6], gy=1)
+assert sp.Rational(17, 8) == 1 / (sp.Rational(8, 17)) and 8 ** 2 + 15 ** 2 == 17 ** 2
+q(Q, 2, 'Angle θ is in Quadrant I and cot θ = 8/15. What is sec θ?',
+  ['17/8', '8/17', '15/17', '17/15'], 0,
+  'cot θ = adjacent/opposite. Draw the triangle and find the hypotenuse.',
+  ['Adjacent 8, opposite 15.', 'Hypotenuse √(64 + 225) = 17.', 'cos θ = 8/17, so sec θ = 17/8.'],
+  '**17/8.** 8/17 is cos θ, one flip short; 15/17 is sin θ; 17/15 is csc θ.',
+  'sec is hypotenuse over adjacent.')
+_k3 = {'f': 'cos', 'a': 0.5, 'k': -4}
+on_curve(_k3, 0, -3.5); on_curve(_k3, PI, -4.5)
+q(Q, 3, 'What is the greatest value of y = ½ cos x − 4, and where does it first occur for x ≥ 0?',
+  ['−3.5, at x = 0', '−3.5, at x = π', '4.5, at x = 0', '½, at x = 0'], 0,
+  'Cosine starts at its maximum; the maximum is midline + amplitude.',
+  ['Midline y = −4, amplitude ½.', 'Greatest value −4 + ½ = −3.5.', 'cos x is largest at x = 0, so the maximum is at x = 0.'],
+  '**−3.5, at x = 0.** At x = π the cosine is at its MINIMUM, −4.5; 4.5 flips the sign of the shift; ½ is the amplitude with the shift forgotten.',
+  'A positive a cosine peaks at x = 0.')
+
 build('ad-astra', C, Q, 'unit-alg-t7-03',
       'Topic 7 · 7-3 Graphing Sine and Cosine Functions', 'algeo',
       'Lesson 7-3 graphs y = sin x and y = cos x and their stretches y = a sin bx and y = a cos bx: periodic '
@@ -1125,9 +1163,11 @@ build('ad-astra', C, Q, 'unit-alg-t7-03',
       'Example 4A\'s heading reads "5 sin2 ½x" for 5 sin ½x; Example 6\'s whiteboard, which should show the equation '
       'for f, shows a complex-number exercise instead (the worked text implies something like f(x) = 4 sin(πx/4)); '
       'and the Concept Summary gives the frequency as b/2π where it should be |b|/2π. The midline card goes one '
-      'step past the lesson\'s y = 0 midlines, because the tide exercise needs it.',
+      'step past the lesson\'s y = 0 midlines, because the tide exercise needs it. Four questions were added on 12/6 '
+      'because her 7.3 homework sheet sketches sinusoids with a vertical shift (y = a sin θ + k) and asks for one '
+      'reciprocal ratio from another; the lesson\'s own questions covered neither.',
       ('Learn "period = 2π ÷ b" and the five-point pattern first; every graph question uses both.', 25),
       'content/alg-topic7-03.json',
       SRC_DIR % '7-3', 'enVision Algebra 2 Lesson 7-3: Graphing Sine and Cosine Functions',
-      libv_=1, offset_hours=3)
+      libv_=2, offset_hours=3)
 finish('content/alg-topic7-03.json')

@@ -71,14 +71,36 @@ def right_at(P, Q_, R):
     assert abs(v1[0] * v2[0] + v1[1] * v2[1]) < 1e-9, ('NOT RIGHT', P, Q_, R)
 
 
-def shape(P, labels, w, extra=(), gx=1, gy=1, lx=None, ly=None):
-    """A polygon on graph paper: closed polyline, labelled vertices."""
+def shape(P, labels, w, extra=(), gx=1, gy=1, lx=None, ly=None, geo=False):
+    """A polygon on graph paper: closed polyline, labelled vertices. geo=True marks a
+    pure diagram whose lengths come from the stem: finish() lifts it off the origin and
+    drops the tick numbers, which would otherwise collide with vertex labels."""
     ser = [{'type': 'pts', 'pts': [list(p) for p in P] + [list(P[0])]}] + list(extra)
     g = {'w': list(w), 'square': True, 'gx': gx, 'gy': gy, 'series': ser, 'xl': 'x', 'yl': 'y',
          'pts': [{'x': p[0], 'y': p[1], 'label': L, 'pos': ps} for p, (L, ps) in zip(P, labels)]}
     if lx: g['lx'] = lx
     if ly: g['ly'] = ly
+    if geo: g['_geo'] = True
     return g
+
+
+def _lift(g):
+    gx, gy = g['gx'], g['gy']
+    P = [p for ser in g['series'] for p in ser['pts']] + [[p['x'], p['y']] for p in g.get('pts', [])]
+    dx, dy = gx - min(p[0] for p in P), gy - min(p[1] for p in P)
+    for ser in g['series']:
+        ser['pts'] = [[round(a + dx, 4), round(b + dy, 4)] for a, b in ser['pts']]
+    for p in g.get('pts', []):
+        p['x'] = round(p['x'] + dx, 4); p['y'] = round(p['y'] + dy, 4)
+    P = [p for ser in g['series'] for p in ser['pts']]
+    X1, Y1 = max(p[0] for p in P) + gx, max(p[1] for p in P) + gy
+    # match renderGraph's plot box (248 × 158) so `square` never widens below zero
+    asp = 248 / 158
+    if X1 / Y1 > asp: Y1 = X1 / asp
+    else: X1 = Y1 * asp
+    g['w'] = [0, round(X1, 4), 0, round(Y1, 4)]
+    g['lx'] = g['ly'] = 1000
+    del g['_geo']
 
 
 def table(title, head, rows, note=None, hl=None, rowHead=True):
@@ -94,6 +116,9 @@ def finish(path, n):
     fp = os.path.join(REPO, path)
     d = json.load(io.open(fp, encoding='utf-8'))
     for u in d['records'].values():
+        for o in u['cards'] + u['questions']:
+            if o.get('graph', {}).get('_geo'):
+                _lift(o['graph'])
         u['quarter'] = 2
         u.pop('status', None)
         u['prep'] = True
@@ -157,7 +182,7 @@ card(C, 'Piecewise-defined function',
      "\n• To evaluate, find the interval the x belongs to FIRST, then use only that rule."
      "\n• Watch the boundary: ≤ or < decides which piece owns the endpoint.",
      hint='Which interval is x in? That picks the rule.')
-C[-1]['graph'] = {'w': [-5, 5, -3, 6], 'square': True, 'gx': 1, 'gy': 1, 'lx': 2, 'ly': 2,
+C[-1]['graph'] = {'w': [-5, 5, -2, 6], 'square': True, 'gx': 1, 'gy': 1, 'lx': 2, 'ly': 2,
                   'series': [{'type': 'line', 'm': 1, 'b': 4, 'dom': [-5, -1]},
                              {'type': 'line', 'm': 0, 'b': 1, 'dom': [-1, 4.8]}]}
 
@@ -186,7 +211,7 @@ card(C, 'Solving by graphing',
      hint='Two sides, two graphs, read the crossings.')
 C[-1]['graph'] = {'w': [-2, 6, -1, 5], 'square': True, 'gx': 1, 'gy': 1,
                   'series': [{'type': 'abs', 'a': 1, 'h': 2, 'k': 0}, {'type': 'line', 'm': 0, 'b': 2}],
-                  'pts': [{'x': 0, 'y': 2, 'label': 'x = 0', 'pos': 'nw'}, {'x': 4, 'y': 2, 'label': 'x = 4', 'pos': 'ne'}]}
+                  'pts': [{'x': 0, 'y': 2, 'label': 'x = 0', 'pos': 'ne'}, {'x': 4, 'y': 2, 'label': 'x = 4', 'pos': 'nw'}]}
 
 card(C, 'Linear systems',
      "**The solution is the point that makes BOTH equations true: where the lines cross.**"
@@ -374,7 +399,7 @@ q(Q, 2, 'In right △ABC the right angle is at C, and the altitude CD splits hyp
   ['CD² = AD · DB.', 'CD² = 4 · 16 = 64.', 'CD = 8.'],
   '**8.** The geometric mean of 4 and 16 is √64. 10 is their ordinary average, 64 forgets the square root, and 2√5 = √20 adds the pieces instead of multiplying them.',
   'Altitude to the hypotenuse: altitude² = piece × piece.')
-Q[-1]['graph'] = shape([Pa, Pb, Pc], [('A', 'sw'), ('B', 'se'), ('C', 'ne')], [-1, 21, -2, 10],
+Q[-1]['graph'] = shape([Pa, Pb, Pc], [('A', 'sw'), ('B', 'se'), ('C', 'ne')], [-1, 21, -2, 10], geo=True,
                        extra=[{'type': 'pts', 'pts': [[4, 8], [4, 0]]}], gx=2, gy=2, lx=4, ly=4)
 Q[-1]['graph']['pts'].append({'x': 4, 'y': 0, 'label': 'D', 'pos': 'se'})
 
@@ -603,7 +628,7 @@ card(C, 'Right-triangle similarity',
      "\n• Altitude² = (one hypotenuse piece)(the other piece)."
      "\n• Leg² = (the hypotenuse piece next to it)(the whole hypotenuse).",
      hint='Altitude: piece × piece. Leg: its piece × whole.')
-C[-1]['graph'] = shape([(0, 0), (10, 0), (1, 3)], [('A', 'sw'), ('B', 'se'), ('C', 'nw')], [-1, 11, -1, 4],
+C[-1]['graph'] = shape([(0, 0), (10, 0), (1, 3)], [('A', 'sw'), ('B', 'se'), ('C', 'nw')], [-1, 11, -1, 4], geo=True,
                        extra=[{'type': 'pts', 'pts': [[1, 3], [1, 0]]}])
 C[-1]['graph']['pts'].append({'x': 1, 'y': 0, 'label': 'D', 'pos': 'se'})
 right_at((0, 0), (1, 3), (10, 0)); assert 3 ** 2 == 1 * 9
@@ -639,7 +664,7 @@ card(C, 'Trig ratios: SOH-CAH-TOA',
      "\n• Opposite and adjacent depend on WHICH acute angle you stand at."
      "\n• To find an angle, use the inverse key: A = tan⁻¹(opposite/adjacent).",
      hint='SOH-CAH-TOA.')
-C[-1]['graph'] = shape([(0, 0), (4, 0), (4, 3)], [('A', 'sw'), ('C', 'se'), ('B', 'ne')], [-1, 5, -1, 4])
+C[-1]['graph'] = shape([(0, 0), (4, 0), (4, 3)], [('A', 'sw'), ('C', 'se'), ('B', 'ne')], [-1, 5, -1, 4], geo=True)
 
 card(C, 'Elevation and depression',
      "**Both are measured from the HORIZONTAL up (elevation) or down (depression) to the line of sight.**"
@@ -772,7 +797,7 @@ q(Q, 2, 'In △PQR, segment ST is parallel to QR, with S on PQ and T on PR. PS =
   ['8/6 = 12/TR.', 'Cross-multiply: 8 · TR = 72.', 'TR = 9.'],
   '**9.** 16 sets up 8/6 = TR/12, mismatching the pieces; 21 is all of PR; 10 adds the 2-unit difference between PS and SQ to... nothing in the theorem.',
   'Top piece over bottom piece, on both sides.')
-Q[-1]['graph'] = shape([(0, 0), (14, 0), (4, 7)], [('Q', 'sw'), ('R', 'se'), ('P', 'nw')], [-1, 15, -1, 8],
+Q[-1]['graph'] = shape([(0, 0), (14, 0), (4, 7)], [('Q', 'sw'), ('R', 'se'), ('P', 'nw')], [-1, 15, -1, 8], geo=True,
                        extra=[{'type': 'pts', 'pts': [[4 + (0 - 4) * 8 / 14, 7 - 7 * 8 / 14], [4 + (14 - 4) * 8 / 14, 7 - 7 * 8 / 14]]}],
                        gx=1, gy=1, lx=4, ly=4)
 for P, L, ps in (((4 - 4 * 8 / 14, 3), 'S', 'nw'), ((4 + 10 * 8 / 14, 3), 'T', 'ne')):
@@ -792,7 +817,7 @@ q(Q, 3, 'In right △ABC the right angle is at C. Altitude CD splits hypotenuse 
   'Altitude: piece × piece. Leg: its own piece × whole.')
 Pa, Pb, Pc, Pd = (0, 0), (20, 0), (5, float(sp.sqrt(75))), (5, 0)
 right_at(Pa, Pc, Pb)
-Q[-1]['graph'] = shape([Pa, Pb, (5, round(Pc[1], 4))], [('A', 'sw'), ('B', 'se'), ('C', 'ne')], [-1, 21, -2, 10],
+Q[-1]['graph'] = shape([Pa, Pb, (5, round(Pc[1], 4))], [('A', 'sw'), ('B', 'se'), ('C', 'ne')], [-1, 21, -2, 10], geo=True,
                        extra=[{'type': 'pts', 'pts': [[5, round(Pc[1], 4)], [5, 0]]}], gx=2, gy=2, lx=4, ly=4)
 Q[-1]['graph']['pts'].append({'x': 5, 'y': 0, 'label': 'D', 'pos': 'se'})
 
@@ -811,9 +836,9 @@ q(Q, 3, '△ABC with A(1, 1), B(3, 1), C(1, 4) maps to A′(−2, −2), B′(�
    'Check B: 2B = (6, 2), rotated (−6, −2). Check C: (2, 8) → (−2, −8).'],
   '**Dilate by 2, then rotate 180°.** A reflection across the x-axis changes only y\'s sign, giving (2, −2); across the y-axis only x\'s, giving (−2, 2); a factor of ½ would shrink the triangle when it grew.',
   'Both signs flipped = 180° rotation; one sign flipped = a reflection.')
-Q[-1]['graph'] = shape(src, [('A', 'sw'), ('B', 'se'), ('C', 'ne')], [-7, 4, -9, 5],
+Q[-1]['graph'] = shape(src, [('A', 'nw'), ('B', 'ne'), ('C', 'ne')], [-8, 4, -10, 6],
                        extra=[{'type': 'pts', 'pts': [list(p) for p in img] + [list(img[0])]}], lx=2, ly=2)
-for P, L, ps in zip(img, ('A′', 'B′', 'C′'), ('ne', 'nw', 'se')):
+for P, L, ps in zip(img, ('A′', 'B′', 'C′'), ('nw', 'sw', 'sw')):
     Q[-1]['graph']['pts'].append({'x': P[0], 'y': P[1], 'label': L, 'pos': ps})
 
 # Q13 trig ratio (G 8-2)
@@ -825,7 +850,7 @@ q(Q, 1, 'Right △ABC has its right angle at C, with BC = 7, AC = 24 and AB = 25
   ['From A, the opposite side is BC = 7.', 'The hypotenuse is AB = 25.', 'sin A = 7/25.'],
   '**7/25.** 24/25 is cos A (adjacent over hypotenuse); 7/24 is tan A; 25/7 is the ratio upside down, csc A.',
   'SOH: sine is opposite over hypotenuse.')
-Q[-1]['graph'] = shape([(0, 0), (24, 0), (24, 7)], [('A', 'sw'), ('C', 'se'), ('B', 'ne')], [-2, 26, -2, 9], gx=2, gy=2, lx=8, ly=4)
+Q[-1]['graph'] = shape([(0, 0), (24, 0), (24, 7)], [('A', 'sw'), ('C', 'se'), ('B', 'ne')], [-2, 26, -2, 9], gx=2, gy=2, lx=8, ly=4, geo=True)
 
 # Q14 find an angle with an inverse ratio (G 8-2)
 th = math.degrees(math.asin(5.2 / 6))
@@ -890,7 +915,7 @@ q(Q, 1, 'The function f(x) = x⁴ − 5x² + 2 is graphed. Is it even, odd or ne
   ['f(−x) = (−x)⁴ − 5(−x)² + 2.', '= x⁴ − 5x² + 2 = f(x).', 'f(−x) = f(x): even, a mirror image across the y-axis.'],
   '**Even.** Odd would need f(−x) = −f(x), a half-turn around the origin; it does have symmetry; and a function can never be symmetric about the x-axis, which would fail the vertical line test.',
   'Every exponent even (a constant counts as x⁰) → even function.')
-Q[-1]['graph'] = {'w': [-3, 3, -5, 6], 'gx': 1, 'gy': 1, 'ly': 2, 'series': [{'type': 'poly', 'c': [1, 0, -5, 0, 2]}]}
+Q[-1]['graph'] = {'w': [-3, 3, -6, 6], 'gx': 1, 'gy': 1, 'ly': 2, 'series': [{'type': 'poly', 'c': [1, 0, -5, 0, 2]}]}
 
 # Q20 multiply polynomials (A2 3-2)
 alg('2x³ + 5x² − 14x + 3', ['2x³ + 5x² − 14x − 3', '2x³ + 8x² − 14x + 3', '2x³ + 5x² + 10x + 3'],
@@ -936,7 +961,7 @@ q(Q, 3, 'The cubic graphed has leading coefficient 1. It crosses the x-axis at �
   ['Crossing at −1: factor (x + 1).', 'Touching at 2: factor (x − 2)².', 'y = (x + 1)(x − 2)² = (x + 1)(x² − 4x + 4).', '= x³ − 3x² + 4.'],
   '**y = x³ − 3x² + 4.** x³ + 3x² − 4 is (x − 1)(x + 2)², the zeros\' signs flipped; x² − x − 2 ignores the double zero; x³ − 5x² + 8x − 4 is (x − 1)(x − 2)², which crosses at 1, not −1.',
   'Touch and turn: even multiplicity. Cross: odd.')
-Q[-1]['graph'] = {'w': [-2, 4, -3, 6], 'square': True, 'gx': 1, 'gy': 1, 'series': [{'type': 'poly', 'c': [1, -3, 0, 4]}]}
+Q[-1]['graph'] = {'w': [-2, 4, -4, 6], 'square': True, 'gx': 1, 'gy': 1, 'lx': 2, 'ly': 2, 'series': [{'type': 'poly', 'c': [1, -3, 0, 4]}]}
 
 # Q24 transformations of a polynomial (A2 3-7)
 q(Q, 3, 'How does g(x) = 2(x + 3)⁴ − 5 compare with the parent function f(x) = x⁴?',
@@ -986,7 +1011,7 @@ card(C, 'Zeros and multiplicity',
      hint='Odd crosses, even bounces.')
 C[-1]['graph'] = {'w': [-3, 3, -3, 5], 'square': True, 'gx': 1, 'gy': 1,
                   'series': [{'type': 'poly', 'c': [1, 1, -1, -1]}],
-                  'pts': [{'x': -1, 'y': 0, 'label': 'touches: (x + 1)²', 'pos': 'nw'}, {'x': 1, 'y': 0, 'label': 'crosses', 'pos': 'se'}]}
+                  'pts': [{'x': -1, 'y': 0, 'label': 'touches: (x + 1)²', 'pos': 'nw'}, {'x': 1, 'y': 0, 'label': 'crosses', 'pos': 'ne'}]}
 assert sp.expand((x + 1) ** 2 * (x - 1)) == x ** 3 + x ** 2 - x - 1
 
 card(C, 'Adding and multiplying polynomials',
@@ -1229,7 +1254,7 @@ q(Q, 3, 'Right △XYZ has its right angle at Z. XZ = 24 and m∠X = 32°. To the
   ['Opposite over adjacent: tangent.', 'tan 32° = YZ / 24.', 'YZ = 24 tan 32° ≈ 15.0.'],
   '**15.0.** 12.7 uses sine, but 24 is a leg, not the hypotenuse; 20.4 uses cosine; 38.4 divides by tan 32°.',
   'Name the sides from the angle you are given.')
-Q[-1]['graph'] = shape([(0, 0), (24, 0), (24, round(yz, 4))], [('X', 'sw'), ('Z', 'se'), ('Y', 'ne')], [-2, 26, -2, 17], gx=2, gy=2, lx=8, ly=8)
+Q[-1]['graph'] = shape([(0, 0), (24, 0), (24, round(yz, 4))], [('X', 'sw'), ('Z', 'se'), ('Y', 'ne')], [-2, 26, -2, 17], gx=2, gy=2, lx=8, ly=8, geo=True)
 
 # Q15 reference angle (A2 7-2)
 trig('π/3', ['2π/3', 'π/6', '7π/3'], 4 * pi / 3 - pi)

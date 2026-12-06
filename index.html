@@ -3702,7 +3702,8 @@ const CONTENT_LIBRARY = ['content/algebra2-readiness.json', 'content/tkam-1.json
   'content/eng-t1-tkam.json',
   'content/eng-grammar-verbals.json', 'content/eng-grammar-clauses.json',
   'content/eng-grammar-commas.json', 'content/eng-grammar-agreement.json',
-  'content/latin-numerals.json', 'content/latin-banquet.json'];
+  'content/latin-numerals.json', 'content/latin-banquet.json',
+  'content/bio-precomp-1.json', 'content/bio-precomp-2.json', 'content/bio-precomp-3.json', 'content/bio-precomp-4.json', 'content/phys-pc-test1.json', 'content/phys-pc-test2.json', 'content/phys-pc-test3.json', 'content/phys-pc-review.json', 'content/eng-pc-1.json', 'content/eng-pc-2.json', 'content/eng-pc-3.json', 'content/pc-math-1.json', 'content/pc-math-2.json', 'content/pc-math-3.json'];
 
 /* ---------- The unit library ----------
    Unit files I publish ship inside the app itself (content/ on the same
@@ -4377,7 +4378,7 @@ function celebrate(opt){
    only digits and the listed operators can ever run. It stores nothing. */
 const CALC_CLASSES = new Set(['algeo','physics','bio']);
 /* The class formula sheet, transcribed from the teacher's own reference
-   (BASIS math dept sheet in Drive) — a study TOOL like the calculator,
+   (the math department's sheet in Drive) — a study TOOL like the calculator,
    available on the subject screen and inside quizzes. Reference only:
    it never answers a question, it answers "what was that formula again". */
 /* Reference sheets — one per subject, each a study TOOL like the calculator:
@@ -4419,38 +4420,14 @@ const SHEETS = {
         ['Reword the thesis in the conclusion','Same argument, different sentence. Copying it back drops you a band.']]}
     ] },
   algeo: { nm:'Formula sheet', ic:'📐',
-    note:'The class reference sheet, as issued. Find the one you need.',
+    /* Re-transcribed in v224 from the Pre-Comp copy of the class sheet: every
+       row, numbered as printed (the earlier copy had shortened several). */
+    note:"The class formula sheet, numbered as printed. h⊥ means the perpendicular height; A_B and P_B are the area and perimeter of the base.",
     sections:[
-      {h:'2-D shapes', rows:[
-        ['Circumference','C = 2πr'],
-        ['Area of a circle','A = πr²'],
-        ['Perimeter of a polygon','P = sum of all sides'],
-        ['Parallelogram · rhombus · rectangle · square','A = bh'],
-        ['Triangle','A = ½bh'],
-        ['Trapezoid','A = ½(b₁ + b₂)h']]},
-      {h:'3-D solids', rows:[
-        ['Right solid, surface area','S.A. = 2A_B + L.S.A.'],
-        ['Right solid, lateral surface','L.S.A. = P_B · h'],
-        ['Right or oblique solid, volume','V = A_B · h'],
-        ['Cone, surface area','S.A. = πr² + πrl'],
-        ['Cone, volume','V = ⅓πr²h'],
-        ['Pyramid, surface area','S.A. = A_B + sum of side areas'],
-        ['Pyramid, volume','V = ⅓A_B · h'],
-        ['Sphere, surface area','S.A. = 4πr²'],
-        ['Sphere, volume','V = 4⁄3 πr³']]},
-      {h:'Exponent rules', rows:[
-        ['Product rule','xᵃ · xᵇ = xᵃ⁺ᵇ'],
-        ['Quotient rule','xᵃ ÷ xᵇ = xᵃ⁻ᵇ'],
-        ['Power rule','(xᵃ)ᵇ = xᵃᵇ'],
-        ['Negative exponent','x⁻ᵃ = 1 ⁄ xᵃ'],
-        ['Zero exponent','x⁰ = 1'],
-        ['Identity exponent','x¹ = x']]},
-      {h:'Field properties', rows:[
-        ['Identity','x + 0 = x  ·  x · 1 = x'],
-        ['Inverse','x + (−x) = 0  ·  x · (1⁄x) = 1'],
-        ['Associative','a + (b+c) = (a+b) + c'],
-        ['Commutative','a + b = b + a  ·  ab = ba'],
-        ['Distributive','a(b + c) = ab + ac']]}
+      {h:"2-Dimensional Shapes", rows:[["1) Perimeter of a circle", "P = πd = 2πr"], ["2) Area of a circle", "A = πr²"], ["3) Perimeter of a polygon", "P = sum of lengths of all sides"], ["4) Parallelogram · rhombus · rectangle · square", "A = bh⊥"], ["5) Triangle", "A = ½bh⊥"], ["6) Trapezoid", "A = ½(b₁ + b₂)h⊥  or  ((b₁ + b₂)/2)h⊥"]]},
+      {h:"Geometric Solids (3-Dimensional Shapes)", rows:[["7) Right solid (cylinder), surface area", "S.A. = 2A_B + L.S.A. = 2A_B + P_B·h⊥  (cylinders, cubes, prisms, any right solid)"], ["8) Right or oblique solid (cylinder), volume", "V = A_B·h⊥"], ["9) Right solid (cylinder), lateral surface area", "L.S.A. = P_B·h⊥"], ["10) Cone, surface area", "S.A. = A_B + L.S.A.  (= πr² + πrl for a right circular cone)"], ["11) Right or oblique cone, volume", "V = ⅓A_B·h⊥  (= ⅓πr²h⊥ for a circular cone)"], ["12) Pyramid, surface area", "S.A. = A_B + L.S.A. = sum of areas of all sides"], ["13) Right or oblique pyramid, volume", "V = ⅓A_B·h⊥"], ["14) Sphere, surface area", "S.A. = 4πr²"], ["15) Sphere, volume", "V = 4⁄3 πr³"]]},
+      {h:"Exponent Rules", rows:[["16) Product Rule", "xᵃ · xᵇ = xᵃ⁺ᵇ"], ["17) Quotient Rule", "xᵃ / xᵇ = xᵃ⁻ᵇ"], ["18) Power Rule", "(xᵃ)ᵇ = xᵃᵇ"], ["19) Negative Exponent Rule", "x⁻ⁿ = 1/xⁿ ;  1/x⁻ⁿ = xⁿ"], ["20) Zero Exponent Rule", "x⁰ = 1"], ["21) Exponent Identity Rule", "x¹ = x"]]},
+      {h:"Field Properties (Properties of the Set of Real Numbers)", rows:[["22) Identity (additive / multiplicative)", "x + 0 = x ;  x · 1 = x"], ["23) Inverse (additive / multiplicative)", "x + (−x) = 0 ;  x · (1/x) = 1"], ["24) Associative (addition / multiplication)", "a + (b + c) = (a + b) + c ;  (a · b) · c = a · (b · c)"], ["25) Commutative (addition / multiplication)", "a + b = b + a ;  a · b = b · a"], ["26) Distributive", "a(b + c) = ab + ac"]]}
     ]},
   physics: { nm:'Formulas & conversions', ic:'📐',
     note:'Your teacher\'s own equation sheet, transcribed exactly as issued — the whole year, so scroll to the unit you are in. Tap any of her formulas (the ones with ›) for what it calculates, what every letter means, and the mistakes to watch for. Underneath: two reference blocks from the textbook (marked as such) and the class Unusual Conversion Factors table. Nobody memorizes 18 228 — that is what a sheet is for. The method is yours; the facts live here.',
@@ -8469,7 +8446,10 @@ const PRECOMP = {
     physics: ['unit-phys-dyn1-circle'],
     /* The English review has no vocabulary section, no plot diagram, and asks
        nothing of To Kill a Mockingbird past its narrator and the mad dog. */
-    english: ['unit-ww9-*', 'unit-tkam*', 'unit-eng-t1-plot', 'unit-eng-t1-tkam'] } };
+    english: ['unit-ww9-*', 'unit-tkam*', 'unit-eng-t1-plot', 'unit-eng-t1-tkam'],
+    /* The review's contents page: Topic 2 is "not assessed on PC", and
+       Topic 4 and the Algebra 1 readiness review are not listed. */
+    algeo: ['unit-alg-t2-*', 'unit-alg-t4-*', 'unit-a2r1'] } };
 const PC_GAPS = [1, 2, 3];
 const PC_ROUND = 10, PC_MOCK = 25;
 const pcCids = () => PRECOMP.days.flatMap(d => d.cids);

@@ -1134,6 +1134,174 @@ diacritics.
 **Verified by flipping the prodigy answer to protégé and planting the answer
 in the gratis stem**, and watching exactly those assertions fail.
 
+### Pre-Comp: its own ladder, renewal rounds and a mock exam (v224, THIS APP ONLY)
+
+Chris, 12/6, with the Pre-Comp review files in Drive: *"focused in the next 2
+weeks intensely on pre-comp, which is material from the previous months since
+the start of the grade... create unique and new testing... review all the
+growth areas and start afresh, with pre-comp having its own growth and renewal
+area, and additional support for making practice interesting and meaningful."*
+
+**`PRECOMP`** names the exam days and their subjects:
+
+| Day | Subjects |
+|---|---|
+| 12/15 | `algeo`, `english` |
+| 12/16 | `history`, `bio`, `physics` |
+
+The area runs from 12/6 through the last exam (`pcActive()`), and then every
+door to it disappears.
+
+**The ladder is new and separate: `pcq` records, one per question**, keyed
+like a miss (`pcq_<unitId>_<qid>`).
+
+- A question is **renewed** the first time she gets it right in Pre-Comp.
+- A miss puts it on a short ladder, **`PC_GAPS` = 1, 2, 3 days**. It is
+  renewed after three right in a row, and a later miss puts it back on.
+- The gaps are short on purpose. The Growth Zone's 21-day rung would land
+  after the exams.
+- `pcCredit()` runs from `answer()`, so the ladder survives an app kill
+  mid-round.
+- `pcq` is in `PROGRESS_TYPES`.
+
+**"Start afresh" was read as a fresh ladder, not a wiped Growth Zone.** Her
+Growth Zone records are untouched; deleting them was not something to do
+without asking.
+
+- **A miss in a Pre-Comp round goes on the Pre-Comp ladder, never the Growth
+  Zone** (`miss: … && !u.pc`), so one slip is never on two queues.
+- **"Review all the growth areas":** Growth Zone questions in the five
+  subjects come up early in every round (tier two). A right answer promotes
+  them there too, through `finishQuiz`'s existing non-review promotion.
+
+**The pool** (`pcUnits`) is every live unit in the subject.
+
+- Excluded: own decks, the Bee and paper guides (their options are the
+  paper's, and several lean on a picture), plus `kind:'spell'` questions.
+- Included: the new `precomp:true` Pre-Comp Review units.
+
+**A renewal round** (`buildPrecompUnit(cid)`, `__precomp__`, 10 questions)
+fills in this order:
+
+1. up to 4 due on the Pre-Comp ladder
+2. up to 3 from the Growth Zone
+3. questions never seen here, dealt round-robin across lessons with the
+   least-renewed lesson first (`pcRoundRobin`)
+4. settling questions
+5. anything else
+
+It is interleaved by construction, and `pickRound` keeps that order
+(`if(u.pc)`). **The source lesson is named only after she answers**
+(`.pc-from`). Naming it first would do the half of the work the exam tests:
+recognising what a question is about.
+
+**The mock exam** (`__pcmock__`, 25 questions) samples every lesson
+round-robin, whatever has been renewed. Its log carries **`pcBreak`**, the
+right/total per source lesson. The results modal names the weakest four lessons
+under **"Where tomorrow goes"**, and the Pre-Comp screen shows the last mock.
+
+**`SCREENS.precomp`** shows:
+
+- the two exam days with countdowns
+- **Today's two subjects** (`pcPlan`): most back first, then least renewed,
+  then the nearer exam
+- one card per subject, wearing its colour, with:
+  - "N of M renewed" and a bar
+  - due, settling and Growth Zone counts
+  - a **renewal map**: one 22px square per lesson, filling as it renews. It is
+    display-only (too small to be a tap target), and the line under it names
+    the two least-renewed lessons.
+  - the Renewal round, Mock exam and Lessons buttons
+
+**Doors:**
+
+- a hero `cardButton` (`precompDoor`) on Today, above the daily three, and on
+  Study, under the perch
+- a "Pre-Comp has its own ladder" card in the Growth Zone, placed under the
+  review doors so the daily habit stays the first action (`test_batch6`'s
+  first-action check caught it at the top)
+
+The results modal and the check-in return to `precomp`. `modeLabel` names both
+modes.
+
+`tools/test_precomp.js` (27 assertions) seeds the whole library and pins the
+clock at 12/8. It pins:
+
+- the pool's exclusions
+- a 10-question round interleaving four or more lessons, with a Growth Zone
+  question in it
+- all three doors
+- the screen: five subjects, two days, the plan and the map, with 44px buttons
+  and no sideways scroll
+- the lesson named only after answering
+- a miss landing on the Pre-Comp ladder due tomorrow and NOT on the Growth Zone
+- nine renewals
+- the Growth Zone question promoted
+- the 1-2-3 ladder, and a renewed question falling back on a miss
+- the mock: 25 questions, spread, a breakdown that adds up, "Where tomorrow
+  goes", and the last mock shown
+- the doors gone on 12/17
+
+**Verified by dropping the `!u.pc` guard and watching the Growth Zone
+assertion fail.**
+
+**`PRECOMP.skip` scopes the pool to what each school review says is on the
+exam.** An entry ending in `*` is a prefix. A skipped lesson stays on its
+shelf; it only leaves the renewal pool and the mock.
+
+| Subject | Skipped | Why |
+|---|---|---|
+| `physics` | `unit-phys-dyn1-circle` | not on the blueprint |
+| `english` | Wordly Wise, the TKAM chapter companions, Plot Diagram, TKAM Background | the review has no vocabulary, no plot recall, and nothing of the novel past its narrator and the mad dog |
+| `algeo` | Topic 2, Topic 4, the Algebra 1 readiness review | the review's contents page marks Topic 2 "not assessed on PC" and does not list the others |
+
+Momentum and impulse stay in Physics, even though the blueprint omits them,
+because the study guide asks about them. Biology covers Units 1–7, so it skips
+nothing.
+
+**The content: four Pre-Comp Review shelves, one per subject.** All are live
+(no `status`), `prep:true`, `precomp:true` and `quarter:2`. Each practice test
+has `round` equal to its question count, so it is one sitting. Each subject was
+built by its own subagent with its own builder and test.
+
+| Subject | Units | Built from |
+|---|---|---|
+| Biology | `unit-bio-pc1..4`: Practice Tests 1–4 (Units 1–2; 3–5; 6–7; all mixed) | the 28-page free-response study guide, no key |
+| Physics | `unit-phys-pc-t1..t3`: Practice Tests 1–3, blueprint-weighted; `unit-phys-pc-guide`: Review Packet, `guide:true`, 47 questions with `paperNo` | the blueprint, objectives, study guide and the keyed review packet |
+| English | `unit-eng-pc1..3`: Literary Elements and Devices; Grammar; Reading, Writing and Figurative Language | the 9-page review and its key |
+| Algebra & Geometry II | `unit-pc-alg-1..3`: Practice Tests 1–3, the same 24-question topic mix | the enVision review packet's contents page and Study Guide 6 |
+
+- **Physics:** all 47 key letters re-derived and matched. Six items are missing
+  from the paper and skipped by `paperNo`. Item 53 prints three options for a
+  key of D; the fourth option was added.
+- **English:** the key has several errors, each taught on a card, graded
+  nowhere, and named in the `parentNote`:
+  - "The teachers (has/have)" is keyed "has".
+  - Two comma items miss commas.
+  - One misplaced-modifier item still dangles after the key's fix.
+  - One characterization true/false is keyed against the guide's own
+    definition.
+- **Algebra & Geometry II:**
+  - The app had **no geometry units** before these. Geometry 1-7/1-8, 7 and
+    8-1/8-2 are now covered only by these tests.
+  - The contents page says "A2 Topic 7", but the pages under it are an
+    Algebra 1 Topic 7 review (polynomial operations), so the tests cover both.
+  - Topic 8-1 (inverse trig) has no material in Drive yet.
+  - `hw73.pdf` added q20–q23 to Topic 7-3 (vertical shifts, reciprocal from
+    reciprocal) and moved its `libv` to 2.
+  - SG Test 1b is the paper already shipped as `unit-sgt1`.
+- **`SHEETS.algeo` was re-transcribed** from the Pre-Comp copy of the formula
+  sheet: all 26 rows numbered as printed, with h⊥ for perpendicular heights.
+  The earlier copy had shortened several rows.
+- **History has no Pre-Comp file in Drive.** Its renewal pool is the existing
+  History units.
+
+**Found on the way: paced releases could land inside Winter Break.**
+`releaseDates()` stopped searching for the next school day after 14 days, and
+Winter Break plus its weekends is 17, so a lesson paced across the break was
+released on New Year's Day. The guard is now 60 (Wayfinder v210 too).
+`test_bulkapprove.js` caught it once the calendar reached December.
+
 ### Pictures for the lesson, and study sets that ship live (v223 / Wayfinder v207–v209)
 
 Chris, 12/2: *"Can we make questions for self practice and study? No need to

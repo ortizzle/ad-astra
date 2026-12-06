@@ -4,7 +4,7 @@
   "unit-alg-t7-03": {
    "id": "unit-alg-t7-03",
    "type": "unit",
-   "updatedAt": 1796241309703,
+   "updatedAt": 1796589442383,
    "classId": "algeo",
    "quarter": 2,
    "title": "Topic 7 · 7-3 Graphing Sine and Cosine Functions",
@@ -41,7 +41,7 @@
     }
    ],
    "parentNote": {
-    "text": "The commonest slip is the period: 2π is DIVIDED by b, so a bigger b means a shorter period. Worth knowing because the textbook itself gets it backward once: Example 4B says that when |b| > 1 \"the period is increased\" — it is decreased (2π shrinks to 2 for y = 3 cos πx). Three more printing slips in the same lesson: Example 4A's heading reads \"5 sin2 ½x\" for 5 sin ½x; Example 6's whiteboard, which should show the equation for f, shows a complex-number exercise instead (the worked text implies something like f(x) = 4 sin(πx/4)); and the Concept Summary gives the frequency as b/2π where it should be |b|/2π. The midline card goes one step past the lesson's y = 0 midlines, because the tide exercise needs it.",
+    "text": "The commonest slip is the period: 2π is DIVIDED by b, so a bigger b means a shorter period. Worth knowing because the textbook itself gets it backward once: Example 4B says that when |b| > 1 \"the period is increased\" — it is decreased (2π shrinks to 2 for y = 3 cos πx). Three more printing slips in the same lesson: Example 4A's heading reads \"5 sin2 ½x\" for 5 sin ½x; Example 6's whiteboard, which should show the equation for f, shows a complex-number exercise instead (the worked text implies something like f(x) = 4 sin(πx/4)); and the Concept Summary gives the frequency as b/2π where it should be |b|/2π. The midline card goes one step past the lesson's y = 0 midlines, because the tide exercise needs it. Four questions were added on 12/6 because her 7.3 homework sheet sketches sinusoids with a vertical shift (y = a sin θ + k) and asks for one reciprocal ratio from another; the lesson's own questions covered neither.",
     "from": "added"
    },
    "nextUp": {
@@ -278,7 +278,7 @@
     {
      "id": "c5",
      "term": "Midline",
-     "def": "**The horizontal line halfway between the maximum and the minimum.**\n• For y = a sin bx and y = a cos bx it is y = 0, the x-axis.\n• In general it is (max + min) ÷ 2: a wave from 1 to 5 has midline y = 3 and amplitude 2.",
+     "def": "**The horizontal line halfway between the maximum and the minimum.**\n• For y = a sin bx and y = a cos bx it is y = 0, the x-axis.\n• In general it is (max + min) ÷ 2: a wave from 1 to 5 has midline y = 3 and amplitude 2.\n• Written as y = a sin bx + k, the shift k IS the midline: the wave runs from k − |a| to k + |a|.",
      "hint": "Average the highest and lowest values.",
      "from": "added",
      "graph": {
@@ -1287,9 +1287,128 @@
       "main": "**(0, 0), (π/4, −3), (π/2, 0), (3π/4, 3), (π, 0).** The negative a turns the usual zero-max-zero-min-zero into zero-min-zero-max-zero. The second list ignores the sign, the third uses a period of 4π (b turned upside down), and the fourth is a cosine pattern.",
       "tip": "For a < 0, the sine pattern starts by going down."
      }
+    },
+    {
+     "id": "q20",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the range of y = 5 cos x − 3?",
+     "opts": [
+      "−8 ≤ y ≤ 2",
+      "−5 ≤ y ≤ 5",
+      "−2 ≤ y ≤ 8",
+      "−3 ≤ y ≤ 5"
+     ],
+     "ans": 0,
+     "hint": "The midline is y = −3; the wave swings 5 above and 5 below it.",
+     "steps": [
+      "Midline y = −3, amplitude 5.",
+      "Top: −3 + 5 = 2. Bottom: −3 − 5 = −8.",
+      "Range −8 ≤ y ≤ 2."
+     ],
+     "ex": {
+      "main": "**−8 ≤ y ≤ 2.** −5 to 5 ignores the shift; −2 to 8 shifts up instead of down; −3 to 5 runs from the midline to the amplitude, mixing two different numbers.",
+      "tip": "Range = midline ± amplitude."
+     }
+    },
+    {
+     "id": "q21",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which equation matches the function graphed?",
+     "opts": [
+      "y = 3 sin x + 2",
+      "y = 2 sin x + 3",
+      "y = 2 cos x + 3",
+      "y = 5 sin x"
+     ],
+     "ans": 1,
+     "hint": "Midline from the middle of the swing, amplitude from the midline to a peak, sine or cosine from x = 0.",
+     "steps": [
+      "It runs from 1 to 5: midline y = 3.",
+      "Amplitude 5 − 3 = 2.",
+      "At x = 0 it sits on the midline and rises: a sine.",
+      "y = 2 sin x + 3."
+     ],
+     "ex": {
+      "main": "**y = 2 sin x + 3.** 3 sin x + 2 swaps the amplitude and the shift; a cosine would start at a peak; 5 sin x reads the highest value as the amplitude and loses the midline.",
+      "tip": "Midline first, then amplitude measured from it."
+     },
+     "graph": {
+      "w": [
+       -0.4,
+       6.683185307179587,
+       -0.6,
+       5.6
+      ],
+      "gx": 1.5707963267948966,
+      "gy": 1,
+      "series": [
+       {
+        "type": "trig",
+        "f": "sin",
+        "a": 2,
+        "b": 1,
+        "k": 3
+       }
+      ],
+      "xl": "x",
+      "yl": "y",
+      "xpi": true
+     }
+    },
+    {
+     "id": "q22",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Angle θ is in Quadrant I and cot θ = 8/15. What is sec θ?",
+     "opts": [
+      "15/17",
+      "8/17",
+      "17/8",
+      "17/15"
+     ],
+     "ans": 2,
+     "hint": "cot θ = adjacent/opposite. Draw the triangle and find the hypotenuse.",
+     "steps": [
+      "Adjacent 8, opposite 15.",
+      "Hypotenuse √(64 + 225) = 17.",
+      "cos θ = 8/17, so sec θ = 17/8."
+     ],
+     "ex": {
+      "main": "**17/8.** 8/17 is cos θ, one flip short; 15/17 is sin θ; 17/15 is csc θ.",
+      "tip": "sec is hypotenuse over adjacent."
+     }
+    },
+    {
+     "id": "q23",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the greatest value of y = ½ cos x − 4, and where does it first occur for x ≥ 0?",
+     "opts": [
+      "½, at x = 0",
+      "−3.5, at x = π",
+      "4.5, at x = 0",
+      "−3.5, at x = 0"
+     ],
+     "ans": 3,
+     "hint": "Cosine starts at its maximum; the maximum is midline + amplitude.",
+     "steps": [
+      "Midline y = −4, amplitude ½.",
+      "Greatest value −4 + ½ = −3.5.",
+      "cos x is largest at x = 0, so the maximum is at x = 0."
+     ],
+     "ex": {
+      "main": "**−3.5, at x = 0.** At x = π the cosine is at its MINIMUM, −4.5; 4.5 flips the sign of the shift; ½ is the amplitude with the shift forgotten.",
+      "tip": "A positive a cosine peaks at x = 0."
+     }
     }
    ],
-   "libv": 1
+   "libv": 2
   }
  }
 }

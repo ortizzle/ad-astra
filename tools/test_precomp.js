@@ -32,6 +32,25 @@ const PORT = process.argv[2] || 8420;
   ck('guides, own decks, the Bee and spelling stay out of the pool', seed.leaks===0 && seed.spell===0, seed);
   ck('Fresh start clears the Pre-Comp ladder', seed.types, seed.types);
 
+  /* Scope: what each school review says is NOT on its Pre-Comp stays out of
+     the pool, and the new Pre-Comp Review practice tests are in it. */
+  const scope = await p.evaluate(() => {
+    const ids = c => pcUnits(c).map(u => u.id);
+    const eng = ids('english'), alg = ids('algeo'), phy = ids('physics');
+    return {
+      engOut: !eng.some(i => /^unit-ww9-|^unit-tkam|^unit-eng-t1-(plot|tkam)$/.test(i)),
+      engIn: eng.includes('unit-eng-pc1') && eng.includes('unit-eng-gram-commas'),
+      algOut: !alg.some(i => /^unit-alg-t[24]-|^unit-a2r1$/.test(i)),
+      algIn: alg.includes('unit-pc-alg-1') && alg.includes('unit-alg-t3-01') && alg.includes('unit-alg-t7-03'),
+      phyOut: !phy.includes('unit-phys-dyn1-circle') && !phy.includes('unit-phys-pc-guide'),
+      phyIn: phy.includes('unit-phys-pc-t1') && phy.includes('unit-phys-dyn1-momentum'),
+      bioIn: ids('bio').includes('unit-bio-pc4'),
+      shelf: !!(DATA.records['unit-eng-gram-commas'] && units('english').some(u => u.id==='unit-ww9-01')) };
+  });
+  ck('each subject leaves out what its review says is not on Pre-Comp', scope.engOut && scope.algOut && scope.phyOut, scope);
+  ck('the Pre-Comp practice tests and the covered lessons are in the pool', scope.engIn && scope.algIn && scope.phyIn && scope.bioIn, scope);
+  ck('a skipped lesson is still on its shelf', scope.shelf, scope.shelf);
+
   /* A Growth Zone miss in Biology should come up early in a Biology round. */
   const round = await p.evaluate(() => {
     const qs = pcQuestions('bio');

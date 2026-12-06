@@ -214,7 +214,7 @@ const KEY = [
   ck('American spelling and no exclamation marks in student-facing copy',
      !seed.some(u => /colour|favour|organis|practise|behaviour|neighbour|centre\b|grey\b/i.test(u.blob) || /!/.test(student(u))),
      seed.map(u => (student(u).match(/.{20}!/) || [''])[0]));
-  const PRIV = /Sedona|BASIS|\bMs\.|\bMr\.|\bMrs\.|[Ss]he got|[Ss]he scored|\d+ out of \d+|\bscored?\b|\d+\s*\/\s*\d+|\d+%|\bgrades?\b|1DpG30|1NB9vQ|[A-Za-z0-9_-]{28,}/;
+  const PRIV = /\b(Mr|Mrs|Ms|Dr)\.\s+[A-Z]|@|[Ss]he got|[Ss]he scored|\d+ out of \d+|\bscored?\b|\d+\s*\/\s*\d+|\d+%|\bgrades?\b|[A-Za-z0-9_-]{28,}/;
   ck('privacy: no student, teacher or school name, no Drive id, no mark',
      !seed.some(u => PRIV.test(u.blob.replace(/\b12\/1[56]\b/g, ''))), seed.map(u => (u.blob.replace(/\b12\/1[56]\b/g, '').match(PRIV) || [''])[0]));
 

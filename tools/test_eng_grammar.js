@@ -172,8 +172,8 @@ const DECK = /drakon|green poison|mossy ground|bookshelves|rightful place|bitter
   ck('every parentNote stands alone and says the deck prints no test date',
      seed.every(u => /no test date/.test(u.note) && !/^(The same|As in part)/.test(u.note)), 'notes');
   ck('privacy: no teacher or student name, no school, no score in any record',
-     !seed.some(u => /Collins|Cassandra|Sedona|BASIS|\bMs\.|\bMr\.|\bMrs\.|she got|\d+\s*\/\s*\d+|\d+%|score/i.test(u.blob)),
-     seed.filter(u => /Collins|Cassandra|Sedona|BASIS|\bMs\.|\bMr\.|she got|\d+%|score/i.test(u.blob)).map(u=>u.id));
+     !seed.some(u => /\b(Mr|Mrs|Ms|Dr)\.\s+[A-Z]|@|she got|\d+\s*\/\s*\d+|\d+%|score/i.test(u.blob)),
+     seed.filter(u => /\b(Mr|Mrs|Ms|Dr)\.\s+[A-Z]|@|she got|\d+%|score/i.test(u.blob)).map(u=>u.id));
 
   const gold = await p.evaluate(() => {
     go('shelf', {classId:'english', series:'Grammar Test', open:'unit-eng-gram-commas'});

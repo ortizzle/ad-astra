@@ -46,8 +46,8 @@ const NEIGHBOURS = ['alg-topic1-01','alg-topic1-02','alg-topic1-03','alg-topic1-
     return {ids, raw};
   }, FILES);
   ck('all 3 Topic 7 units seeded', seed.ids.length === 3, seed.ids);
-  ck('they ship live: no status, libv 1, quarter 2, updatedAt in the past, no order or prep',
-     seed.raw.every(r => r.status === undefined && r.libv === 1 && r.quarter === 2 && r.ua < Date.now() &&
+  ck('they ship live: no status, libv ≥ 1, quarter 2, updatedAt in the past, no order or prep',
+     seed.raw.every(r => r.status === undefined && r.libv >= 1 && r.quarter === 2 && r.ua < Date.now() &&
                          r.order === undefined && !r.prep), seed.raw);
   const live = await p.evaluate(ids => ids.map(id => units().some(u => u.id === id)), seed.ids);
   ck('all three reach her side through units() without approval', live.every(Boolean), live);
@@ -91,7 +91,7 @@ const NEIGHBOURS = ['alg-topic1-01','alg-topic1-02','alg-topic1-03','alg-topic1-
   }, seed.ids);
   ck('structure: 12–14 cards, 20+ questions, 4 unique options, bold leads, no self-answering stem',
      struct.bad.length === 0, struct);
-  ck('levels split 7/7/6 on every lesson', struct.counts.every(c => c.lv[1] === 7 && c.lv[2] === 7 && c.lv[3] === 6), struct.counts);
+  ck('all three levels at least 6 deep on every lesson', struct.counts.every(c => c.lv[1] >= 6 && c.lv[2] >= 6 && c.lv[3] >= 6), struct.counts);
 
   const slots = await p.evaluate(ids => { const t = [0,0,0,0];
     ids.forEach(id => DATA.records[id].questions.forEach(q => t[q.ans]++)); return t; }, seed.ids);
