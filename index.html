@@ -1257,6 +1257,18 @@ nav{position:fixed;bottom:0;left:0;right:0;z-index:50;background:color-mix(in sr
 /* Hero moments: the thread card leads, modal titles get the display face. */
 .cardbtn.hero{border-left:4px solid var(--ac);background-image:linear-gradient(120deg,var(--ac-8),transparent 60%)}
 .cardbtn.hero .cb-t{font-size:22px}
+.pc-days .k small{display:block;color:var(--muted);font-weight:400;font-size:12.5px;margin-top:2px}
+.pc-subj .bar{margin:8px 0 6px}
+.card p.pc-line{margin:4px 0 8px;color:var(--muted);font-size:13px}
+.pcmap{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.pcpip{display:inline-block;width:22px;height:22px;border-radius:6px;
+  border:1.5px solid var(--pc-fg,var(--ac-fg));
+  background:color-mix(in srgb, var(--pc-fg,var(--ac-fg)) calc(var(--f,0) * 100%), transparent)}
+.pcpip.full{background:var(--pc-fg,var(--ac-fg))}
+.card p.pc-named{margin:6px 0 12px;font-size:13px;color:var(--text)}
+.pc-from{margin-top:6px}
+.pc-break{margin:12px 0 4px;text-align:left}
+.pc-bk{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
 .modal-box h3{font-family:'Fraunces',Georgia,serif;font-size:28px;letter-spacing:-.02em}
 /* The quiz round as a constellation — gold for right, dim-but-lit for a miss. */
 /* ---- The round bar ----
@@ -1768,7 +1780,7 @@ const Store = {
 const STUDENT = { grade:8 };
 /* Shown in Settings. Bump on every deploy, in step with sw.js CACHE_VERSION,
    as 'vNN · one-to-three words on what shipped'. */
-const APP_VERSION = 'v223 · Graphs and study sets';
+const APP_VERSION = 'v224 · Pre-Comp';
 const DEFAULT_ROSTER = { studentName:'', school:'', teachers:{}, backupUrl:'' };
 function roster(){ return { ...DEFAULT_ROSTER, ...(DATA.records['roster']||{}) }; }
 
@@ -2640,7 +2652,7 @@ function softDelete(id){ const r = DATA.records[id]; if(!r) return;
 const all = t => Object.values(DATA.records).filter(r=>r && !r.deleted && r.type===t);
 /* Everything that counts as "progress" — what Fresh start clears. Content
    (units), assessments, prefs and roster are deliberately not on this list. */
-const PROGRESS_TYPES = ['log','focus','miss','cleared','qstat','mood','ask','badge','affirm','selfcheck','teach','guidepass'];
+const PROGRESS_TYPES = ['log','focus','miss','cleared','qstat','mood','ask','badge','affirm','selfcheck','teach','guidepass','pcq'];
 /* Student-facing everywhere. A unit without a status predates the review gate
    and is treated as already approved. */
 /* Approving and RELEASING are two different acts (v182 / Wayfinder v163).
@@ -3831,6 +3843,8 @@ function modeLabel(l){
     if(l.unitId==='__review__')  return 'Growth Zone review';
     if(l.unitId==='__shuffle__') return 'Shuffle round';
     if(l.unitId==='__daily__')   return 'The daily three';
+    if(l.unitId==='__precomp__') return 'Pre-Comp renewal round';
+    if(l.unitId==='__pcmock__')  return 'Pre-Comp mock exam';
     return (l.timed ? 'Beat the clock' : 'Quiz') + (l.partial ? ' · stopped early' : '');
   }
   return 'Session';
@@ -5711,6 +5725,9 @@ SCREENS.today = function(root){
     dR.classList.add('hero');
     root.appendChild(dR);
   }
+  /* Pre-Comp, for its two weeks: the one door that outranks the daily three,
+     because for these ten days it IS the work. Gone after the last exam. */
+  { const pd = precompDoor(date); if(pd) root.appendChild(pd); }
   /* The daily three: one tiny fixed ritual, under the parked round and above
      everything else, because a habit needs a door that is always in the same
      place. Done, it turns into the day's three squares and stops asking. */
@@ -5924,6 +5941,7 @@ SCREENS.study = function(root){
       perch.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); dest(); } }); }
     root.appendChild(perch);
   }
+  { const pd = precompDoor(date); if(pd) root.appendChild(pd); }
 
   /* One small aim, hers. Set whenever, gone next Monday. Tracked by nothing
      except her own tap on Done — no penalty, no streak, appears nowhere else
@@ -8360,6 +8378,8 @@ const QUIZ_ITEM_MAX = 40;
 const BEAT_CLOCK_ROUND = 5;
 function pickRound(u, timed){
   if(u.id==='__review__') return shuffle(u.questions.map((_,i)=>i));
+  /* A Pre-Comp round is already chosen and interleaved by buildPrecompUnit. */
+  if(u.pc) return u.questions.map((_,i)=>i);
   /* A paper guide is a sequence, not a sample: every question, in the order
      it is printed, minus the ones she has already answered this pass. */
   if(u.guide){
@@ -8411,6 +8431,187 @@ function buildShuffleUnit(classId){
   if(!qs.length) return null;
   shuffleUnit = { id:'__shuffle__', classId, title:'Shuffle round', book:true, cards:[], questions:qs };
   return shuffleUnit;
+}
+
+/* ================= PRE-COMP (v224) =================
+   Chris, 12/6: "focused in the next 2 weeks intensely on pre-comp, which is
+   material from the previous months since the start of the grade... review all
+   the growth areas and start afresh, with pre-comp having its own growth and
+   renewal area, and additional support for making practice interesting and
+   meaningful."
+
+   Pre-Comp gets its OWN ladder, separate from the Growth Zone and started fresh:
+   `pcq` records, one per question, keyed exactly like a miss
+   (pcq_<unitId>_<qid>). The pool is every question in every live unit of the
+   five exam subjects since August, plus the Pre-Comp Review units themselves.
+   A question is RENEWED the first time she gets it right here; a miss here
+   puts it on a short ladder (PC_GAPS: back in 1, 2, 3 days) and it is renewed
+   after three right in a row. The gaps are short on purpose: the exam is ten
+   days out, and the Growth Zone's 21-day rung would land after it.
+
+   "Review all the growth areas": questions already on her Growth Zone in these
+   subjects come up here early (tier two of every round), and getting one right
+   here promotes it on the Growth Zone too, through finishQuiz's existing
+   promotion code. The Growth Zone itself is untouched. A miss in a Pre-Comp
+   round goes on the Pre-Comp ladder, NOT the Growth Zone, so she is never
+   working two queues for the same slip.
+
+   Everything shown on the Pre-Comp screen is derived from pcq records and the
+   units at render time, so nothing can drift between devices. */
+const PRECOMP = {
+  from: '2026-12-06',
+  days: [ { date:'2026-12-15', cids:['algeo','english'] },
+          { date:'2026-12-16', cids:['history','bio','physics'] } ] };
+const PC_GAPS = [1, 2, 3];
+const PC_ROUND = 10, PC_MOCK = 25;
+const pcCids = () => PRECOMP.days.flatMap(d => d.cids);
+const pcExamDate = cid => (PRECOMP.days.find(d => d.cids.includes(cid)) || {}).date || null;
+const pcLastDay = () => PRECOMP.days[PRECOMP.days.length-1].date;
+const pcActive = (date = AZ.today()) => date >= PRECOMP.from && date <= pcLastDay();
+let precompUnit = null;
+
+/* Every live lesson in the subject. Own decks, the Bee and paper guides are
+   left out: a guide's options are the paper's, in the paper's order, and
+   several lean on a picture she only has on paper. Spelling questions are
+   left out because an exam does not ask her to type. */
+function pcUnits(cid){
+  return units(cid).filter(u => u.classId===cid && !u.own && !u.bee && !u.guide && (u.questions||[]).length)
+    .sort((a,b) => (a.precomp?1:0)-(b.precomp?1:0) || (a.title||'').localeCompare(b.title||'', undefined, {numeric:true}));
+}
+function pcQuestions(cid){
+  const out = [];
+  pcUnits(cid).forEach(un => un.questions.forEach(q => {
+    if(q.kind==='spell') return;
+    out.push({ un, q, key: un.id+'_'+q.id });
+  }));
+  return out;
+}
+const pcRec = key => { const r = DATA.records['pcq_'+key]; return r && !r.deleted ? r : null; };
+const pcOwed = key => { const m = DATA.records['miss_'+key]; return !!(m && !m.deleted); };
+
+function pcStatus(cid, date = AZ.today()){
+  const qs = pcQuestions(cid);
+  let renewed = 0, due = 0, settling = 0, owed = 0;
+  const byUnit = new Map();
+  qs.forEach(x => {
+    const r = pcRec(x.key);
+    if(!byUnit.has(x.un.id)) byUnit.set(x.un.id, { u:x.un, n:0, r:0, seen:0 });
+    const b = byUnit.get(x.un.id);
+    b.n++;
+    if(r) b.seen++;
+    if(r && r.renewed){ renewed++; b.r++; }
+    else if(r){ if(r.due <= date) due++; else settling++; }
+    if(pcOwed(x.key) && !(r && r.renewed)) owed++;
+  });
+  return { total:qs.length, renewed, due, settling, owed, units:[...byUnit.values()] };
+}
+
+/* Fresh questions are dealt ROUND ROBIN across units, least-renewed unit
+   first, so a round is interleaved by construction. Deciding which unit a
+   question even belongs to is part of what the exam tests. */
+function pcRoundRobin(list, n, order){
+  const groups = new Map();
+  list.forEach(x => { if(!groups.has(x.un.id)) groups.set(x.un.id, []); groups.get(x.un.id).push(x); });
+  groups.forEach(g => g.sort((a,b) => a.rnd - b.rnd));
+  const ids = [...groups.keys()].sort(order || ((a,b) => 0));
+  const out = [];
+  let k = 0;
+  while(out.length < n && ids.some(id => groups.get(id).length)){
+    const g = groups.get(ids[k % ids.length]);
+    if(g.length) out.push(g.shift());
+    k++;
+  }
+  return out;
+}
+
+function buildPrecompUnit(cid, mode){
+  const mock = mode === 'mock';
+  const date = AZ.today();
+  const qs = pcQuestions(cid);
+  const cls = CLASS_BY_ID[cid];
+  if(!qs.length || !cls) return null;
+  qs.forEach(x => { x.r = pcRec(x.key); x.gz = pcOwed(x.key); x.rnd = Math.random(); });
+  const size = Math.min(mock ? PC_MOCK : PC_ROUND, qs.length);
+  let pick = [];
+  const take = (list, upTo) => { for(const x of list){ if(pick.length >= upTo) break; if(!pick.includes(x)) pick.push(x); } };
+  if(mock){
+    /* The mock samples the whole semester evenly, whatever she has renewed —
+       it is a check on where she stands, not a round of practice. */
+    pick = pcRoundRobin(qs, size, () => Math.random() - .5);
+  } else {
+    const st = pcStatus(cid, date);
+    const ratio = new Map(st.units.map(b => [b.u.id, b.n ? b.r / b.n : 1]));
+    const leastFirst = (a,b) => ratio.get(a) - ratio.get(b);
+    const notRenewed = x => !(x.r && x.r.renewed);
+    /* 1. back today on the Pre-Comp ladder; 2. already on her Growth Zone;
+       3. not yet seen here, interleaved; 4. settling, early; 5. anything. */
+    take(qs.filter(x => x.r && notRenewed(x) && x.r.due <= date).sort((a,b) => (a.r.box-b.r.box) || (a.rnd-b.rnd)), 4);
+    take(qs.filter(x => x.gz && notRenewed(x)).sort((a,b) => a.rnd - b.rnd), Math.min(size, pick.length + 3));
+    take(pcRoundRobin(qs.filter(x => !x.r && !pick.includes(x)), size - pick.length, leastFirst), size);
+    take(qs.filter(x => x.r && notRenewed(x)).sort((a,b) => (a.r.due||'').localeCompare(b.r.due||'')), size);
+    take(qs.slice().sort((a,b) => a.rnd - b.rnd), size);
+  }
+  precompUnit = {
+    id: mock ? '__pcmock__' : '__precomp__', classId: cid, pc: true, book: true, cards: [],
+    title: `${cls.short||cls.name} · Pre-Comp ${mock ? 'mock exam' : 'renewal round'}`,
+    round: pick.length,
+    questions: shuffle(pick).map(x => ({ ...x.q, id: x.un.id+'~'+x.q.id,
+      _srcUnit: x.un.id, _srcClass: cid, _srcQid: x.q.id, _pcFrom: x.un.title })) };
+  return precompUnit;
+}
+function startPrecomp(cid, mode){
+  if(!buildPrecompUnit(cid, mode)){ toast('Nothing to practise in that subject yet'); return; }
+  go('quiz', { unitId: precompUnit.id, classId: cid });
+}
+
+/* Called from answer() for every Pre-Comp question, so the ladder survives
+   the app being closed mid-round. */
+function pcCredit(unitId, classId, qid, right, chose){
+  const key = unitId+'_'+qid, prev = pcRec(key), today = AZ.today();
+  let box, renewed, due = null;
+  if(right){
+    if(!prev || prev.renewed){ renewed = true; box = PC_GAPS.length; }
+    else {
+      box = (prev.box ?? 0) + 1;
+      renewed = box >= PC_GAPS.length;
+      if(!renewed) due = AZ.shift(today, PC_GAPS[box]);
+    }
+  } else { box = 0; renewed = false; due = AZ.shift(today, PC_GAPS[0]); }
+  put({ id:'pcq_'+key, type:'pcq', unitId, classId, qid, box, renewed, due, last:today,
+        on: prev?.on || today,
+        right: (prev?.right||0) + (right?1:0), wrong: (prev?.wrong||0) + (right?0:1),
+        chose: right ? (prev?.chose ?? null) : chose });
+}
+
+/* Today's two subjects: whatever has the most back today, then the least
+   renewed, then the nearer exam. Two a day keeps every subject coming round
+   every two or three days across ten days. */
+function pcPlan(date = AZ.today()){
+  return pcCids().filter(cid => CLASS_BY_ID[cid] && pcQuestions(cid).length)
+    .map(cid => { const s = pcStatus(cid, date);
+      return { cid, s, frac: s.total ? s.renewed/s.total : 1, exam: pcExamDate(cid) }; })
+    .sort((a,b) => (b.s.due + b.s.owed > 0) - (a.s.due + a.s.owed > 0) || a.frac - b.frac || (a.exam||'').localeCompare(b.exam||''))
+    .slice(0, 2);
+}
+function pcLastMock(cid){
+  return logs().filter(l => l.unitId==='__pcmock__' && l.classId===cid && !l.partial)
+    .sort((a,b) => (b.at||0) - (a.at||0))[0] || null;
+}
+/* The door on Today and Study. */
+function precompDoor(date = AZ.today()){
+  if(!pcActive(date)) return null;
+  const plan = pcPlan(date);
+  if(!plan.length) return null;
+  const next = PRECOMP.days.find(d => d.date >= date);
+  const n = next ? AZ.daysBetween(date, next.date) : 0;
+  const tot = pcCids().reduce((a,cid) => { const s = pcStatus(cid, date); a.r += s.renewed; a.t += s.total; return a; }, {r:0, t:0});
+  const names = plan.map(p => CLASS_BY_ID[p.cid].short || CLASS_BY_ID[p.cid].name).join(' and ');
+  const b = cardButton(`Pre-Comp · today, ${names}`,
+    `${tot.r} of ${tot.t} questions renewed since August`,
+    () => go('precomp'),
+    n === 0 ? 'Pre-Comp today' : n === 1 ? 'Pre-Comp tomorrow' : `Pre-Comp in ${n} days`);
+  b.classList.add('hero', 'pcdoor');
+  return b;
 }
 
 /* ================= JUNIOR JEOPARDY ================= */
@@ -9398,7 +9599,8 @@ const unitFor = id => id==='__review__' ? reviewUnit
   : id==='__daily__' ? dailyUnit
   : id==='__shuffle__' ? shuffleUnit
   : id==='__rescue__' ? rescueUnit
-  : id==='__ladder__' ? ladderUnit : DATA.records[id];
+  : id==='__ladder__' ? ladderUnit
+  : (id==='__precomp__' || id==='__pcmock__') ? precompUnit : DATA.records[id];
 
 SCREENS.quiz = function(root){
   const u = unitFor(ctx.unitId);
@@ -9495,6 +9697,10 @@ SCREENS.quiz = function(root){
     }
   } else {
     head.appendChild(el('div','eyebrow',`${u.title} · Level ${q.lv||1}`));
+    /* Where a Pre-Comp question came from is said AFTER she answers: naming
+       the lesson first would do the half of the work the exam tests, which is
+       recognising what a question is about. */
+    if(u.pc && q._pcFrom && quizState.answered!==null) head.appendChild(el('div','hintline pc-from', 'From ' + q._pcFrom));
     const r = el('div','row');
     r.appendChild(el('span','k',`Question ${quizState.i+1} of ${quizState.order.length}`));
     r.appendChild(el('span','v',`${quizState.correct} correct`));
@@ -9916,7 +10122,10 @@ function answer(u,q,idx){
                  /* A rescue variant is practice on a question ALREADY on the
                     ladder, and a review/shuffle miss is demoted by finishQuiz —
                     neither writes a new miss here. Attempts count either way. */
-                 miss: !right && !q._rescue && !src });
+                 miss: !right && !q._rescue && !src && !u.pc });
+  /* A Pre-Comp miss lands on the Pre-Comp ladder instead of the Growth Zone,
+     so the same slip is never on two queues. */
+  if(u.pc) pcCredit(unitId, classId, qid, right, choseTxt);
   /* Working the guide in the app saves her place after every question, so
      closing it mid-pass costs nothing. */
   if(u.guide) guideSet(u.id, q.id, idx);
@@ -10062,7 +10271,18 @@ function finishQuiz(u, partial){
   const hintsUsed = quizState.hints, pre = quizState.pre;
   const lid = quizState.logId || uid('log');
   quizState.logId = lid;
-  const log = put({ id:lid, type:'log', mode:'quiz', classId:ctx.classId, unitId:u.id,
+  /* A Pre-Comp mock exam keeps a lesson-by-lesson breakdown, which is the
+     useful half of a mock: not the total, but where tomorrow's time goes. */
+  const pcBreak = u.id==='__pcmock__' ? (()=>{
+    const m = {};
+    u.questions.forEach(q=>{
+      if(!quizState.seen.includes(q.id)) return;
+      const b = m[q._srcUnit] = m[q._srcUnit] || { unitId:q._srcUnit, r:0, t:0 };
+      b.t++; if(!quizState.missed.includes(q.id)) b.r++;
+    });
+    return Object.values(m);
+  })() : null;
+  const log = put({ id:lid, type:'log', mode:'quiz', classId:ctx.classId, unitId:u.id, ...(pcBreak ? {pcBreak} : {}),
     date:AZ.today(), at:Date.now(), correct:quizState.correct, total, seconds:secs, xp,
     hints:hintsUsed, timed:wasTimed, speedBonus:speed, partial:!!partial,
     items:(quizState.items||[]).slice(0, QUIZ_ITEM_MAX),
@@ -10150,13 +10370,15 @@ function finishQuiz(u, partial){
     + calib + (missed
         ? (u.id==='__review__'
             ? `\n\n${missed} still needs another look — ${missed>1?'they go':'it goes'} back to the start of the ladder.`
+            : u.pc
+            ? `\n\n${missed} went onto your Pre-Comp ladder. ${missed>1?'They come':'It comes'} back tomorrow.`
             : `\n\n${missed} question${missed>1?'s':''} went to your Growth Zone.`)
         : (u.id==='__review__' ? '\n\nEvery one of those moved further out. That is the list shrinking.' : ''))
     + roundsLine;
 
   quizState = null; ctx._pre = null;
   const clsId = ctx.classId;
-  const wasReview = u.id==='__review__', wasDaily = u.id==='__daily__';
+  const wasReview = u.id==='__review__', wasDaily = u.id==='__daily__', wasPC = !!u.pc;
   showModal({ title:"That's the whole round", message:msg,
     confirmText:'How did that feel?', cancelText:null,
     build:(box)=>{
@@ -10184,6 +10406,15 @@ function finishQuiz(u, partial){
         box.appendChild(dailySquares(true));
         box.appendChild(dailyShareButton(true));
       }
+      /* The mock names the lessons that cost the most, weakest first. */
+      if(pcBreak){
+        const weak = pcBreak.filter(b => b.r < b.t).sort((a,b) => a.r/a.t - b.r/b.t).slice(0, 4);
+        const w = el('div','pc-break');
+        w.appendChild(el('div','eyebrow', weak.length ? 'Where tomorrow goes' : 'Nothing missed'));
+        weak.forEach(b => { const un = DATA.records[b.unitId];
+          w.appendChild(el('div','pc-bk', `${un ? lessonLabel(un) : 'A lesson'} · ${b.r} of ${b.t}`)); });
+        box.appendChild(w);
+      }
       /* The companion turns up when a quiz ends — a natural seam, never an
          interruption. Same steady creature whatever the score. */
       const comp = companionOf();
@@ -10191,13 +10422,13 @@ function finishQuiz(u, partial){
       const pool = companionPool(pct>=80 ? 'cheer' : 'steady', comp);
       box.appendChild(companionSays(pool[logs().length % pool.length], comp));
     },
-    onConfirm:()=>go('postmood',{logId:log.id, classId:clsId, unitId:u.id, missed, back: wasReview?'growth': wasDaily?'today':null}) });
+    onConfirm:()=>go('postmood',{logId:log.id, classId:clsId, unitId:u.id, missed, back: wasReview?'growth': wasDaily?'today': wasPC?'precomp':null}) });
   /* The modal opens over the subject page, not the specific lesson (Chris,
      v154): after a quiz she lands back where she can see everything else
      there is to study in that subject, not just the one lesson she was in.
      Review rounds still return to the Growth Zone and the daily three to
      Today — those are their own destinations. */
-  if(wasReview) go('growth',{classId:clsId}); else if(wasDaily) go('today'); else go('unit',{classId:clsId});
+  if(wasReview) go('growth',{classId:clsId}); else if(wasDaily) go('today'); else if(wasPC) go('precomp'); else go('unit',{classId:clsId});
 }
 
 /* Teach it back is gone (Chris, 2026-09: "remove the 'teach' question at the
@@ -10419,6 +10650,12 @@ let gzOpen = {};
 
 SCREENS.growth = function(root){
   root.appendChild(headline('Growth Zone','Every question you missed comes back — a day later, then two, then four, then eight, then three weeks. Survive all five and it has stopped being a weak spot.'));
+  /* Pre-Comp keeps its own ladder for these two weeks; say where it is —
+     under the review doors, never above them, so the daily habit stays the
+     first thing on this screen. */
+  const pcNote = () => { if(pcActive()) root.appendChild(cardButton('Pre-Comp has its own ladder',
+      'Misses from Pre-Comp rounds go there, on a shorter clock, so they are back before the exams.',
+      () => go('precomp'), 'Until ' + AZ.short(pcLastDay()))); };
   const ms = all('miss');
   if(!ms.length){
     const e = el('div','empty');
@@ -10432,6 +10669,7 @@ SCREENS.growth = function(root){
       w.appendChild(el('p',null,'Questions that came back five times over three weeks and you got every one.'));
       root.appendChild(w);
     }
+    pcNote();
     return;
   }
 
@@ -10553,6 +10791,7 @@ SCREENS.growth = function(root){
   }
   c.appendChild(el('p',null,'Get one right and it goes quiet for longer; miss it and it starts over.'));
   root.appendChild(c);
+  pcNote();
 
   /* ---- The list, folded. ----
      A row is the question and its ladder bar; the answer, what she chose and
@@ -10615,6 +10854,106 @@ SCREENS.growth = function(root){
     w.appendChild(el('p',null,'Each of these came back five times over three weeks and you got every one. They have left this list.'));
     root.appendChild(w);
   }
+};
+
+/* ---- Pre-Comp: the renewal area. See PRECOMP above for the rules. ---- */
+SCREENS.precomp = function(root){
+  const date = AZ.today();
+  root.appendChild(headline('Pre-Comp',
+    'Everything since August, one round at a time. Get a question right here and it is renewed. Miss it and it comes back tomorrow, then in two days, then in three. Three right in a row and it is renewed too.'));
+
+  /* The two exam days, said plainly. */
+  const cd = el('div','card pc-days');
+  PRECOMP.days.forEach(d => {
+    const n = AZ.daysBetween(date, d.date);
+    const r = el('div','row');
+    const k = el('span','k');
+    k.appendChild(document.createTextNode(AZ.pretty(d.date)));
+    k.appendChild(el('small', null, d.cids.map(c => CLASS_BY_ID[c] ? CLASS_BY_ID[c].name : c).join(' · ')));
+    r.appendChild(k);
+    r.appendChild(el('span','v', n > 1 ? `in ${n} days` : n === 1 ? 'tomorrow' : n === 0 ? 'today' : 'done'));
+    cd.appendChild(r);
+  });
+  root.appendChild(cd);
+
+  /* Today's two. */
+  const plan = pcPlan(date);
+  if(plan.length && pcActive(date)){
+    const t = el('div','card ac');
+    t.appendChild(el('div','eyebrow','Today'));
+    t.appendChild(el('h2', null, plan.map(p => CLASS_BY_ID[p.cid].name).join(' and ')));
+    t.appendChild(el('p', null, 'One renewal round in each, about ten minutes apiece. Mixing subjects is harder than sticking to one, and that difficulty is exactly what makes it stick.'));
+    plan.forEach((p, i) => {
+      const cl = CLASS_BY_ID[p.cid];
+      const b = el('button', 'btn ' + (i === 0 ? 'btn-primary' : 'btn-secondary'), `${cl.icon} ${cl.short||cl.name} renewal round`);
+      b.addEventListener('click', () => startPrecomp(p.cid, 'round'));
+      t.appendChild(b);
+    });
+    root.appendChild(t);
+  }
+
+  root.appendChild(divider('Every subject'));
+  pcCids().forEach(cid => {
+    const cl = CLASS_BY_ID[cid];
+    if(!cl) return;
+    const s = pcStatus(cid, date);
+    const c = el('div', 'card subj-a pc-subj');
+    c.style.setProperty('--pc', classColor(cl));
+    const ex = pcExamDate(cid);
+    c.appendChild(el('div', 'eyebrow', `${cl.icon} ${cl.name} · ${AZ.short(ex)}`));
+    if(!s.total){
+      c.appendChild(el('p', null, 'No lessons in this subject yet, so there is nothing to renew here.'));
+      root.appendChild(c); return;
+    }
+    c.appendChild(el('h2', null, `${s.renewed} of ${s.total} renewed`));
+    const bar = el('div','bar'), fi = el('i');
+    fi.style.width = (s.total ? s.renewed / s.total * 100 : 0) + '%';
+    bar.appendChild(fi); c.appendChild(bar);
+    const bits = [];
+    if(s.due) bits.push(`${s.due} back today`);
+    if(s.settling) bits.push(`${s.settling} settling`);
+    if(s.owed) bits.push(`${s.owed} from your Growth Zone`);
+    if(bits.length) c.appendChild(el('p', 'pc-line', bits.join(' · ')));
+
+    /* The renewal map: one square per lesson since August, filling as its
+       questions are renewed. */
+    const map = el('div', 'pcmap');
+    map.setAttribute('role','img');
+    map.setAttribute('aria-label', `Renewal by lesson: ${s.units.filter(b=>b.r>=b.n).length} of ${s.units.length} lessons fully renewed`);
+    const named = el('p', 'pc-named');
+    s.units.forEach(b => {
+      const f = b.n ? b.r / b.n : 0;
+      /* Display only: a 22px square is too small to be a tap target, and the
+         line under the map already names where to look. */
+      const pip = el('span', 'pcpip' + (f >= 1 ? ' full' : b.seen ? ' some' : ''));
+      pip.style.setProperty('--f', String(Math.round(f * 100) / 100));
+      pip.title = `${lessonLabel(b.u)}: ${b.r} of ${b.n} renewed`;
+      map.appendChild(pip);
+    });
+    c.appendChild(map);
+    /* Name the two lessons least renewed, so the map says where to look. */
+    const weak = s.units.filter(b => b.r < b.n).sort((a,b) => a.r/a.n - b.r/b.n).slice(0, 2);
+    named.textContent = weak.length ? 'Least renewed: ' + weak.map(b => lessonLabel(b.u)).join(' · ') : 'Every lesson renewed.';
+    c.appendChild(named);
+
+    const last = pcLastMock(cid);
+    if(last) c.appendChild(el('p', 'pc-line', `Last mock exam: ${last.correct} of ${last.total} · ${AZ.short(last.date)}`));
+
+    const rb = el('button', 'btn btn-primary', 'Renewal round · 10 questions');
+    rb.addEventListener('click', () => startPrecomp(cid, 'round'));
+    c.appendChild(rb);
+    const row = el('div', 'btn-row');
+    const mb = el('button', 'btn btn-ghost', `Mock exam · ${Math.min(PC_MOCK, s.total)}`);
+    mb.addEventListener('click', () => startPrecomp(cid, 'mock'));
+    const sb = el('button', 'btn btn-ghost', 'Lessons');
+    sb.addEventListener('click', () => go('unit', { classId: cid }));
+    row.appendChild(mb); row.appendChild(sb);
+    c.appendChild(row);
+    root.appendChild(c);
+  });
+
+  const note = el('p', 'hintline', 'Your Growth Zone keeps running alongside this. Questions already on it in these five subjects come up here early, and getting one right here moves it along there too.');
+  root.appendChild(note);
 };
 
 /* ---- Grown-up correction tool: take a question OFF the review ladder ----
