@@ -1,0 +1,139 @@
+{
+ "nm": "Formula sheet",
+ "title": "Geometric Formulae, Exponent Rules, and Field Properties",
+ "note": "Transcribed from the class Pre-Comp formula sheet (Formula Sheet.pdf, a one-page scan), numbered 1 to 26 as printed. h⊥ means the perpendicular height; A_B and P_B are the area and perimeter of the base.",
+ "sections": [
+  {
+   "h": "2-Dimensional Shapes",
+   "rows": [
+    [
+     "1) Perimeter of a circle",
+     "P = πd = 2πr"
+    ],
+    [
+     "2) Area of a circle",
+     "A = πr²"
+    ],
+    [
+     "3) Perimeter of a polygon",
+     "P = sum of lengths of all sides"
+    ],
+    [
+     "4) Parallelogram · rhombus · rectangle · square",
+     "A = bh⊥"
+    ],
+    [
+     "5) Triangle",
+     "A = ½bh⊥"
+    ],
+    [
+     "6) Trapezoid",
+     "A = ½(b₁ + b₂)h⊥  or  ((b₁ + b₂)/2)h⊥"
+    ]
+   ]
+  },
+  {
+   "h": "Geometric Solids (3-Dimensional Shapes)",
+   "rows": [
+    [
+     "7) Right solid (cylinder), surface area",
+     "S.A. = 2A_B + L.S.A. = 2A_B + P_B·h⊥  (cylinders, cubes, prisms, any right solid)"
+    ],
+    [
+     "8) Right or oblique solid (cylinder), volume",
+     "V = A_B·h⊥"
+    ],
+    [
+     "9) Right solid (cylinder), lateral surface area",
+     "L.S.A. = P_B·h⊥"
+    ],
+    [
+     "10) Cone, surface area",
+     "S.A. = A_B + L.S.A.  (= πr² + πrl for a right circular cone)"
+    ],
+    [
+     "11) Right or oblique cone, volume",
+     "V = ⅓A_B·h⊥  (= ⅓πr²h⊥ for a circular cone)"
+    ],
+    [
+     "12) Pyramid, surface area",
+     "S.A. = A_B + L.S.A. = sum of areas of all sides"
+    ],
+    [
+     "13) Right or oblique pyramid, volume",
+     "V = ⅓A_B·h⊥"
+    ],
+    [
+     "14) Sphere, surface area",
+     "S.A. = 4πr²"
+    ],
+    [
+     "15) Sphere, volume",
+     "V = 4⁄3 πr³"
+    ]
+   ]
+  },
+  {
+   "h": "Exponent Rules",
+   "rows": [
+    [
+     "16) Product Rule",
+     "xᵃ · xᵇ = xᵃ⁺ᵇ"
+    ],
+    [
+     "17) Quotient Rule",
+     "xᵃ / xᵇ = xᵃ⁻ᵇ"
+    ],
+    [
+     "18) Power Rule",
+     "(xᵃ)ᵇ = xᵃᵇ"
+    ],
+    [
+     "19) Negative Exponent Rule",
+     "x⁻ⁿ = 1/xⁿ ;  1/x⁻ⁿ = xⁿ"
+    ],
+    [
+     "20) Zero Exponent Rule",
+     "x⁰ = 1"
+    ],
+    [
+     "21) Exponent Identity Rule",
+     "x¹ = x"
+    ]
+   ]
+  },
+  {
+   "h": "Field Properties (Properties of the Set of Real Numbers)",
+   "rows": [
+    [
+     "22) Identity (additive / multiplicative)",
+     "x + 0 = x ;  x · 1 = x"
+    ],
+    [
+     "23) Inverse (additive / multiplicative)",
+     "x + (−x) = 0 ;  x · (1/x) = 1"
+    ],
+    [
+     "24) Associative (addition / multiplication)",
+     "a + (b + c) = (a + b) + c ;  (a · b) · c = a · (b · c)"
+    ],
+    [
+     "25) Commutative (addition / multiplication)",
+     "a + b = b + a ;  a · b = b · a"
+    ],
+    [
+     "26) Distributive",
+     "a(b + c) = ab + ac"
+    ]
+   ]
+  }
+ ],
+ "differences_from_current_SHEETS_algeo": [
+  "Trapezoid: the sheet also prints the form ((b1 + b2)/2)h.",
+  "Heights are marked perpendicular (h⊥) throughout.",
+  "Cone and pyramid volume rows say right OR oblique; cone S.A. is A_B + L.S.A. with πr² + πrl for a right circular cone.",
+  "Negative exponent row also gives 1/x⁻ⁿ = xⁿ.",
+  "Associative row includes the multiplication form (a·b)·c = a·(b·c), which the app omits.",
+  "Perimeter of a circle is printed as P = πd = 2πr (the app labels it Circumference, C = 2πr)."
+ ]
+}

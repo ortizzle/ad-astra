@@ -424,12 +424,12 @@ q(Q, 1, 'What is 225° in radians?',
 Q[-1]['steps'].append('Check: 5π/4 is π plus a quarter of π, so 180° + 45° = 225°.')
 
 # Q16 exact value (A2 7-2)
-trig('−√3/2', ['√3/2', '−1/2', '1/2'], sp.cos(5 * pi / 6))
+trig('−√3/2', ['√3/2', '−1/2', '−√2/2'], sp.cos(5 * pi / 6))
 q(Q, 1, 'What is the exact value of cos(5π/6)?',
-  ['−√3/2', '√3/2', '−1/2', '1/2'], 0,
+  ['−√3/2', '√3/2', '−1/2', '−√2/2'], 0,
   'Reference angle first, then the sign from the quadrant.',
   ['5π/6 is in Quadrant II.', 'Its reference angle is π − 5π/6 = π/6.', 'cos(π/6) = √3/2, and cosine is negative in Quadrant II.', 'cos(5π/6) = −√3/2.'],
-  '**−√3/2.** √3/2 forgets the Quadrant II sign; −1/2 is the value of sine\'s size at π/6, mixing up sine and cosine; 1/2 makes both mistakes.',
+  '**−√3/2.** √3/2 forgets the Quadrant II sign; −1/2 uses the sine of π/6, mixing up sine and cosine; −√2/2 belongs to a π/4 reference angle.',
   'Size from the reference angle, sign from the quadrant.')
 
 # Q17 amplitude, period, midline with a vertical shift (A2 7-3, her 7-3 homework's shape)
@@ -965,3 +965,391 @@ build('ad-astra', C, Q, 'unit-pc-alg-2', 'Pre-Comp Review · Practice Test 2', '
       ('One sitting, untimed; then read the walkthrough on every miss.', 45),
       'content/pc-math-2.json', SRC, SOURCE, offset_hours=3)
 finish('content/pc-math-2.json', 24)
+
+# ======================================================================= TEST 3
+C, Q = [], []
+
+# ---- recap cards: Algebra 2 Topic 3 (polynomials), Topic 7 (trig) and Topic 8-1
+card(C, 'End behavior',
+     "**The leading term alone decides where the ends of a polynomial graph point.**"
+     "\n• Even degree: both ends the same way. Odd degree: opposite ways."
+     "\n• Positive leading coefficient: the right end rises.",
+     hint='Degree picks same or opposite; the sign picks up or down on the right.')
+C[-1]['graph'] = table('Where the ends point', ['', 'Leading coefficient +', 'Leading coefficient −'],
+                       [['Even degree', 'up, up', 'down, down'], ['Odd degree', 'down, up', 'up, down']],
+                       note='Read each pair left end, right end.')
+
+card(C, 'Zeros and multiplicity',
+     "**A zero of odd multiplicity crosses the x-axis; a zero of even multiplicity touches it and turns.**"
+     "\n• (x − 2)² gives a double zero at 2: the graph bounces there."
+     "\n• A degree-n polynomial has at most n − 1 turning points.",
+     hint='Odd crosses, even bounces.')
+C[-1]['graph'] = {'w': [-3, 3, -3, 5], 'square': True, 'gx': 1, 'gy': 1,
+                  'series': [{'type': 'poly', 'c': [1, 1, -1, -1]}],
+                  'pts': [{'x': -1, 'y': 0, 'label': 'touches: (x + 1)²', 'pos': 'nw'}, {'x': 1, 'y': 0, 'label': 'crosses', 'pos': 'se'}]}
+assert sp.expand((x + 1) ** 2 * (x - 1)) == x ** 3 + x ** 2 - x - 1
+
+card(C, 'Adding and multiplying polynomials',
+     "**Add or subtract by combining like terms; multiply by distributing every term to every term.**"
+     "\n• Subtracting: change the sign of EVERY term in the second polynomial."
+     "\n• Polynomials are closed under addition, subtraction and multiplication.",
+     hint='Every term times every term.')
+
+card(C, 'Special products',
+     "**(a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², (a + b)(a − b) = a² − b².**"
+     "\n• Forgetting the middle 2ab is the commonest slip."
+     "\n• The difference of squares has no middle term at all.",
+     hint='Square, double the product, square.')
+
+card(C, 'Sum and difference of cubes',
+     "**a³ + b³ = (a + b)(a² − ab + b²) and a³ − b³ = (a − b)(a² + ab + b²).**"
+     "\n• SOAP: Same sign, Opposite sign, Always Positive."
+     "\n• 64x³ − 1 = (4x − 1)(16x² + 4x + 1).",
+     hint='SOAP.')
+assert sp.expand((4 * x - 1) * (16 * x ** 2 + 4 * x + 1)) == 64 * x ** 3 - 1
+
+card(C, 'Binomial Theorem',
+     "**(a + b)ⁿ expands with the coefficients from row n of Pascal\'s Triangle, a\'s powers falling and b\'s rising.**"
+     "\n• Row 4: 1, 4, 6, 4, 1. Row 5: 1, 5, 10, 10, 5, 1."
+     "\n• Raise every part of a term, including its sign and its number.",
+     hint='Pascal for the numbers, powers that add to n.')
+
+card(C, 'Synthetic division',
+     "**Divide by x − c using only coefficients: bring down, multiply by c, add, repeat.**"
+     "\n• Write a 0 for every missing power."
+     "\n• Dividing by x + 3 uses c = −3.",
+     hint='Bring down, multiply, add.')
+
+card(C, 'Remainder and Factor Theorems',
+     "**Dividing f(x) by x − c leaves remainder f(c); x − c is a factor exactly when f(c) = 0.**"
+     "\n• So evaluating is a shortcut for dividing."
+     "\n• A zero at c and a factor x − c are the same fact.",
+     hint='Remainder = f(c).')
+
+card(C, 'Rational Root Theorem',
+     "**Every rational root has the form ± (factor of the constant) ÷ (factor of the leading coefficient).**"
+     "\n• It lists candidates; test them with synthetic division."
+     "\n• Once one root is found, factor the smaller quotient.",
+     hint='Constant over leading.')
+
+card(C, 'Conjugate roots and the Fundamental Theorem',
+     "**A degree-n polynomial has exactly n roots counting multiplicity; with rational coefficients, a + √b and a + bi come with their conjugates.**"
+     "\n• If 3 − √2 is a root, so is 3 + √2. If 5i is a root, so is −5i."
+     "\n• Complex roots of real polynomials always pair up.",
+     hint='Radicals and i come in pairs.')
+
+card(C, 'Transformations of polynomials',
+     "**g(x) = a·f(x − h) + k stretches, flips and shifts a polynomial exactly as it does any function.**"
+     "\n• Even function: f(−x) = f(x), symmetric about the y-axis."
+     "\n• Odd function: f(−x) = −f(x), symmetric about the origin.",
+     hint='Same a, h, k rules as Topic 1.')
+
+card(C, 'Reciprocal trig functions',
+     "**csc θ = 1/sin θ, sec θ = 1/cos θ, cot θ = 1/tan θ.**"
+     "\n• Given one ratio in Quadrant I, draw the right triangle, find the third side, then read any ratio."
+     "\n• csc θ = 13/5 means sin θ = 5/13, so the triangle is 5-12-13.",
+     hint='Flip the one it pairs with: sec with cos, csc with sin.')
+
+card(C, 'Sinusoids with a vertical shift',
+     "**y = a sin bx + k: amplitude |a|, period 2π/|b|, midline y = k, range k − |a| to k + |a|.**"
+     "\n• The shift k moves the midline; the amplitude is measured from it."
+     "\n• y = 3 sin x + 1 runs from −2 to 4.",
+     eq='y = a sin bx + k', hint='Midline first, then swing |a| above and below it.')
+_c = {'f': 'sin', 'a': 3, 'k': 1}
+T.on_curve(_c, PI / 2, 4); T.on_curve(_c, 3 * PI / 2, -2)
+C[-1]['graph'] = T.tg([_c], [-0.3, 2 * PI + 0.3, -2.6, 4.6], gy=1, lx=PI,
+                      pts=[{'x': round(PI / 2, 4), 'y': 4, 'label': 'max 4', 'pos': 'ne'},
+                           {'x': round(3 * PI / 2, 4), 'y': -2, 'label': 'min −2', 'pos': 'se'}])
+
+card(C, 'Inverse trig functions',
+     "**sin⁻¹ and tan⁻¹ return angles from −π/2 to π/2; cos⁻¹ returns angles from 0 to π.**"
+     "\n• The range is restricted so that each input gives exactly one angle."
+     "\n• cos⁻¹(−1/2) = 2π/3, not −π/3.",
+     hint='One answer each, from a fixed range.')
+assert sp.acos(-sp.Rational(1, 2)) == 2 * pi / 3
+
+card(C, 'Solving trig equations',
+     "**Isolate the trig function, use the inverse for one angle, then use the unit circle for every other angle in the interval.**"
+     "\n• Sine repeats its value in Quadrants I and II (positive) or III and IV (negative)."
+     "\n• Tangent repeats every π.",
+     hint='Isolate, invert, then find the partner angle.')
+
+# ---- questions
+# Q1 domain and range of a segment (A2 1-1)
+q(Q, 1, 'The function graphed is a line segment from (−4, 5) to (2, −1), endpoints included. What are its domain and range?',
+  ['Domain [−4, 2], range [−1, 5]', 'Domain [−1, 5], range [−4, 2]', 'Domain (−4, 2), range (−1, 5)', 'Domain [−4, 5], range [−1, 2]'], 0,
+  'Domain uses the x-values, range the y-values; closed endpoints use brackets.',
+  ['x runs from −4 to 2: domain [−4, 2].', 'y runs from −1 to 5: range [−1, 5].', 'Both endpoints are included, so square brackets.'],
+  '**Domain [−4, 2], range [−1, 5].** Domain [−1, 5] swaps x and y; parentheses would leave out endpoints that are drawn solid; [−4, 5] pairs one point\'s x with its own y.',
+  'Square bracket = included, parenthesis = not.')
+Q[-1]['graph'] = {'w': [-5, 3, -2, 6], 'square': True, 'gx': 1, 'gy': 1, 'lx': 2, 'ly': 2,
+                  'series': [{'type': 'line', 'm': -1, 'b': 1, 'dom': [-4, 2]}], 'pts': [{'x': -4, 'y': 5}, {'x': 2, 'y': -1}]}
+assert -1 * -4 + 1 == 5 and -1 * 2 + 1 == -1
+
+# Q2 average rate of change (A2 1-1)
+f2 = lambda v: v * v - 3 * v
+rate = sp.Rational(f2(4) - f2(1), 3)
+assert rate == 2 and f2(4) - f2(1) == 6
+num(2, [6, 0.5, f2(4)], 2)
+q(Q, 2, 'What is the average rate of change of f(x) = x² − 3x over the interval [1, 4]?',
+  ['2', '6', '1/2', '4'], 0,
+  '[f(4) − f(1)] ÷ (4 − 1).',
+  ['f(4) = 16 − 12 = 4.', 'f(1) = 1 − 3 = −2.', '[4 − (−2)] ÷ 3 = 6 ÷ 3 = 2.'],
+  '**2.** 6 is the change in f without dividing by the change in x; 1/2 divides the wrong way; 4 is just f(4).',
+  'Rate of change = change in y ÷ change in x.')
+
+# Q3 transformation from a table (A2 1-2)
+tb = {1: -2, 3: 4, 5: 7, 7: 10}
+g3 = tb[3 + 2] - 1
+num(g3, [tb[1] - 1, tb[3] - 1, tb[5] + 1], 6)
+q(Q, 2, 'Function f is given by the table. If g(x) = f(x + 2) − 1, what is g(3)?',
+  ['6', '−3', '3', '8'], 0,
+  'g(3) needs f at 3 + 2.',
+  ['g(3) = f(3 + 2) − 1 = f(5) − 1.', 'From the table, f(5) = 7.', 'g(3) = 7 − 1 = 6.'],
+  '**6.** −3 uses f(1), moving the input the wrong way; 3 ignores the + 2 and uses f(3); 8 adds the 1 instead of subtracting it.',
+  'Work out the input first, then read the table.')
+Q[-1]['graph'] = table('Values of f', ['x', '1', '3', '5', '7'], [['f(x)', '−2', '4', '7', '10']])
+
+# Q4 arithmetic series in context (A2 1-4)
+seats = sum(18 + 3 * k for k in range(25))
+assert seats == 1350 and 18 + 24 * 3 == 90
+num(1350, [90, 2700, 18 * 25], 1350)
+q(Q, 3, 'An auditorium has 25 rows. The first row has 18 seats and each row has 3 more seats than the row in front of it. How many seats are there in all?',
+  ['1,350', '90', '2,700', '450'], 0,
+  'Find the last row, then use Sₙ = n(a₁ + aₙ)/2.',
+  ['a₂₅ = 18 + 24 · 3 = 90.', 'S₂₅ = 25(18 + 90)/2.', '= 25 · 54 = 1,350.'],
+  '**1,350.** 90 is only the back row; 2,700 forgets to halve; 450 gives every row 18 seats.',
+  'The sum is the number of rows times the average row.')
+
+# Q5 number of solutions (A2 1-6)
+assert sp.simplify(6 * x - 2 * (3 * x - 4) - 8) == 0
+q(Q, 1, 'How many solutions does the system y = 3x − 4 and 6x − 2y = 8 have?',
+  ['Infinitely many', 'Exactly one point', 'No solution', 'Exactly two points'], 0,
+  'Substitute and see what is left.',
+  ['6x − 2(3x − 4) = 8.', '6x − 6x + 8 = 8, so 8 = 8: always true.', 'Both equations are the same line, y = 3x − 4.'],
+  '**Infinitely many.** A true statement with no variable left means the lines coincide. "None" would leave a false statement like 0 = 5; two straight lines can never meet exactly twice.',
+  'Always true → same line. Never true → parallel.')
+
+# Q6 solve by graphing with extraneous roots (A2 1-5)
+r_right = [(5 + math.sqrt(13)) / 2, (5 - math.sqrt(13)) / 2]
+r_left = [(3 + math.sqrt(13)) / 2, (3 - math.sqrt(13)) / 2]
+good = [v for v in r_right if v >= 2] + [v for v in r_left if v < 2]
+assert [round(v, 2) for v in sorted(good)] == [-0.30, 4.30]
+for v in good:
+    assert abs(v * v - 4 * v + 1 - abs(v - 2)) < 1e-9
+assert abs(0.70 ** 2 - 4 * 0.70 + 1 - abs(0.70 - 2)) > 0.1
+q(Q, 3, 'The two sides of x² − 4x + 1 = |x − 2| are graphed. What are the solutions, to the nearest hundredth?',
+  ['x ≈ −0.30 and x ≈ 4.30', 'x ≈ 0.70 and x ≈ 4.30', 'x ≈ 3.30 and x ≈ 4.30', 'x ≈ −0.30, 0.70, 3.30 and 4.30'], 0,
+  'Solve each branch of the absolute value, then keep only roots on that branch\'s side of 2.',
+  ['x ≥ 2: x² − 4x + 1 = x − 2 gives x² − 5x + 3 = 0, x ≈ 4.30 or 0.70. Keep 4.30.',
+   'x < 2: x² − 4x + 1 = 2 − x gives x² − 3x − 1 = 0, x ≈ 3.30 or −0.30. Keep −0.30.',
+   'The graphs cross twice, at x ≈ −0.30 and x ≈ 4.30.'],
+  '**x ≈ −0.30 and x ≈ 4.30.** 0.70 and 3.30 solve the branch equations but lie on the wrong side of 2, so they are extraneous; the graph shows only two crossings.',
+  'Check every algebraic root against the graph or the original equation.')
+Q[-1]['graph'] = {'w': [-2, 6, -4, 6], 'square': True, 'gx': 1, 'gy': 1, 'ly': 2,
+                  'series': [{'type': 'parabola', 'a': 1, 'h': 2, 'k': -3}, {'type': 'abs', 'a': 1, 'h': 2, 'k': 0}]}
+
+# Q7 contrapositive (G 1-8: proving the contrapositive)
+q(Q, 1, 'An indirect proof can prove the contrapositive instead. What is the contrapositive of "If two angles are vertical angles, then they are congruent"?',
+  ['If two angles are not congruent, then they are not vertical angles.', 'If two angles are congruent, then they are vertical angles.',
+   'If two angles are not vertical angles, then they are not congruent.', 'If two angles are congruent, then they are not vertical angles.'], 0,
+  'Swap the hypothesis and conclusion AND negate both.',
+  ['Conditional: if p (vertical), then q (congruent).', 'Contrapositive: if not q, then not p.', 'If not congruent, then not vertical angles.'],
+  '**If not congruent, then not vertical.** "If congruent, then vertical" is the converse (swapped, not negated), "if not vertical, then not congruent" is the inverse (negated, not swapped), and "if congruent, then not vertical" is neither. Only the contrapositive is always true when the original is.',
+  'Contrapositive = swap + negate.')
+
+# Q8 reason in a proof (G 1-7)
+assert sp.solve(sp.Eq(3 * x + 6 + 5 * x - 4, 90), x) == [11]
+q(Q, 2, 'Given: m∠TUV = 90, point W is inside ∠TUV, m∠TUW = (3x + 6)° and m∠WUV = (5x − 4)°. In a proof that x = 11, which reason justifies m∠TUW + m∠WUV = m∠TUV?',
+  ['Angle Addition Postulate', 'Vertical Angles Theorem', 'Linear Pair Postulate', 'Congruent Supplements Theorem'], 0,
+  'The two smaller angles fill the larger angle.',
+  ['W is inside ∠TUV, so the two parts make up the whole: Angle Addition.', 'Then (3x + 6) + (5x − 4) = 90.', '8x + 2 = 90, so x = 11.'],
+  '**Angle Addition Postulate.** No lines cross, so there are no vertical angles; a linear pair adds to 180°, not 90°; no supplements are involved.',
+  'Parts adding to a whole: Angle (or Segment) Addition.')
+
+# Q9 similar triangles, scale factor (G 7-2)
+k9 = sp.Rational(10, 6)
+assert 12 * k9 == 20 and sp.Rational(12 * 6, 10) == sp.Rational(36, 5) and 9 * k9 == 15
+q(Q, 1, 'A triangle has sides 6, 9 and 12. A similar triangle has a shortest side of 10. How long is its longest side?',
+  ['20', '16', '7.2', '15'], 0,
+  'Scale factor = 10 ÷ 6.',
+  ['Shortest to shortest: k = 10/6 = 5/3.', 'Longest to longest: multiply 12 by the same k.', 'Longest side: 12 · 5/3 = 20.'],
+  '**20.** 16 adds 4 (the difference 10 − 6) instead of multiplying; 7.2 uses the scale factor upside down; 15 is the MIDDLE side, 9 · 5/3.',
+  'Similar figures multiply, they never add.')
+
+# Q10 SAS similarity: included angle (G 7-3)
+assert sp.Rational(10, 4) == sp.Rational(15, 6)
+q(Q, 3, 'In △ABC and △DEF, AB = 4, AC = 6, DE = 10 and DF = 15. Which extra fact proves △ABC ~ △DEF?',
+  ['∠A ≅ ∠D', '∠B ≅ ∠E', '∠C ≅ ∠F', 'BC = EF'], 0,
+  'The sides are proportional; SAS needs the angle BETWEEN them.',
+  ['10/4 = 2.5 and 15/6 = 2.5: two pairs of sides are proportional.', 'Those sides meet at A and at D.', 'So the included angles are ∠A and ∠D: ∠A ≅ ∠D gives SAS similarity.'],
+  '**∠A ≅ ∠D.** ∠B or ∠C is not between the given sides, so it proves nothing (side-side-angle); BC = EF would make the third pair\'s ratio 1, which contradicts 2.5.',
+  'For SAS, the angle must be the one the two sides form.')
+
+# Q11 mirror problem (G 7-5)
+h11 = 1.5 * 15 / 2.5
+num(h11, [15 * 2.5 / 1.5, 1.5 * (15 + 2.5) / 2.5, 15 + 1.5], 9)
+q(Q, 3, 'A mirror lies on the ground 15 m from a tree. A girl whose eyes are 1.5 m high stands 2.5 m from the mirror on the other side and just sees the treetop in it. How tall is the tree?',
+  ['9 m', '25 m', '10.5 m', '16.5 m'], 0,
+  'The mirror makes two similar right triangles: height over distance to the mirror.',
+  ['Her triangle: 1.5 high, 2.5 from the mirror.', 'The tree\'s: h high, 15 from the mirror.', 'h/15 = 1.5/2.5 = 0.6.', 'h = 9 m.'],
+  '**9 m.** 25 m flips her ratio; 10.5 m uses the whole 17.5 m ground distance for the tree; 16.5 m just adds two numbers.',
+  'Each height pairs with its own distance to the mirror.')
+
+# Q12 geometric mean: find a hypotenuse piece (G 7-4)
+other = sp.Rational(6 * 6, 4)
+assert other == 9
+num(9, [2, 24, 10], 9)
+q(Q, 2, 'In a right triangle, the altitude to the hypotenuse is 6, and it cuts off a piece of the hypotenuse 4 long. How long is the other piece?',
+  ['9', '2', '24', '10'], 0,
+  'altitude² = piece × piece.',
+  ['6² = 4 · p.', '36 = 4p.', 'p = 9.'],
+  '**9.** 2 subtracts; 24 multiplies 6 by 4; 10 adds 6 and 4.',
+  'The altitude is the geometric mean of the two pieces.')
+
+# Q13 Pythagorean triple (G 8-1)
+assert 8 ** 2 + 15 ** 2 == 17 ** 2
+for a_, b_, c_ in ((6, 8, 12), (5, 12, 14), (7, 24, 26)):
+    assert a_ * a_ + b_ * b_ != c_ * c_
+q(Q, 1, 'Which set of side lengths forms a right triangle?',
+  ['8, 15, 17', '6, 8, 12', '5, 12, 14', '7, 24, 26'], 0,
+  'Check a² + b² = c² with the largest number as c.',
+  ['64 + 225 = 289 = 17².', '36 + 64 = 100, not 144.', '25 + 144 = 169, not 196; 49 + 576 = 625, not 676.'],
+  '**8, 15, 17.** The others each change the hypotenuse of a real triple (6-8-10, 5-12-13, 7-24-25), so their squares no longer add up.',
+  'Know 3-4-5, 5-12-13, 8-15-17, 7-24-25.')
+
+# Q14 trig in a right triangle (G 8-2)
+yz = 24 * math.tan(math.radians(32))
+assert round(yz, 1) == 15.0
+others = [24 * math.sin(math.radians(32)), 24 * math.cos(math.radians(32)), 24 / math.tan(math.radians(32))]
+assert [round(v, 1) for v in others] == [12.7, 20.4, 38.4]
+q(Q, 3, 'Right △XYZ has its right angle at Z. XZ = 24 and m∠X = 32°. To the nearest tenth, how long is YZ?',
+  ['15.0', '12.7', '20.4', '38.4'], 0,
+  'From X, YZ is opposite and XZ is adjacent.',
+  ['Opposite over adjacent: tangent.', 'tan 32° = YZ / 24.', 'YZ = 24 tan 32° ≈ 15.0.'],
+  '**15.0.** 12.7 uses sine, but 24 is a leg, not the hypotenuse; 20.4 uses cosine; 38.4 divides by tan 32°.',
+  'Name the sides from the angle you are given.')
+Q[-1]['graph'] = shape([(0, 0), (24, 0), (24, round(yz, 4))], [('X', 'sw'), ('Z', 'se'), ('Y', 'ne')], [-2, 26, -2, 17], gx=2, gy=2, lx=8, ly=8)
+
+# Q15 reference angle (A2 7-2)
+trig('π/3', ['2π/3', 'π/6', '7π/3'], 4 * pi / 3 - pi)
+q(Q, 1, 'What is the reference angle of 4π/3?',
+  ['π/3', '2π/3', 'π/6', '7π/3'], 0,
+  '4π/3 is in Quadrant III: subtract π.',
+  ['π < 4π/3 < 3π/2: Quadrant III.', 'Reference angle = 4π/3 − π.', '= π/3.'],
+  '**π/3.** 2π/3 uses π − θ, the Quadrant II rule; π/6 is 30°, not 60°; 7π/3 adds a turn instead of measuring to the x-axis.',
+  'Reference angles are acute and measured to the x-axis.')
+
+# Q16 reciprocal ratios from one given ratio (A2 7-2; her 7-3 homework asks this)
+sec16 = sp.Rational(13, 12)
+assert 5 ** 2 + 12 ** 2 == 13 ** 2
+trig('13/12', ['12/13', '5/13', '5/12'], sec16)
+q(Q, 2, 'Angle θ is in Quadrant I and csc θ = 13/5. What is sec θ?',
+  ['13/12', '12/13', '5/13', '5/12'], 0,
+  'csc θ = 13/5 means sin θ = 5/13. Find the missing side.',
+  ['sin θ = 5/13: opposite 5, hypotenuse 13.', 'Adjacent = √(169 − 25) = 12.', 'cos θ = 12/13, so sec θ = 13/12.'],
+  '**13/12.** 12/13 is cos θ, one step short; 5/13 is sin θ; 5/12 is tan θ.',
+  'sec pairs with cos: flip cos.')
+
+# Q17 sinusoid model with a vertical shift (A2 7-3)
+mx, mn = 20 + 25, -20 + 25
+per17 = 2 * pi / (pi / 4)
+assert (mx, mn) == (45, 5) and per17 == 8 and pi / (pi / 4) == 4
+q(Q, 3, 'A Ferris wheel seat\'s height is h(t) = −20 cos(πt/4) + 25 meters, t in minutes. What is the greatest height, and how long is one full turn?',
+  ['45 m; 8 min', '25 m; 8 min', '45 m; 4 min', '40 m; 8 min'], 0,
+  'Max = midline + amplitude; period = 2π ÷ b.',
+  ['Midline 25, amplitude 20.', 'Greatest height 25 + 20 = 45 m.', 'Period: 2π ÷ (π/4) = 8 minutes.'],
+  '**45 m; 8 min.** 25 m is the midline, the axle height; 4 min divides π instead of 2π by b; 40 m is the wheel\'s diameter, the top measured from the bottom of the swing.',
+  'Max = k + |a|. The minus sign only changes where the ride starts.')
+
+# Q18 order the steps for a trig equation (A2 8-1)
+sols18 = sp.solveset(sp.Eq(3 * sp.tan(x) + 3, 0), x, sp.Interval.Ropen(0, 2 * pi))
+assert set(sols18) == {3 * pi / 4, 7 * pi / 4} and sp.atan(-1) == -pi / 4
+q(Q, 2, 'Put the steps for solving 3 tan x + 3 = 0, 0 ≤ x < 2π, in order.',
+  ['Isolate the tangent: tan x = −1.', 'Use the inverse: tan⁻¹(−1) = −π/4.', 'Tangent repeats every π: −π/4 + π = 3π/4.', 'Add π again: 7π/4. So x = 3π/4 or 7π/4.'], 0,
+  'Isolate, invert, then use the period to land in the interval.',
+  ['Subtract 3 and divide by 3: tan x = −1.', 'tan⁻¹ gives −π/4, which is outside 0 ≤ x < 2π.', 'Adding π gives 3π/4; adding π again gives 7π/4.'],
+  '**Isolate, invert, shift by the period.** The inverse key\'s −π/4 is a real solution of tan x = −1 but not in the interval, so it is moved by π until it is.',
+  'Tangent\'s period is π, so its solutions are π apart.', kind='order')
+
+# Q19 end behavior to equation (A2 3-1)
+for e_, want in ((-2 * x ** 4 + x ** 3 + 5, (-sp.oo, -sp.oo)), (2 * x ** 4 - x ** 3 + 5, (sp.oo, sp.oo)),
+                 (-2 * x ** 3 + x ** 2 + 5, (sp.oo, -sp.oo)), (x ** 3 - 4 * x, (-sp.oo, sp.oo))):
+    assert (sp.limit(e_, x, -sp.oo), sp.limit(e_, x, sp.oo)) == want
+q(Q, 1, 'As x → −∞, f(x) → −∞, and as x → +∞, f(x) → −∞. Which could be f?',
+  ['f(x) = −2x⁴ + x³ + 5', 'f(x) = 2x⁴ − x³ + 5', 'f(x) = −2x³ + x² + 5', 'f(x) = x³ − 4x'], 0,
+  'Both ends down: even degree, negative leading coefficient.',
+  ['Both ends the same way → even degree.', 'Both down → negative leading coefficient.', 'Only −2x⁴ + x³ + 5 leads with a negative even-degree term.'],
+  '**f(x) = −2x⁴ + x³ + 5.** 2x⁴ − x³ + 5 has both ends up; −2x³ + x² + 5 rises on the left; x³ − 4x falls on the left and rises on the right.',
+  'Look only at the leading term.')
+
+# Q20 square of a binomial (A2 3-3)
+alg('16x² − 40xy + 25y²', ['16x² + 25y²', '16x² − 20xy + 25y²', '16x² − 40xy − 25y²'], (4 * x - 5 * A.y) ** 2)
+q(Q, 1, 'What is (4x − 5y)² in standard form?',
+  ['16x² − 40xy + 25y²', '16x² + 25y²', '16x² − 20xy + 25y²', '16x² − 40xy − 25y²'], 0,
+  '(a − b)² = a² − 2ab + b².',
+  ['a² = 16x².', '2ab = 2 · 4x · 5y = 40xy, subtracted.', 'b² = 25y², positive.'],
+  '**16x² − 40xy + 25y².** Squaring each term drops the middle; −20xy forgets the 2; −25y² gives a square a negative sign.',
+  'A squared binomial has three terms, and the last is always positive.')
+
+# Q21 factor theorem (A2 3-4)
+P21 = x ** 3 + 2 * x ** 2 - 5 * x - 6
+assert P21.subs(x, -3) == 0 and P21.subs(x, 3) == 24 and sp.rem(P21, x + 3) == 0
+q(Q, 2, 'Is x + 3 a factor of x³ + 2x² − 5x − 6?',
+  ['Yes, because f(−3) = 0', 'No, because f(3) = 24', 'No, because the remainder is −6', 'Yes, because 3 divides −6'], 0,
+  'Factor Theorem: x + 3 is a factor exactly when f(−3) = 0.',
+  ['x + 3 = x − (−3), so test −3.', 'f(−3) = −27 + 18 + 15 − 6.', '= 0, so x + 3 is a factor.'],
+  '**Yes, f(−3) = 0.** f(3) tests x − 3, not x + 3; −6 is the constant term, not the remainder; a constant\'s divisors only list candidates, they prove nothing.',
+  'x + c is tested at −c.')
+
+# Q22 all roots of a cubic (A2 3-6)
+rts = sp.solve(x ** 3 - 8, x)
+assert set(rts) == {2, -1 + sp.sqrt(3) * sp.I, -1 - sp.sqrt(3) * sp.I}
+assert set(sp.solve(x ** 3 + 8, x)) == {-2, 1 + sp.sqrt(3) * sp.I, 1 - sp.sqrt(3) * sp.I}
+q(Q, 3, 'What are all the roots of x³ − 8 = 0?',
+  ['2, −1 + i√3, −1 − i√3', '2 only', '2, 1 + i√3, 1 − i√3', '−2, 1 + i√3, 1 − i√3'], 0,
+  'Difference of cubes, then the Quadratic Formula on the second factor.',
+  ['x³ − 8 = (x − 2)(x² + 2x + 4).', 'x = 2 from the first factor.', 'x² + 2x + 4 = 0: x = (−2 ± √(4 − 16))/2 = −1 ± i√3.'],
+  '**2, −1 + i√3, −1 − i√3.** A cubic has three roots, so "2 only" stops early; 1 ± i√3 drops the minus from −b; −2 and 1 ± i√3 are the roots of x³ + 8.',
+  'Degree 3 → three roots, counting complex ones.')
+
+# Q23 volume application (A2 3-6)
+V = x * (x + 1) * (x + 4) - 84
+assert [r_ for r_ in sp.solve(V, x) if r_.is_real] == [3]
+assert 2 * 6 * 7 == 84 and 3 * 4 * 6 != 84 and 4 * 5 * 8 != 84
+q(Q, 3, 'A box\'s dimensions are x, x + 1 and x + 4 inches, and its volume is 84 in³. What are its dimensions?',
+  ['3 in. by 4 in. by 7 in.', '2 in. by 6 in. by 7 in.', '3 in. by 4 in. by 6 in.', '4 in. by 5 in. by 8 in.'], 0,
+  'Solve x(x + 1)(x + 4) = 84, then substitute x back.',
+  ['x³ + 5x² + 4x − 84 = 0.', 'Try 3: 27 + 45 + 12 − 84 = 0, so x = 3.', 'The quotient x² + 8x + 28 has no real zeros.', 'Dimensions 3, 4 and 7 inches.'],
+  '**3 by 4 by 7.** 2 by 6 by 7 also makes 84 but is not x, x + 1, x + 4; 3 by 4 by 6 adds 3, not 4; 4 by 5 by 8 uses x = 4, which gives 160.',
+  'Answer with the dimensions, not just x.')
+
+# Q24 shifting a polynomial moves its zeros (A2 3-7)
+gz = sp.solve((x - 3) ** 3 - 4 * (x - 3), x)
+assert set(gz) == {1, 3, 5}
+q(Q, 2, 'f(x) = x³ − 4x is graphed; its zeros are −2, 0 and 2. What are the zeros of g(x) = f(x − 3)?',
+  ['1, 3 and 5', '−5, −3 and −1', '−6, 0 and 6', '−2, 0 and 2'], 0,
+  'f(x − 3) moves the graph 3 units right, zeros included.',
+  ['x − 3 inside: a shift 3 units RIGHT.', 'Each zero moves right 3: −2 → 1, 0 → 3, 2 → 5.', 'Zeros of g: 1, 3 and 5.'],
+  '**1, 3 and 5.** −5, −3, −1 shifts left; −6, 0, 6 multiplies the zeros by 3; −2, 0, 2 forgets the shift.',
+  'Every point moves, zeros included.')
+Q[-1]['graph'] = {'w': [-3, 3, -4, 4], 'square': True, 'gx': 1, 'gy': 1, 'series': [{'type': 'poly', 'c': [1, 0, -4, 0]}]}
+
+build('ad-astra', C, Q, 'unit-pc-alg-3', 'Pre-Comp Review · Practice Test 3', 'algeo',
+      'A third full mixed practice test: domain and range, average rate of change, a transformation from a table, '
+      'an arithmetic series, a system with infinitely many solutions, extraneous roots seen on a graph, the '
+      'contrapositive and a proof reason, similarity and geometric means, a triple and a trig ratio, reference '
+      'angles and reciprocal ratios, a Ferris wheel model, a trig equation to put in order, and polynomials. The '
+      'cards recap Algebra 2 Topics 3, 7 and 8-1.',
+      'The third sitting is the closest rehearsal: if this one goes well, the patterns are stuck; if not, the '
+      'Growth Zone now holds exactly what to fix.',
+      [('Read domain, range and average rate of change', 'source'),
+       ('Solve systems and equations, and reject extraneous roots', 'source'),
+       ('Use contrapositives and proof reasons', 'source'),
+       ('Solve similarity, geometric-mean and right-triangle problems', 'source'),
+       ('Use reference angles, reciprocal ratios, sinusoid models and inverse trig', 'source'),
+       ('Factor, divide, expand and find all roots of polynomials', 'source')],
+      NOTE_COMMON + ' Practice Test 3 cards recap Algebra 2 Topic 3 (polynomials), Topic 7 (trig) and 8-1 (inverse trig).',
+      ('One sitting, untimed; then read the walkthrough on every miss.', 45),
+      'content/pc-math-3.json', SRC, SOURCE, offset_hours=3)
+finish('content/pc-math-3.json', 24)

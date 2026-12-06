@@ -4,7 +4,7 @@
   "unit-pc-alg-1": {
    "id": "unit-pc-alg-1",
    "type": "unit",
-   "updatedAt": 1796589269398,
+   "updatedAt": 1796589390644,
    "classId": "algeo",
    "quarter": 2,
    "title": "Pre-Comp Review · Practice Test 1",
@@ -907,7 +907,7 @@
      "kind": "mc",
      "q": "What is the exact value of cos(5π/6)?",
      "opts": [
-      "1/2",
+      "−√2/2",
       "√3/2",
       "−1/2",
       "−√3/2"
@@ -921,7 +921,7 @@
       "cos(5π/6) = −√3/2."
      ],
      "ex": {
-      "main": "**−√3/2.** √3/2 forgets the Quadrant II sign; −1/2 is the value of sine's size at π/6, mixing up sine and cosine; 1/2 makes both mistakes.",
+      "main": "**−√3/2.** √3/2 forgets the Quadrant II sign; −1/2 uses the sine of π/6, mixing up sine and cosine; −√2/2 belongs to a π/4 reference angle.",
       "tip": "Size from the reference angle, sign from the quadrant."
      }
     },
