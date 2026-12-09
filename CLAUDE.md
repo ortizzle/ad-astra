@@ -1302,6 +1302,61 @@ Winter Break plus its weekends is 17, so a lesson paced across the break was
 released on New Year's Day. The guard is now 60 (Wayfinder v210 too).
 `test_bulkapprove.js` caught it once the calendar reached December.
 
+### Pre-Comp Review · Practice Exam 1, Reworked (v225, THIS APP ONLY)
+
+Chris: *"Check folders for new material."* One new school file since the
+Pre-Comp batch: **"Comprehensive guide for practice exam 1"**, added to Physics
+8 on 12/9. It is a ten-page step-by-step walkthrough of a 36-question physics
+practice exam. For each question it gives the idea it wants, the substitution,
+the answer letter and a "remember" line. It also has a formula sheet and a list
+of final reminders. Sedona's eleven `physics pre comp sg_N.jpg` photos (12/6)
+are her filled-in copy of the Physics Pre-Comp Study Guide, which v224 already
+built from the PDF, so they added nothing.
+
+**The exam paper itself is not in Drive.** The walkthrough gives each right
+answer but never the wrong ones, and seven questions lean on graphs and a force
+diagram it describes without drawing. So it could not become a `guide:true`
+paper-entry unit, and it was not transcribed. `phys-pc-exam1.json`
+(`unit-phys-pc-pe1`, built by `tools/builders/build_pc_physics_pe1.py`) is a
+**rework**:
+
+- the same 36 questions, in the same order and the same seven parts
+- each asking the same skill with fresh numbers, its own v–t and d–t graphs,
+  and a named slip behind every wrong option
+- 16 cards: the walkthrough's formula sheet and reminders, one idea per card
+- `prep`, `precomp`, live, `round:36`, so it joins the renewal pool and the
+  mock exam, and shelves on the physics Pre-Comp Review book
+
+Details:
+
+- **All 36 of the walkthrough's answers were re-derived and agree.**
+- **The builder runs only the header of `build_pc_physics.py`** to reuse its
+  helpers (`nq`, `tq`, `cd`), so the other four physics units are not rebuilt
+  or re-stamped.
+- **`FORBID` keeps the exam's own numbers out of every stem and option.** It
+  caught ten clashes on the first build.
+- The distance–time graph puts a stop between the walk out and the walk home.
+  So the turnaround is at C, where the stop ends, not at B, where it begins.
+- The force diagram in the last two questions is described in words, because
+  `renderGraph` cannot draw arrows.
+
+`tools/test_pc_physics_pe1.js` (19 assertions) re-derives every numeric answer
+from its own stem and pins:
+
+- the flags, the shelf and the renewal pool
+- the shape
+- both graphs, and the turnaround at C
+- the absence of the walkthrough's numbers
+- a privacy sweep
+- a full 36-question round and the deck
+
+Three older tests had rotted with the calendar and were fixed:
+
+- **`test_pc_physics`, `test_pc_english` and `test_pc_math`** capped
+  `updatedAt` at a few hours or days old.
+- **`test_pc_physics` also pinned the exact shelf.** It now checks its own
+  four parts in order and allows others to join.
+
 ### Pictures for the lesson, and study sets that ship live (v223 / Wayfinder v207–v209)
 
 Chris, 12/2: *"Can we make questions for self practice and study? No need to

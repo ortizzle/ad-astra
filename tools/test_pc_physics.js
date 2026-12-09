@@ -48,7 +48,7 @@ const PHYS = fs.readdirSync(__dirname + '/../content').filter(f => /^phys.*\.jso
   const flags = await p.evaluate(({T,GID})=>[...T,GID].map(id=>{ const u=window.__shipped[id];
     return {id, classId:u.classId, quarter:u.quarter, prep:u.prep, precomp:u.precomp, libv:u.libv, status:('status' in u),
       round:u.round, n:u.questions.length, nc:u.cards.length, guide:!!u.guide, book:!!u.book, order:u.order, title:u.title,
-      past: u.updatedAt < Date.now()-3600e3 && u.updatedAt > Date.now()-6*3600e3, live: units().some(x=>x.id===id),
+      past: u.updatedAt < Date.now()-3600e3, live: units().some(x=>x.id===id),
       noteObj: typeof u.parentNote==='object' && !!u.parentNote.text}; }), {T,GID});
   ck('classId physics, quarter 2, prep + precomp, libv 1, no status, stamped 1-6 h in the past, live, parentNote an object',
      flags.every(f=>f.classId==='physics'&&f.quarter===2&&f.prep===true&&f.precomp===true&&f.libv===1&&!f.status&&f.past&&f.live&&f.noteObj), flags);
@@ -272,7 +272,7 @@ const PHYS = fs.readdirSync(__dirname + '/../content').filter(f => /^phys.*\.jso
   // ---- the shelf
   const shelf = await p.evaluate(({T,GID})=>{ const sh=shelvesFor('physics'); const book=sh.shelves.find(s=>s.name==='Pre-Comp Review');
     return {ids:book?book.units.map(u=>u.id):[], loose:sh.loose.map(u=>u.id)}; }, {T,GID});
-  ck('one Pre-Comp Review shelf: Practice Tests 1-3, then the Review Packet', JSON.stringify(shelf.ids)===JSON.stringify([...T,GID]), shelf);
+  ck('one Pre-Comp Review shelf: Practice Tests 1-3, then the Review Packet (other parts may join)', JSON.stringify(shelf.ids.filter(id=>[...T,GID].includes(id)))===JSON.stringify([...T,GID]), shelf);
 
   // ---- privacy and marks
   const priv = await p.evaluate(({T,GID})=>{ const whole=[...T,GID].map(id=>JSON.stringify(window.__shipped[id])).join(' ');

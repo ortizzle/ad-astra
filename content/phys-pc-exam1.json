@@ -1,0 +1,1480 @@
+{
+ "v": 4,
+ "records": {
+  "unit-phys-pc-pe1": {
+   "id": "unit-phys-pc-pe1",
+   "type": "unit",
+   "updatedAt": 1796848328296,
+   "classId": "physics",
+   "quarter": 2,
+   "prep": true,
+   "precomp": true,
+   "libv": 1,
+   "round": 36,
+   "title": "Pre-Comp Review · Practice Exam 1, Reworked",
+   "srcName": "Comprehensive guide for practice exam 1 (Physics 8, Drive)",
+   "source": "A step-by-step walkthrough of Physics Practice Exam 1",
+   "summary": {
+    "text": "Practice Exam 1 again, question for question: motion and acceleration, projectiles and vectors, Newton's laws, friction, ramps and ropes, gravity and springs, and reading a velocity–time and a distance–time graph. Same 36 skills, same order, new numbers.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Re-sitting the exam's shape with numbers you have not seen shows whether you know the method or remember the answer.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Choose the right motion formula and carry the units.",
+     "from": "source"
+    },
+    {
+     "text": "Split projectiles and angled forces into components with sine and cosine.",
+     "from": "source"
+    },
+    {
+     "text": "Use the net force in Newton's second law, with friction, ramps and ropes.",
+     "from": "source"
+    },
+    {
+     "text": "Read slope and area from velocity–time and distance–time graphs.",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the step-by-step walkthrough of Physics Practice Exam 1 that was added to the Physics 8 folder on 12/9. The exam paper itself is not in Drive, and the walkthrough gives only the right choice for each question, so this is a rework rather than a copy: the same 36 questions in the same order, each asking the same skill with fresh numbers, its own graphs, and a named mistake behind every wrong option. All 36 of the walkthrough's answers were re-derived and agree. Its formula sheet and final reminders are the cards. The force diagram in the last two questions is described in words, because the app's graphs cannot draw arrows. g = 9.8 m/s².",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "One sitting, like the real thing: a calculator in degrees mode and the formula sheet. Then flip the cards for anything you missed.",
+    "minutes": 40,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "How to work a problem",
+     "def": "**Read what it is asking, name the formula, substitute, then check the units.**\n• Write the formula down before putting any numbers in.\n• Units matter: m, s, m/s, m/s² and N.\n• Use g = 9.8 m/s² unless the question gives another value.",
+     "hint": "Formula, numbers, units: three lines, every time.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Speed and constant-velocity distance",
+     "def": "**v = d / t, so d = vt at a constant speed.**\n• On a velocity–time graph, a constant velocity is a flat line and the distance is the rectangle under it.",
+     "eq": "v = d / t     d = vt",
+     "hint": "A flat line on a v–t graph: height × width.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Acceleration",
+     "def": "**a = (v_f − v_i) / t: the change in velocity divided by the time.**\n• Final minus initial, never the other way round.\n• A negative answer means it is slowing down (or speeding up the other way).",
+     "eq": "a = (v_f − v_i) / t",
+     "hint": "Final first.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Distance from rest",
+     "def": "**d = ½at² when it starts from rest and the acceleration is constant.**\n• Square the time BEFORE multiplying.\n• \"Starts from rest\" and \"dropped\" both mean v_i = 0.",
+     "eq": "d = ½at²",
+     "hint": "Square t first, then halve.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Free fall from rest",
+     "def": "**t = √(2d / g) for something dropped from rest.**\n• It is d = ½gt² solved for t.\n• Forgetting the 2 or the square root is the commonest slip.",
+     "eq": "t = √(2d / g)",
+     "hint": "Two, then divide, then the root.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Projectile components",
+     "def": "**v_x = v cos θ and v_y = v sin θ, for an angle measured from the horizontal.**\n• The horizontal velocity never changes in flight (no air resistance).\n• At the top, v_y = 0 for an instant, but gravity still pulls at 9.8 m/s² downward.\n• Time to the top when thrown straight up: t = v_i / g.",
+     "eq": "v_x = v cos θ     v_y = v sin θ",
+     "hint": "Cos hugs the angle: it is the side next to it.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Vectors and scalars",
+     "def": "**A vector has a size and a direction; a scalar has only a size.**\n• Vectors: displacement, velocity, acceleration, force.\n• Scalars: distance, speed, time, mass.\n• Displacement is the NET change in position, with its direction.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Newton's laws",
+     "def": "**First law: inertia. Second: F_net = ma. Third: equal and opposite forces on the two objects.**\n• Inertia depends on mass alone, moving or not.\n• Use the NET force in F = ma: same direction add, opposite directions subtract.",
+     "eq": "F_net = ma",
+     "hint": "One: keeps going. Two: F = ma. Three: pairs.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Weight and the normal force",
+     "def": "**F_g = mg; on a level surface with no other up or down forces, the normal force equals mg.**\n• The normal force always points at 90° to the surface it comes from.\n• A single vertical rope holding something still has T = mg.",
+     "eq": "F_g = mg",
+     "hint": "Normal means perpendicular.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Friction",
+     "def": "**F_f = μF_N, and μ = F_f / F_N has no units.**\n• Find the normal force first (mg on a level floor), then multiply.\n• Friction opposes the motion, so subtract it from the push.",
+     "eq": "F_f = μF_N",
+     "hint": "Normal force first, then μ.",
+     "from": "source"
+    },
+    {
+     "id": "c10",
+     "term": "Ramps",
+     "def": "**On a frictionless ramp, a = g sin θ down the slope, whatever the mass.**\n• Check how the angle is measured before choosing sine or cosine.",
+     "eq": "a = g sin θ",
+     "hint": "Steeper ramp, bigger sine, faster.",
+     "from": "source"
+    },
+    {
+     "id": "c11",
+     "term": "Two equal ropes",
+     "def": "**2T cos θ = mg, with θ measured from the vertical.**\n• Each rope holds up half the weight with its vertical part.\n• If the angle were measured from the horizontal, the cos would become sin.",
+     "eq": "2T cos θ = mg",
+     "hint": "Two ropes, two vertical parts, one weight.",
+     "from": "source"
+    },
+    {
+     "id": "c12",
+     "term": "Springs",
+     "def": "**Hooke's law: F = kx, so k = F / x, in N/m.**\n• A bigger k means a stiffer spring.",
+     "eq": "k = F / x",
+     "hint": "Force over stretch.",
+     "from": "source"
+    },
+    {
+     "id": "c13",
+     "term": "Gravity and distance",
+     "def": "**F ∝ 1 / r²: double the distance, one-fourth the force; triple it, one-ninth.**\n• Surface gravity g = GM / r²: more mass raises it, a bigger radius lowers it.",
+     "eq": "F ∝ 1 / r²",
+     "hint": "Square the factor, then divide.",
+     "from": "source"
+    },
+    {
+     "id": "c14",
+     "term": "Reading the two motion graphs",
+     "def": "**On a velocity–time graph the slope is the acceleration and the area is the displacement; on a distance–time graph the slope is the speed.**\n• Name which graph it is before reading anything off it.\n• Flat on a distance–time graph means stopped; flat on a velocity–time graph means steady speed.",
+     "hint": "Which graph? Then slope or area?",
+     "from": "source"
+    },
+    {
+     "id": "c15",
+     "term": "The last checks",
+     "def": "**Find the net force first, separate horizontal from vertical, and include units in the answer.**\n• Convert units if the question mixes them.\n• Check how an angle is measured before reaching for sine or cosine.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "The velocity–time graph shows a car speeding up steadily from rest to 24 m/s in 6 s, and a truck driving at a steady 9 m/s for the same 6 s. How much farther does the car travel than the truck?",
+     "opts": [
+      "18 m",
+      "90 m",
+      "15 m",
+      "0 m"
+     ],
+     "ans": 0,
+     "hint": "Distance is the area under each line.",
+     "steps": [
+      "On a velocity–time graph, the area under the line is the distance.",
+      "The car makes a triangle: ½ × 6 × 24 = 72 m.",
+      "The truck makes a rectangle: 9 × 6 = 54 m.",
+      "The difference is 72 − 54 = 18 m, so the car goes 18 m farther."
+     ],
+     "ex": {
+      "main": "The car ends faster but starts from zero, so its triangle is only half of a 6 × 24 rectangle: 72 m against the truck's 54 m.",
+      "tip": "Forgetting the ½ on the triangle gives 90 m."
+     },
+     "graph": {
+      "w": [
+       0,
+       6,
+       0,
+       26
+      ],
+      "gx": 1,
+      "gy": 2,
+      "xl": "Time (s)",
+      "yl": "Velocity (m/s)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          24
+         ]
+        ]
+       },
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          9
+         ],
+         [
+          6,
+          9
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 6,
+        "y": 24,
+        "label": "car"
+       },
+       {
+        "x": 6,
+        "y": 9,
+        "label": "truck",
+        "pos": "se"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A cyclist speeds up from 6 m/s to 27 m/s in 7 s. What is the acceleration?",
+     "opts": [
+      "3.86 m/s²",
+      "3 m/s²",
+      "4.71 m/s²",
+      "21 m/s²"
+     ],
+     "ans": 1,
+     "hint": "Final minus initial, then divide by the time.",
+     "steps": [
+      "a = (v_f − v_i) / t.",
+      "v_f − v_i = 27 − 6 = 21 m/s.",
+      "Divide by 7 s: 21 / 7 = 3.",
+      "a = 3 m/s²."
+     ],
+     "ex": {
+      "main": "Acceleration is the change in velocity per second: 21 m/s gained over 7 s is 3 m/s every second.",
+      "tip": "Dividing 27 by 7 forgets that it did not start from zero."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A scooter starts from rest and accelerates at 3 m/s² for 6 s. How far does it travel?",
+     "opts": [
+      "9 m",
+      "108 m",
+      "54 m",
+      "18 m"
+     ],
+     "ans": 2,
+     "hint": "From rest: d = ½at².",
+     "steps": [
+      "Starting from rest means v_i = 0, so d = ½at².",
+      "Square the time first: 6² = 36.",
+      "½ × 3 × 36 = 54.",
+      "d = 54 m."
+     ],
+     "ex": {
+      "main": "With v_i = 0 the distance is ½at²; the time is squared because both the speed and the time keep growing.",
+      "tip": "Not squaring the time gives 9 m; dropping the ½ gives 108 m."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A train moves at a constant 14 m/s for 12 s. What is its displacement?",
+     "opts": [
+      "84 m",
+      "1.17 m",
+      "26 m",
+      "168 m"
+     ],
+     "ans": 3,
+     "hint": "Constant velocity: multiply.",
+     "steps": [
+      "At a constant velocity, d = vt.",
+      "d = 14 × 12.",
+      "14 × 12 = 168.",
+      "d = 168 m."
+     ],
+     "ex": {
+      "main": "Nothing is speeding up, so every second covers the same 14 m: twelve of them is 168 m.",
+      "tip": "Halving it would be the ½at² habit, which only belongs to accelerating from rest."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A stone is dropped from a 30 m bridge. How long does it take to reach the water? (g = 9.8 m/s²)",
+     "opts": [
+      "2.47 s",
+      "6.12 s",
+      "1.75 s",
+      "3.06 s"
+     ],
+     "ans": 0,
+     "hint": "Dropped from rest: t = √(2d / g).",
+     "steps": [
+      "Dropped means v_i = 0, so t = √(2d / g).",
+      "2d = 60.",
+      "60 / 9.8 = 6.12.",
+      "√6.12 = 2.47, so t ≈ 2.47 s."
+     ],
+     "ex": {
+      "main": "Rearranging d = ½gt² gives t = √(2d/g); the square root is the step most often skipped.",
+      "tip": "No square root gives 6.12 s; no 2 gives 1.75 s."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A bus slows from 25 m/s to 5 m/s in 4 s. What is its acceleration?",
+     "opts": [
+      "5 m/s²",
+      "−5 m/s²",
+      "−7.5 m/s²",
+      "−20 m/s²"
+     ],
+     "ans": 1,
+     "hint": "Final minus initial: the answer will be negative.",
+     "steps": [
+      "a = (v_f − v_i) / t.",
+      "v_f − v_i = 5 − 25 = −20 m/s.",
+      "−20 / 4 = −5.",
+      "a = −5 m/s²."
+     ],
+     "ex": {
+      "main": "Slowing down in the positive direction is a negative acceleration: the velocity shrinks by 5 m/s each second.",
+      "tip": "Subtracting the wrong way round loses the minus sign and gives +5."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ball rolls off a table and flies through the air. Ignoring air resistance, which statement is correct?",
+     "opts": [
+      "Its vertical velocity stays the same the whole flight",
+      "Its horizontal velocity shrinks as gravity slows it down",
+      "Its horizontal velocity stays the same the whole flight",
+      "Its acceleration grows as it falls faster and faster"
+     ],
+     "ans": 2,
+     "hint": "Which direction does gravity pull?",
+     "steps": [
+      "Gravity pulls straight down only.",
+      "Nothing pushes or pulls it sideways.",
+      "So its horizontal velocity never changes.",
+      "Its vertical velocity grows; its acceleration stays at 9.8 m/s²."
+     ],
+     "ex": {
+      "main": "Gravity is vertical, so it changes only the vertical velocity; with no air resistance there is no horizontal force at all.",
+      "tip": "Treat horizontal and vertical as two separate problems that share the same time."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ball is kicked at 25 m/s at 40° above the horizontal. What is its initial vertical velocity?",
+     "opts": [
+      "18.63 m/s",
+      "19.15 m/s",
+      "20.98 m/s",
+      "16.07 m/s"
+     ],
+     "ans": 3,
+     "hint": "Vertical is the side opposite the angle.",
+     "steps": [
+      "The angle is measured from the horizontal.",
+      "The vertical part is opposite the angle, so use sine.",
+      "v_y = 25 sin 40°.",
+      "sin 40° = 0.643, so v_y = 16.07 m/s."
+     ],
+     "ex": {
+      "main": "Measured from the horizontal, sine gives the vertical component and cosine the horizontal one.",
+      "tip": "Using cos gives 19.15 m/s, the horizontal part; a calculator in radians mode gives 18.63 m/s."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ball is thrown straight up at 19.6 m/s. How long does it take to reach its highest point?",
+     "opts": [
+      "2.0 s",
+      "4.0 s",
+      "192.08 s",
+      "1.0 s"
+     ],
+     "ans": 0,
+     "hint": "At the top, the vertical velocity is zero.",
+     "steps": [
+      "At the top, v = 0.",
+      "Gravity removes 9.8 m/s every second.",
+      "t = v_i / g = 19.6 / 9.8.",
+      "t = 2.0 s."
+     ],
+     "ex": {
+      "main": "Gravity takes 9.8 m/s off every second, so 19.6 m/s is gone after 2.0 s, which is the moment it stops rising.",
+      "tip": "4.0 s is the whole trip up and back down."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ball is thrown at an angle. At the top of its path, which is true?",
+     "opts": [
+      "Its vertical velocity and its acceleration have both dropped to zero",
+      "Its vertical velocity is zero, and its acceleration is still 9.8 m/s² downward",
+      "Its acceleration is zero for an instant, but its vertical velocity is not",
+      "It stops completely for an instant, moving neither sideways nor upward"
+     ],
+     "ans": 1,
+     "hint": "Is gravity still pulling at the top?",
+     "steps": [
+      "At the top it has stopped rising, so v_y = 0.",
+      "It is still moving sideways, so it has not stopped.",
+      "Gravity never switches off.",
+      "So the acceleration is still 9.8 m/s² downward."
+     ],
+     "ex": {
+      "main": "Zero velocity for an instant is not zero acceleration: gravity is what turns the rising into falling.",
+      "tip": "Thrown at an angle, its horizontal velocity carries on at the top."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which list contains only vector quantities?",
+     "opts": [
+      "Speed, distance and force",
+      "Mass, velocity and time",
+      "Force, velocity and displacement",
+      "Displacement, speed and acceleration"
+     ],
+     "ans": 2,
+     "hint": "Which ones need a direction to make sense?",
+     "steps": [
+      "A vector has a size and a direction.",
+      "Force, velocity, displacement and acceleration are vectors.",
+      "Mass, time, speed and distance are scalars.",
+      "Only the first list has no scalar in it."
+     ],
+     "ex": {
+      "main": "Each wrong list hides one scalar: mass and time, speed and distance, or speed.",
+      "tip": "Speed is the size of velocity without its direction, so it is a scalar."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A hiker walks 250 m north, then 160 m south, then 70 m north. What is the total displacement?",
+     "opts": [
+      "20 m",
+      "480 m north",
+      "160 m south",
+      "160 m north"
+     ],
+     "ans": 3,
+     "hint": "Pick north as positive.",
+     "steps": [
+      "Take north as + and south as −.",
+      "+250 − 160 + 70.",
+      "= +160.",
+      "So 160 m north."
+     ],
+     "ex": {
+      "main": "Displacement is where you end up compared with the start, with a direction; 480 m is the distance walked.",
+      "tip": "Adding every leg gives the distance, not the displacement."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A skateboard hits a curb and stops, and the rider keeps moving forward. Which law explains it?",
+     "opts": [
+      "Newton's first law",
+      "Newton's second law",
+      "Newton's third law",
+      "The law of universal gravitation"
+     ],
+     "ans": 0,
+     "hint": "What does a body in motion tend to do?",
+     "steps": [
+      "The board is stopped by the curb.",
+      "Nothing stops the rider at that moment.",
+      "A body in motion keeps moving unless a force acts: inertia.",
+      "That is Newton's first law."
+     ],
+     "ex": {
+      "main": "Inertia keeps the rider going at the speed the board had; the first law is the law of inertia.",
+      "tip": "First = inertia, second = F = ma, third = equal and opposite pairs."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A net force of 56 N acts on an 8 kg cart. What is its acceleration?",
+     "opts": [
+      "448 m/s²",
+      "7 m/s²",
+      "0.14 m/s²",
+      "64 m/s²"
+     ],
+     "ans": 1,
+     "hint": "F = ma, so a = F / m.",
+     "steps": [
+      "F_net = ma, so a = F_net / m.",
+      "a = 56 / 8.",
+      "56 / 8 = 7.",
+      "a = 7 m/s²."
+     ],
+     "ex": {
+      "main": "Dividing the net force by the mass gives the acceleration; multiplying them gives nothing physical.",
+      "tip": "m/F upside down gives 0.14."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A 6 kg box is pushed 21 N to the right and 9 N to the left. What is its acceleration?",
+     "opts": [
+      "2 m/s² left",
+      "5 m/s² right",
+      "2 m/s² right",
+      "72 m/s² right"
+     ],
+     "ans": 2,
+     "hint": "Opposite directions: subtract first.",
+     "steps": [
+      "Opposite forces subtract: 21 − 9 = 12 N.",
+      "The bigger push is to the right, so the net force is 12 N right.",
+      "a = 12 / 6 = 2.",
+      "a = 2 m/s² to the right."
+     ],
+     "ex": {
+      "main": "Only the net force accelerates the box, and it points the way of the bigger push.",
+      "tip": "Adding the forces (5 m/s²) treats the two pushes as if they helped each other."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "An 18 kg crate sits on a level floor with no other up or down forces. What is the normal force?",
+     "opts": [
+      "352.8 N",
+      "18 N",
+      "1.84 N",
+      "176.4 N"
+     ],
+     "ans": 3,
+     "hint": "Find the weight first.",
+     "steps": [
+      "The crate is not moving up or down, so the forces balance.",
+      "Weight = mg = 18 × 9.8 = 176.4 N downward.",
+      "The normal force balances it.",
+      "F_N = 176.4 N upward."
+     ],
+     "ex": {
+      "main": "On a level floor with nothing else pushing up or down, the floor pushes up exactly as hard as gravity pulls down.",
+      "tip": "A mass in kilograms is not a force: 18 kg is not 18 N."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A 7 kg sled is pulled with 62 N, and friction pushes back with 20 N. What is the acceleration?",
+     "opts": [
+      "6 m/s²",
+      "8.86 m/s²",
+      "11.71 m/s²",
+      "42 m/s²"
+     ],
+     "ans": 0,
+     "hint": "Net force first.",
+     "steps": [
+      "Friction opposes the pull: F_net = 62 − 20 = 42 N.",
+      "a = F_net / m.",
+      "42 / 7 = 6.",
+      "a = 6 m/s²."
+     ],
+     "ex": {
+      "main": "Friction takes 20 N of the pull, leaving 42 N to accelerate 7 kg.",
+      "tip": "Ignoring friction gives 8.86 m/s²."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "An 8 kg box slides on a level floor with a coefficient of kinetic friction of 0.3. What is the friction force?",
+     "opts": [
+      "2.4 N",
+      "23.52 N",
+      "78.4 N",
+      "261.3 N"
+     ],
+     "ans": 1,
+     "hint": "Normal force first, then μ.",
+     "steps": [
+      "On a level floor, F_N = mg = 8 × 9.8 = 78.4 N.",
+      "F_f = μF_N.",
+      "0.3 × 78.4 = 23.52.",
+      "F_f = 23.52 N."
+     ],
+     "ex": {
+      "main": "Friction depends on how hard the surfaces press together, which is the normal force, not the mass.",
+      "tip": "μ times the mass (2.4) skips turning the mass into a force."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A box rests on a ramp. Which force acts perpendicular to the ramp's surface?",
+     "opts": [
+      "Friction",
+      "Gravity",
+      "The normal force",
+      "The part of gravity along the ramp"
+     ],
+     "ans": 2,
+     "hint": "Normal means at 90°.",
+     "steps": [
+      "Gravity points straight down, not at 90° to the ramp.",
+      "Friction acts along the ramp.",
+      "The surface pushes out at 90° to itself.",
+      "That push is the normal force."
+     ],
+     "ex": {
+      "main": "\"Normal\" is the mathematical word for perpendicular: the surface always pushes straight out from itself.",
+      "tip": "On a ramp, gravity is the one force that is not lined up with the surface or at 90° to it."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A cart rolls down a frictionless ramp tilted at 25°. What is its acceleration?",
+     "opts": [
+      "4.57 m/s²",
+      "8.88 m/s²",
+      "9.8 m/s²",
+      "4.14 m/s²"
+     ],
+     "ans": 3,
+     "hint": "a = g sin θ.",
+     "steps": [
+      "On a frictionless ramp, a = g sin θ.",
+      "sin 25° = 0.423.",
+      "9.8 × 0.423 = 4.14.",
+      "a = 4.14 m/s²."
+     ],
+     "ex": {
+      "main": "Only the part of gravity along the slope speeds it up, and that part is g sin θ, whatever the mass.",
+      "tip": "g cos θ (8.88 m/s²) is the part pressing into the ramp."
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "An 11 kg sign hangs at rest from two equal ropes, each at 40° from the vertical. What is the tension in each rope?",
+     "opts": [
+      "70.4 N",
+      "83.9 N",
+      "140.7 N",
+      "53.9 N"
+     ],
+     "ans": 0,
+     "hint": "The two vertical parts hold the weight: 2T cos θ = mg.",
+     "steps": [
+      "Weight = 11 × 9.8 = 107.8 N.",
+      "Each rope's vertical part is T cos 40°.",
+      "Two ropes: 2T cos 40° = 107.8.",
+      "T = 107.8 / (2 × 0.766) = 70.36 N per rope."
+     ],
+     "ex": {
+      "main": "The angle is from the vertical, so the vertical part uses cos; each rope pulls harder than half the weight because some of its pull goes sideways.",
+      "tip": "Using sin (83.9 N) would be right only for an angle from the horizontal."
+     }
+    },
+    {
+     "id": "q21",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A 7 kg lamp hangs still from one vertical cord. What is the tension in the cord?",
+     "opts": [
+      "7 N",
+      "68.6 N",
+      "0.71 N",
+      "34.3 N"
+     ],
+     "ans": 1,
+     "hint": "At rest, tension balances weight.",
+     "steps": [
+      "It is not moving, so the forces balance.",
+      "Tension = weight = mg.",
+      "7 × 9.8 = 68.6.",
+      "T = 68.6 N."
+     ],
+     "ex": {
+      "main": "One vertical cord holding a still object carries the whole weight, mg.",
+      "tip": "Halving it would only fit two vertical cords sharing the load."
+     }
+    },
+    {
+     "id": "q22",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Two moons pull on each other with 240 N. If the distance between them is tripled, what is the new force?",
+     "opts": [
+      "2,160 N",
+      "80 N",
+      "26.67 N",
+      "720 N"
+     ],
+     "ans": 2,
+     "hint": "Inverse square: square the factor, then divide.",
+     "steps": [
+      "F ∝ 1 / r².",
+      "Tripling r multiplies r² by 9.",
+      "So the force is divided by 9.",
+      "240 / 9 = 26.67 N."
+     ],
+     "ex": {
+      "main": "Gravity weakens with the square of the distance: three times as far is one-ninth the pull.",
+      "tip": "Dividing by 3 forgets the square."
+     }
+    },
+    {
+     "id": "q23",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A spring stretches 0.4 m when a 36 N force pulls it. What is its spring constant?",
+     "opts": [
+      "36.4 N/m",
+      "14.4 N/m",
+      "0.011 N/m",
+      "90 N/m"
+     ],
+     "ans": 3,
+     "hint": "k = F / x.",
+     "steps": [
+      "Hooke's law: F = kx, so k = F / x.",
+      "k = 36 / 0.4.",
+      "36 / 0.4 = 90.",
+      "k = 90 N/m."
+     ],
+     "ex": {
+      "main": "The spring constant is the force per metre of stretch: 36 N for 0.4 m is 90 N for a whole metre.",
+      "tip": "F × x (14.4) has the units wrong: N·m, not N/m."
+     }
+    },
+    {
+     "id": "q24",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which has the greatest inertia?",
+     "opts": [
+      "A parked 1,800 kg car",
+      "A 70 kg sprinter at full speed",
+      "A 0.15 kg baseball moving at 40 m/s",
+      "A 400 kg piano rolling down a ramp"
+     ],
+     "ans": 0,
+     "hint": "Inertia depends on one thing.",
+     "steps": [
+      "Inertia is resistance to a change in motion.",
+      "It depends on mass alone.",
+      "Speed does not matter.",
+      "The 1,800 kg car has the most mass, so the most inertia."
+     ],
+     "ex": {
+      "main": "Inertia is mass. A parked car is still harder to get moving than anything else on the list.",
+      "tip": "Moving fast is momentum, not inertia."
+     }
+    },
+    {
+     "id": "q25",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "An 80 N force points 25° north of east. What are its east and north components?",
+     "opts": [
+      "33.8 N east and 72.5 N north",
+      "72.5 N east and 33.8 N north",
+      "72.5 N east and 37.3 N north",
+      "40.0 N east and 40.0 N north"
+     ],
+     "ans": 1,
+     "hint": "Cos for the side next to the angle.",
+     "steps": [
+      "The angle is measured from east.",
+      "East (next to the angle): 80 cos 25° = 72.5 N.",
+      "North (opposite the angle): 80 sin 25° = 33.8 N.",
+      "So 72.5 N east and 33.8 N north."
+     ],
+     "ex": {
+      "main": "Measured from the east axis, cosine gives the east part and sine the north part; the east part is bigger because 25° is close to east.",
+      "tip": "Swapping sin and cos flips which part is bigger."
+     }
+    },
+    {
+     "id": "q26",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "The graph shows a skateboarder's velocity over 10 s. What is the speed at 1.5 s?",
+     "opts": [
+      "1.5 m/s",
+      "6.0 m/s",
+      "3.0 m/s",
+      "2.0 m/s"
+     ],
+     "ans": 2,
+     "hint": "Read up from 1.5 s on the time axis.",
+     "steps": [
+      "Find 1.5 s on the horizontal axis.",
+      "Go straight up to the line.",
+      "Read across: 3 m/s.",
+      "The speed is 3.0 m/s."
+     ],
+     "ex": {
+      "main": "The vertical axis is velocity, so the height of the line at 1.5 s is the speed then.",
+      "tip": "2 m/s is the slope there (the acceleration), not the speed."
+     },
+     "graph": {
+      "w": [
+       0,
+       10,
+       0,
+       7
+      ],
+      "gx": 1,
+      "gy": 1,
+      "xl": "Time (s)",
+      "yl": "Velocity (m/s)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          6
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          10,
+          0
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q27",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "The graph shows a skateboarder's velocity over 10 s. What is the acceleration at 8 s?",
+     "opts": [
+      "−0.67 m/s²",
+      "1.50 m/s²",
+      "−6.00 m/s²",
+      "−1.50 m/s²"
+     ],
+     "ans": 3,
+     "hint": "Acceleration is the slope of a velocity–time graph.",
+     "steps": [
+      "At 8 s the line is on the downward piece from 6 s to 10 s.",
+      "Slope = (0 − 6) / (10 − 6).",
+      "= −6 / 4 = −1.5.",
+      "a = −1.5 m/s²."
+     ],
+     "ex": {
+      "main": "The line falls 6 m/s over 4 s, so it is slowing by 1.5 m/s each second: a negative slope is a negative acceleration.",
+      "tip": "Run over rise upside down gives −0.67."
+     },
+     "graph": {
+      "w": [
+       0,
+       10,
+       0,
+       7
+      ],
+      "gx": 1,
+      "gy": 1,
+      "xl": "Time (s)",
+      "yl": "Velocity (m/s)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          6
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          10,
+          0
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q28",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "The graph shows a skateboarder's velocity over 10 s. During which interval is the velocity constant and not zero?",
+     "opts": [
+      "From 3 s to 6 s",
+      "From 0 s to 3 s",
+      "From 6 s to 10 s",
+      "Only at 10 s, where the line reaches zero"
+     ],
+     "ans": 0,
+     "hint": "Look for the flat piece.",
+     "steps": [
+      "Constant velocity is a flat (horizontal) line.",
+      "The line is flat from 3 s to 6 s.",
+      "It sits at 6 m/s there, which is not zero.",
+      "So 3 s to 6 s."
+     ],
+     "ex": {
+      "main": "A flat line on a velocity–time graph means zero acceleration: the same speed every second.",
+      "tip": "A rising or falling line is speeding up or slowing down."
+     },
+     "graph": {
+      "w": [
+       0,
+       10,
+       0,
+       7
+      ],
+      "gx": 1,
+      "gy": 1,
+      "xl": "Time (s)",
+      "yl": "Velocity (m/s)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          6
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          10,
+          0
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q29",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "The graph shows a skateboarder's velocity over 10 s. How far does the skateboarder travel from 3 s to 6 s?",
+     "opts": [
+      "36 m",
+      "18 m",
+      "9 m",
+      "3 m"
+     ],
+     "ans": 1,
+     "hint": "Area under the flat piece.",
+     "steps": [
+      "From 3 s to 6 s the velocity is a constant 6 m/s.",
+      "Distance = area = height × width.",
+      "6 × (6 − 3) = 18.",
+      "d = 18 m."
+     ],
+     "ex": {
+      "main": "For a flat piece, the area is a rectangle: 6 m/s for 3 s is 18 m.",
+      "tip": "Using 6 s as the width (36 m) measures from zero, not from 3 s."
+     },
+     "graph": {
+      "w": [
+       0,
+       10,
+       0,
+       7
+      ],
+      "gx": 1,
+      "gy": 1,
+      "xl": "Time (s)",
+      "yl": "Velocity (m/s)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          6
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          10,
+          0
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q30",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "The graph shows a dog walker's distance from home. On which piece is the walker moving fastest?",
+     "opts": [
+      "B to C",
+      "A to B",
+      "C to D",
+      "D to E"
+     ],
+     "ans": 2,
+     "hint": "Steepest piece.",
+     "steps": [
+      "On a distance–time graph, the slope is the speed.",
+      "A–B: 300 m in 5 min = 60 m/min. B–C: flat, 0.",
+      "C–D: 300 m in 2 min = 150 m/min. D–E: 200 m in 4 min = 50 m/min.",
+      "C to D is the steepest, so fastest."
+     ],
+     "ex": {
+      "main": "Steepness is speed whichever way the line goes; C to D falls fastest because the walker is heading home quickly.",
+      "tip": "A falling line is still a speed: it just means moving toward home."
+     },
+     "graph": {
+      "w": [
+       0,
+       14,
+       0,
+       340
+      ],
+      "gx": 1,
+      "gy": 50,
+      "lx": 2,
+      "xl": "Time (min)",
+      "yl": "Distance from home (m)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          300
+         ],
+         [
+          8,
+          300
+         ],
+         [
+          10,
+          0
+         ],
+         [
+          14,
+          200
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 0,
+        "y": 0,
+        "label": "A"
+       },
+       {
+        "x": 5,
+        "y": 300,
+        "label": "B",
+        "pos": "nw"
+       },
+       {
+        "x": 8,
+        "y": 300,
+        "label": "C"
+       },
+       {
+        "x": 10,
+        "y": 0,
+        "label": "D"
+       },
+       {
+        "x": 14,
+        "y": 200,
+        "label": "E",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q31",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "The graph shows a dog walker's distance from home. At which point does the walker turn around and head back?",
+     "opts": [
+      "Point E",
+      "Point B",
+      "Point D",
+      "Point C"
+     ],
+     "ans": 3,
+     "hint": "Where does \"moving away\" become \"moving toward\"?",
+     "steps": [
+      "From A to B the distance grows: moving away.",
+      "From B to C it is flat: stopped.",
+      "From C to D the distance shrinks: heading home.",
+      "So the walker sets off back at C."
+     ],
+     "ex": {
+      "main": "B is where the walker stops, not where they turn; the direction changes when the flat piece ends at C.",
+      "tip": "D is where the walker passes home and sets off again."
+     },
+     "graph": {
+      "w": [
+       0,
+       14,
+       0,
+       340
+      ],
+      "gx": 1,
+      "gy": 50,
+      "lx": 2,
+      "xl": "Time (min)",
+      "yl": "Distance from home (m)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          300
+         ],
+         [
+          8,
+          300
+         ],
+         [
+          10,
+          0
+         ],
+         [
+          14,
+          200
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 0,
+        "y": 0,
+        "label": "A"
+       },
+       {
+        "x": 5,
+        "y": 300,
+        "label": "B",
+        "pos": "nw"
+       },
+       {
+        "x": 8,
+        "y": 300,
+        "label": "C"
+       },
+       {
+        "x": 10,
+        "y": 0,
+        "label": "D"
+       },
+       {
+        "x": 14,
+        "y": 200,
+        "label": "E",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q32",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "The graph shows a dog walker's distance from home. When is the walker stopped?",
+     "opts": [
+      "From B to C",
+      "From A to B",
+      "From C to D",
+      "At point D only"
+     ],
+     "ans": 0,
+     "hint": "Flat means stopped.",
+     "steps": [
+      "Stopped means the distance from home does not change.",
+      "That is a flat piece.",
+      "The line is flat from B to C.",
+      "So the walker is stopped from B to C."
+     ],
+     "ex": {
+      "main": "A flat line on a distance–time graph means time passes and the distance stays the same.",
+      "tip": "At D the line touches zero but keeps moving."
+     },
+     "graph": {
+      "w": [
+       0,
+       14,
+       0,
+       340
+      ],
+      "gx": 1,
+      "gy": 50,
+      "lx": 2,
+      "xl": "Time (min)",
+      "yl": "Distance from home (m)",
+      "series": [
+       {
+        "type": "pts",
+        "pts": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          300
+         ],
+         [
+          8,
+          300
+         ],
+         [
+          10,
+          0
+         ],
+         [
+          14,
+          200
+         ]
+        ]
+       }
+      ],
+      "pts": [
+       {
+        "x": 0,
+        "y": 0,
+        "label": "A"
+       },
+       {
+        "x": 5,
+        "y": 300,
+        "label": "B",
+        "pos": "nw"
+       },
+       {
+        "x": 8,
+        "y": 300,
+        "label": "C"
+       },
+       {
+        "x": 10,
+        "y": 0,
+        "label": "D"
+       },
+       {
+        "x": 14,
+        "y": 200,
+        "label": "E",
+        "pos": "nw"
+       }
+      ]
+     }
+    },
+    {
+     "id": "q33",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Surface gravity is g = GM / r². Which change would make a planet's surface gravity SMALLER?",
+     "opts": [
+      "Decrease its radius and keep its mass the same",
+      "Decrease its mass and keep its radius the same",
+      "Increase its mass and keep its radius the same",
+      "Double its mass and halve its radius"
+     ],
+     "ans": 1,
+     "hint": "Mass on top, radius squared on the bottom.",
+     "steps": [
+      "g = GM / r².",
+      "A smaller M on top makes g smaller.",
+      "A smaller r on the bottom makes g bigger.",
+      "So decrease the mass and keep the radius."
+     ],
+     "ex": {
+      "main": "Gravity grows with mass and shrinks with the square of the radius; only a smaller mass with the same radius lowers it.",
+      "tip": "Halving the radius makes g four times bigger."
+     }
+    },
+    {
+     "id": "q34",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A box is pushed across a level floor. [Force diagram: a 96 N push to the right, 18 N of friction to the left, a 58.8 N normal force up and a 58.8 N weight down.] What is its acceleration?",
+     "opts": [
+      "19 m/s²",
+      "16 m/s²",
+      "13 m/s²",
+      "1.33 m/s²"
+     ],
+     "ans": 2,
+     "hint": "Find the mass from the weight, and the net force from the horizontal arrows.",
+     "steps": [
+      "Up and down cancel: 58.8 − 58.8 = 0.",
+      "Across: 96 − 18 = 78 N to the right.",
+      "Mass = weight / g = 58.8 / 9.8 = 6 kg.",
+      "a = 78 / 6 = 13 m/s²."
+     ],
+     "ex": {
+      "main": "Only the horizontal arrows accelerate it, and F = ma needs the mass, which the weight arrow gives you.",
+      "tip": "Dividing by the weight (1.33) uses newtons where kilograms belong."
+     }
+    },
+    {
+     "id": "q35",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A box is pushed across a level floor. [Force diagram: a 96 N push to the right, 18 N of friction to the left, a 58.8 N normal force up and a 58.8 N weight down.] What is the coefficient of friction?",
+     "opts": [
+      "3.00",
+      "0.19",
+      "3.27",
+      "0.31"
+     ],
+     "ans": 3,
+     "hint": "μ = friction / normal force.",
+     "steps": [
+      "μ = F_f / F_N.",
+      "Friction is 18 N; the normal force is 58.8 N.",
+      "18 / 58.8 = 0.306.",
+      "μ ≈ 0.31, with no units."
+     ],
+     "ex": {
+      "main": "The coefficient compares friction with how hard the floor presses back, which is the normal force, not the push.",
+      "tip": "Using the 96 N push (0.19) mixes in the wrong force."
+     }
+    }
+   ]
+  }
+ }
+}

@@ -52,7 +52,7 @@ const samePoly = (s, f) => [-2.5, -1, 0.5, 1.7, 3].every(v => Math.abs(poly(s)(v
   ck('three Practice Tests seeded', seed.ids.length === 3, seed.ids);
   ck('they ship live: no status, prep + precomp, libv 1, quarter 2, updatedAt in the past, no order',
      seed.raw.every(r => r.status === undefined && r.prep === true && r.precomp === true && r.libv === 1 &&
-                         r.quarter === 2 && r.ua < Date.now() && r.ua > Date.now() - 86400000 && r.order === undefined), seed.raw);
+                         r.quarter === 2 && r.ua < Date.now() && r.order === undefined), seed.raw);
   ck('each is one sitting: round equals its question count (18–25)', seed.raw.every(r => r.round === r.n && r.n >= 18 && r.n <= 25), seed.raw);
   const live = await p.evaluate(ids => ids.map(id => units().some(u => u.id === id)), seed.ids);
   ck('all three reach her side through units()', live.every(Boolean), live);

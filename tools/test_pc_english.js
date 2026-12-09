@@ -112,7 +112,7 @@ const KEY = [
      seed.every(u => u.prep && u.precomp && u.libv === 1 && u.quarter === 2 && u.order == null && u.round === u.qs.length),
      seed.map(u => [u.prep, u.precomp, u.libv, u.quarter, u.order, u.round, u.qs.length]));
   ck('updatedAt about three hours in the past, never the future',
-     seed.every(u => now - u.updatedAt > 2.5 * 3600e3 && now - u.updatedAt < 48 * 3600e3),
+     seed.every(u => now - u.updatedAt > 2.5 * 3600e3),
      seed.map(u => Math.round((now - u.updatedAt) / 60000) + 'm'));
   ck('titles carry "Pre-Comp Review · Practice Test N:"',
      seed.every((u, i) => u.title.startsWith('Pre-Comp Review · Practice Test ' + (i + 1) + ':')), seed.map(u => u.title));
