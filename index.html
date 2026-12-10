@@ -1780,7 +1780,7 @@ const Store = {
 const STUDENT = { grade:8 };
 /* Shown in Settings. Bump on every deploy, in step with sw.js CACHE_VERSION,
    as 'vNN · one-to-three words on what shipped'. */
-const APP_VERSION = 'v225 · Practice Exam 1';
+const APP_VERSION = 'v226 · Exam-week times';
 const DEFAULT_ROSTER = { studentName:'', school:'', teachers:{}, backupUrl:'' };
 function roster(){ return { ...DEFAULT_ROSTER, ...(DATA.records['roster']||{}) }; }
 
@@ -2187,12 +2187,17 @@ const CAL = {
        per day, both early-release days with their own pick-up time. */
     {start:'2026-12-15', name:'Pre-Comp Exams · Math and English', icon:'✍️', kind:'exam',
      early:true, dismiss:'12:00 PM at the back of the school',
-     note:'Day 1 of 2. Report to your Pre-Comp homeroom at 8:25. Barely any review today: sleep and breakfast do more.'},
+     note:'Day 1 of 2. Report to your Pre-Comp homeroom at 8:25. Barely any review today: sleep and breakfast do more. Late Bird is open until 5:30 if you need it.'},
     {start:'2026-12-16', name:'Pre-Comp Exams · History and Science', icon:'✍️', kind:'exam',
      early:true, dismiss:'12:30 PM at the back of the school',
-     note:'Day 2 of 2: History, Biology and Physics. Report to your Pre-Comp homeroom at 8:25.'},
+     note:'Day 2 of 2: History, Biology and Physics. Report to your Pre-Comp homeroom at 8:25. Late Bird is open until 5:30 if you need it.'},
+    /* The school's dismissal notice of 12/10 for exam week: 12/17 runs a
+       shortened full day with no zero or 8th hour, and 12/18 ends at noon. */
+    {start:'2026-12-17', name:'Short day · 8:25 AM start', icon:'🕗', kind:'note',
+     note:'Classes run 8:25 AM to 2:45 PM, with no zero or 8th hour, so no Theatrical Design this morning. Pick-up at the usual 2:45.'},
     {start:'2026-12-18', name:'Early release — last day before Winter Break', icon:'🕑', kind:'early', early:true,
-     note:'No Late Bird.'},
+     dismiss:'12:00 PM',
+     note:'Classes run 8:25 AM to 12:00 PM, so no Theatrical Design this morning. No Late Bird today.'},
     {start:'2027-02-03', name:'Early release — Professional Development', icon:'🕑', kind:'early', early:true},
     {start:'2027-04-16', name:'Early release — Professional Development', icon:'🕑', kind:'early', early:true},
     {start:'2027-05-03', end:'2027-05-10', name:'Comp review', icon:'📚', kind:'note',

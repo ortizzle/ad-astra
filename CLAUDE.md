@@ -1302,6 +1302,38 @@ Winter Break plus its weekends is 17, so a lesson paced across the break was
 released on New Year's Day. The guard is now 60 (Wayfinder v210 too).
 `test_bulkapprove.js` caught it once the calendar reached December.
 
+### Exam-week pick-up times (v226, THIS APP ONLY)
+
+Chris, with the school's dismissal notice of 12/10: *"Let's include this in the
+kids apps. Early pickup times."* The notice covers grades 5–12, so only this app
+changed. River's campus is not on it, and her 12/18 dismissal (11:40 AM) was
+already in Wayfinder from the 12/4 Cub Hub.
+
+| Day | For 8th grade | In `CAL.events` |
+|---|---|---|
+| Tue 12/15 | 12:00 PM | already there (Pre-Comp notice of 10/16) |
+| Wed 12/16 | 12:30 PM | already there |
+| Thu 12/17 | 8:25 AM–2:45 PM, no zero or 8th hour | new `kind:'note'`, "Short day · 8:25 AM start" |
+| Fri 12/18 | 8:25 AM–12:00 PM, No Late Bird | gained `dismiss:'12:00 PM'` |
+
+- **12/18 used to print "time not published yet"** on the day card. It now
+  prints 12:00 PM.
+- **12/17 is not an early release**: pick-up is the usual 2:45, so it is a note,
+  never `early:true`. Its note says Theatrical Design is off that morning,
+  because an 8:25 start skips the 7:30 class. 12/18's note says the same.
+- The two exam days now say Late Bird is open until 5:30.
+- **Left out:** the $25 Late Bird drop-in fee and the sibling rule. They are a
+  parent's business, not hers.
+
+`tools/test_early_dec.js` (11 assertions) points the clock at each of the four
+days and pins each pick-up on the event and on the day card, the 8:25 start, No
+Late Bird, and a sweep for the fee and sibling rules.
+
+`tools/test_rising9.js`'s privacy sweep had a staff surname and a street name
+written into its regex. That is the v205 Wayfinder trap: the sweep put into this
+public repo the thing it guards against. It now sweeps for a title
+(`Mr.`/`Mrs.`/`Ms.`/`Dr.`) and a street-address shape instead.
+
 ### Pre-Comp Review · Practice Exam 1, Reworked (v225, THIS APP ONLY)
 
 Chris: *"Check folders for new material."* One new school file since the

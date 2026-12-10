@@ -28,7 +28,7 @@ const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++
   ok(r.ev && r.ev.kind === 'community', 'a community evening, not an exam');
   ok(r.on && !r.off, 'on 12/2 only');
   ok(r.coming, 'reaches Coming up from Monday 11/30');
-  ok(r.ev && !/@|Gengler|Chandler Heights|basised/i.test(JSON.stringify(r.ev)), 'no name, email or address');
+  ok(r.ev && !/@|\b(Mr|Mrs|Ms|Dr)\.|\d+ [A-Z][a-z]+ (Rd|St|Ave|Blvd)\b/.test(JSON.stringify(r.ev)), 'no name, email or address');
   ok(errs.length === 0, 'no page errors ' + JSON.stringify(errs));
   await b.close();
   console.log(fails ? `${fails} FAILED` : 'ALL PASS');
