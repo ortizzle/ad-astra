@@ -1780,7 +1780,7 @@ const Store = {
 const STUDENT = { grade:8 };
 /* Shown in Settings. Bump on every deploy, in step with sw.js CACHE_VERSION,
    as 'vNN · one-to-three words on what shipped'. */
-const APP_VERSION = 'v226 · Exam-week times';
+const APP_VERSION = 'v227 · Live means live';
 const DEFAULT_ROSTER = { studentName:'', school:'', teachers:{}, backupUrl:'' };
 function roster(){ return { ...DEFAULT_ROSTER, ...(DATA.records['roster']||{}) }; }
 
@@ -3752,7 +3752,7 @@ function orderOnly(oldU, newU){
 async function fetchLibrary(btn){
   if(sandboxOn()){ toast('Sandbox is on — nothing is saved'); return; }
   const label = btn.textContent; btn.disabled = true; btn.textContent = 'Checking…';
-  let added = 0, reachable = false;
+  let added = 0, addedLive = 0, reachable = false;
   /* A fixed unit ships as a fresh draft, and merge replaces the approved copy
      wholesale — approval lives on the record. Remember what was approved going
      in, so the queue can say "this is an update, not a stranger" and the toast
@@ -3796,7 +3796,7 @@ async function fetchLibrary(btn){
         return !cur || (!!cur.deleted && (inc.records[id].updatedAt||0) > (cur.updatedAt||0));
       });
       DATA = Sync.merge(DATA, inc);
-      fresh.forEach(id=>{ const r = DATA.records[id]; if(r && !r.deleted) added++; });
+      fresh.forEach(id=>{ const r = DATA.records[id]; if(r && !r.deleted){ added++; if(r.type==='unit' && liveUnit(r)) addedLive++; } });
     }catch(e){}
   }
   let refreshed = 0;
@@ -3809,11 +3809,16 @@ async function fetchLibrary(btn){
   });
   saveLocal(); syncSoon();
   btn.disabled = false; btn.textContent = label;
+  /* Units built from class material ship live (no status), so "in the review
+     queue" is only true of the drafts. Say which is which: a parent told new
+     practice is waiting for approval goes looking for it in the wrong place. */
+  const addedDraft = added - addedLive;
   toast(!reachable ? 'Could not reach the library — try again online'
     : (added || refreshed)
-      ? [added ? `${added} new unit${added===1?'':'s'}` : '',
-         refreshed ? `${refreshed} update${refreshed===1?'':'s'} to units you had approved` : '']
-          .filter(Boolean).join(' and ') + ' — in the review queue'
+      ? [addedLive ? `${addedLive} new unit${addedLive===1?'':'s'} live now` : '',
+         addedDraft ? `${addedDraft} new unit${addedDraft===1?'':'s'} in the review queue` : '',
+         refreshed ? `${refreshed} update${refreshed===1?'':'s'} to units you had approved, in the review queue` : '']
+          .filter(Boolean).join(' · ')
     : 'Library already in sync — nothing new');
   render();
 }

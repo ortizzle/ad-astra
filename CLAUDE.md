@@ -1302,6 +1302,36 @@ Winter Break plus its weekends is 17, so a lesson paced across the break was
 released on New Year's Day. The guard is now 60 (Wayfinder v210 too).
 `test_bulkapprove.js` caught it once the calendar reached December.
 
+### "Live now" or "in the review queue" (Wayfinder v215 / Ad Astra v227, both apps)
+
+Chris, after the 12/11 units shipped: *"I don't see it after a few minutes and
+checking the library after exiting the app and returning."*
+
+**The library check itself was fine.** Run on the current build from a fresh
+install, both new Wayfinder units arrived and were live at once.
+
+The likely cause was a stale page. On Android, leaving a PWA and coming back
+resumes the page already in memory, so it keeps the older `CONTENT_LIBRARY`,
+which does not list the new files. The fix is to swipe the app away fully, or
+tap Refresh on the update bar, check that Settings shows the new version, and
+then check the library.
+
+**One real bug turned up on the way: the toast lied about live units.** It
+always ended "— in the review queue". Since v207 (Wayfinder) / v223 (Ad Astra),
+units built from class material ship live with no `status`, so a parent was
+told to look for them in a queue they never enter.
+
+`fetchLibrary()` now counts what arrived with `liveUnit()`:
+
+- "N new units live now"
+- "N new units in the review queue", for drafts only
+- updates to units you had approved, which are still re-drafted
+
+`tools/test_library_toast.js` (same file, both apps, 4 assertions) runs a real
+library check on a fresh install. It pins the live count against the units that
+arrived live, the draft count only when drafts arrived, no live units described
+as queued, and a second check saying "already in sync".
+
 ### Exam-week pick-up times (v226, THIS APP ONLY)
 
 Chris, with the school's dismissal notice of 12/10: *"Let's include this in the
